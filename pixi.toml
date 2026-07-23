@@ -1,0 +1,15 @@
+[workspace]
+authors = ["Scott Henderson <3924836+scottyhq@users.noreply.github.com>"]
+channels = ["conda-forge"]
+name = "projects-analysis"
+platforms = ["osx-arm64", "linux-64"]
+version = "0.1.0"
+
+[tasks]
+get-metadata='python gather-cloudbank-projects.py'
+
+[dependencies]
+ipykernel = ">=7.3.0,<8"
+pandas = ">=2.0.0,<3"
+requests = ">=2.34.2,<3"
+matplotlib = ">=3.11.1,<4"

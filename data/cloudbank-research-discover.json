@@ -1,0 +1,2062 @@
+[
+  {
+    "projectId": 74314,
+    "requestTitle": "Cloudbank 1 Transition: CNS Core: Medium: Slack-Aware Networking",
+    "requestNumber": "CIS261274",
+    "fos": "Computer Science",
+    "abstract": "Today's Internet is increasingly moving towards communication where data may not be needed immediately: set-top-boxes or smart-phone applications pre-fetching content, Internet of Things (IoT) devices uploading their data to the cloud, or data centers doing geo-distributed replication. This research posits that such communication may afford to have ``slack'' built into it, i.e., packets may not be immediately required by the other endpoint and can tolerate additional delay of few seconds to even minutes and hours. Slack allows the network to do ``slack-aware networking\u201d -- the network can leverage slack information to reduce the cost and energy requirements of the network, and to improve performance, availability and cost for end-users.\r\n\r\nThis project will investigate the challenges and opportunities present in making slack a first class concept of the future Internet. It will explore the design of SAIN, a slack-aware Internet with explicit support for slack at the application level as well as inside the network. SAIN will allow applications to express their slack requirements to the network while the network will use slack-aware optimizations at various levels of the system (transport, routing, forwarding), providing benefits to the network and service providers, as well as end-users. The potential benefits of SAIN will be evaluated on a wide range of applications, including Video-on-Demand, IoT, and Geo-Distributed Replication. Overall, this research will make key contributions in networking and systems research as well as at the intersection of networking and human-computer-interaction (HCI). Specifically, through user studies and application analysis, the proposed research will provide insights about usage of popular applications and the amount of slack they can tolerate. It will also introduce new functionality at multiple layers of the network stack, including storage abstractions to decouple the sender and receiver, slack-aware routing and forwarding mechanisms, slack-aware end-to-end data services, and a new slack-aware interface between the application and the network. The proposed research will be tightly integrated with the courses offered by the PI at Tufts University, and will engage undergraduate, women and URM students in integrative research and education.",
+    "pi": "Dogar, Fahad Rafique",
+    "piInstitution": "Tufts University",
+    "allocationType": "Discover",
+    "beginDate": "2026-07-09",
+    "endDate": "2027-07-08",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 597200
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 22570
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74286,
+    "requestTitle": "Social Psychology of Large Language Models: Attitudes, Values, and Response Behavior",
+    "requestNumber": "SOC260058",
+    "fos": "Psychology",
+    "abstract": "Large language models (LLMs) now mediate how hundreds of millions of people write, search, learn, and make decisions. The attitudes and values these systems express can subtly shape users' beliefs at population scale and create potential for misuse \u2014 from automated persuasion to the quiet imposition of one cultural profile's values on users worldwide. Meanwhile, LLMs are entering social psychology as simulated respondents and stand-ins for human participants. Both concerns turn on unanswered empirical questions: Do LLMs express coherent, stable attitudes and values?\r\n\r\nThis project administers a large battery of established social-psychological instruments \u2014 spanning values, social and political attitudes, moral psychology, and personality \u2014 to a broad portfolio of LLMs, treating each model as a survey respondent. Items are presented under controlled presentation variants with repeated sampling, allowing us to separate stable dispositions from measurement artifacts and to compare attitude structure across model families, scales, and reasoning-effort settings.",
+    "pi": "Banaji, Mahzarin",
+    "piInstitution": "Harvard University",
+    "allocationType": "Discover",
+    "beginDate": "2026-07-08",
+    "endDate": "2027-07-07",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 510000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 6000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74225,
+    "requestTitle": "Optimizing LLM Reasoning: From Iterative Refinement to Deep Computational Graphs",
+    "requestNumber": "CIS261230",
+    "fos": "Computer Science",
+    "abstract": "Accelerating reasoning capabilities of large language models (LLMs) to autonomously perform multi-step long-horizon tasks is arguably the most valuable application in domains like scientific research. \r\nHowever, training these models is bottlenecked by distillation from a teacher and large-scale data-curation, rendering generalization impractical. \r\nFor example, between two generations of Claude models, the performance\r\nimproved by over 10x from 4.3% to 46% on software engineering benchmarks, whereas the performance on scientific research coding improved only marginally\r\nfrom 1.5% to 4.6%. \r\nLLMs\u2019 current reasoning capabilities remain un-generalizable and they struggle to solve complex problems. \r\nWe develop weakly-supervised and scalable training methods which generalizes LLMs' reasoning ability to complex tasks.\r\nOur hypothesis is that the key to models capable of generalized reasoning is iterative refinement: rather than generating a solution in a single pass, the model is applied repeatedly to refine a canvas.",
+    "pi": "Agarwal, Shivam",
+    "piInstitution": "University of Illinois at Urbana-Champaign",
+    "allocationType": "Discover",
+    "beginDate": "2026-07-02",
+    "endDate": "2027-07-01",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 550000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 5000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74024,
+    "requestTitle": "Cloudbank 1 Transition: CyberTraining: Implementation: Small: Application-inspired Cloud DevOps Training using an Online Self-service Learning Platform",
+    "requestNumber": "CIS261163",
+    "fos": "Other Computer and Information Sciences",
+    "abstract": "Cloud DevOps is widely adopted in industry applications for automation of data/computation-intensive workflows. However, scientific application communities (for example, in bioinformatics, health science, and geospatial analysis) are yet to see wide and large-scale adoption. The goal of this project is to benefit scientific application communities who need new comprehensive learning modules that utilize research-inspired use cases for modernizing scientific workflows using suitable Cloud DevOps tools/technologies. Consequently, the project activities are focused on training content development and training modalities that advance the adoption of Cloud DevOps in domain science communities to help improve productivity, security and collaboration. By targeting audience who may or may not have computer science backgrounds, the project activities ultimately will increase the pace of scientific discovery in multiple disciplines such as computing, industrial engineering, geography, biology, healthcare, and agriculture, which serve the national interest. Involvement of learners from under-served groups is achieved through strategic partnerships with Minority Serving Institutions and NSF REU Programs to deliver webinar talks and tutorials, and for strategic participant recruitment in the training activities.\r\n\r\nThe \u201cMizzou Cloud DevOps\u201d learning modules from this CyberTraining project are application-inspired to enable learners to learn about important Cloud DevOps tools/technologies, and help them benefit in diverse scientific application contexts. They have the potential to transform today\u2019s practice of scientific workflow management that is traditionally performed using manual/time-consuming processes for resource provisioning, monitoring, security, and configuration management. NSF-funded infrastructure resources, such as Nautilus and Academic Cloud, and public cloud resources, such as Amazon Web Services will be used to deliver the training. Training materials delivered via an online learning platform feature important Cloud DevOps technologies, such as Kubernetes, KubeEdge, Prometheus, Jenkins, OpenFlow, Ansible, KubeFlow, and methods to provide self-assessment and peer feedback for improving learner experiences. Ultimately, the Mizzou Cloud DevOps' scope is to train researchers and cyberinfrastructure professionals to help shorten the scientific application development life cycle in the short-term, while also ensuring that the highest quality of software and infrastructure are created by scientific application communities in the long-term.",
+    "pi": "Calyam, Prasad",
+    "piInstitution": "University of Missouri, Columbia",
+    "allocationType": "Discover",
+    "beginDate": "2026-06-17",
+    "endDate": "2027-06-16",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 330000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 10500
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74019,
+    "requestTitle": "Integrating Generative AI and Machine Learning into Undergraduate and Graduate Coursework Using NSF ACCESS Credits",
+    "requestNumber": "CIS261157",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "Undergraduate and graduate students at Creighton University will gain hands-on, research-grade GPU computing across eight computer science, data science, and health informatics courses in the 2026 to 2027 academic year, reaching roughly 350 students. The goal is to let students train, fine-tune, and deploy real machine learning and generative AI models and build competency in modern AI workflows that transfer to research and the workforce. ACCESS credits will be used  to provide each course with a continuously available GPU environment for the full term, supporting work that includes building retrieval augmented generation and AI agents for natural language processing applications, training neural networks for computer vision applications, and exploring reinforcement learning with human feedback to build responsible large language models.",
+    "pi": "Fernandes, Steven",
+    "piInstitution": "Creighton University",
+    "allocationType": "Discover",
+    "beginDate": "2026-06-17",
+    "endDate": "2027-06-16",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 130000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 15500
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74018,
+    "requestTitle": "JupyterHubs for outreach and training events focused on cloud-native workflows",
+    "requestNumber": "SOC260049",
+    "fos": "Other social sciences",
+    "abstract": "One of the most effective ways of getting researchers interested in cloud computing is through\r\nhands-on, supported collaborative experiences. Through the University of Washington eScience\r\ninstitute we regularly support groups of 50 to 100 researchers from scientific communities\r\nacross disciplines who run workshops to experiment with cloud-native research workflows.\r\nOften these workshops focus on a large public cloud-hosted dataset - for example geoscientists\r\nworking with NASA\u2019s Petabyte-scale archive in AWS us-west-2, social scientists working with\r\nthe commoncrawl dataset in AWS us-east-1, or ecologists working with the entire Landsat\r\nsatellite archive in GCP. We have found that setting up pre-configured JupyterHubs in the same\r\ndatacenters as large archives is an ideal way for scientists to hit the ground running and focus\r\non analysis rather than infrastructure configuration. In this way we are able to focus on teaching\r\nessential concepts such as structuring workflows to take advantage of moving algorithms to\r\ndata and designing software to anticipate fault tolerance (e.g. running on spot instances).\r\nFurthermore, by eliminating infrastructure configuration, scientists can more quickly arrive at\r\nanalytical results and learn the unique benefits of working with scalable cloud services. We\r\ntherefore propose to create JupyterHubs in at least three datacenters over the next year. We will\r\nalso experiment with connecting a variety of cloud-specific services to these JupyterHubs, such\r\nas providing access to the most cutting edge LLM models via Amazon Bedrock and Jupyter AI.\r\nIn the coming year, we will use this infrastructure to support at least 7 workshops, reaching over\r\n500 scientists at all career levels across the United States.",
+    "pi": "Henderson, Scott",
+    "piInstitution": "University of Washington",
+    "allocationType": "Discover",
+    "beginDate": "2026-06-17",
+    "endDate": "2027-06-16",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 0
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 18750
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 73867,
+    "requestTitle": "Cloudbank 1 - Collaborative Research: CNS Core: Medium: Secure, Reliable, and Efficient Long-Term Storage",
+    "requestNumber": "CIS261106",
+    "fos": "Other Computer and Information Sciences",
+    "abstract": "The world produces more digital data annually that\u2019s growing exponentially. Storing data for decades is challenging and securing it for so long is even more challenging. This project develops secure, efficient, long-term archival storage systems for digital information that endures beyond a single human lifetime. The project uses a long-term security model that is safe against faster computers and even quantum computers and can protect against malicious \"insiders\" who abuse their access to secretly steal data slowly over years. Lastly, the project explores how to maintain long-term data securely and efficiently, even if individual storage providers cease to exist.\r\n\r\nThis project develops techniques to store archival data securely and reliably for a long-time using information theoretic security and combinatorial security. The project explores techniques to allow data to survive errors ranging from corruptions of a few bytes to large-scale cloud failures. It then explores the trade-off between additional storage requirements, data security and reliability, and system performance. Empirical evaluation of a prototype system provides insights into real-world issues in implementing these techniques over the project\u2019s lifespan, and a simulator embodying these techniques allows projection of the techniques\u2019 effectiveness over much longer time frames.\r\n\r\nThis project fosters collaborations across systems, theory, and security researchers to develop practical techniques to both secure data for many years and ensure that the data endures unchanged. Storage must meet both criteria for a society based on digital data to rely on it. All source code for a prototype system and simulator is maintained and released publicly. Material from this project is integrated into graduate level courses and a new \u201cSecure Storage Systems\u201d course. The project recruits and co-advises several under/graduate students, with a focus on female and Hispanic students, both traditionally underrepresented in computer systems research.\r\n\r\nThe project's artifacts\u2014software, source code, data sets, secure archive simulator, traces, and results\u2014are all embodied in a system called \"SecArch: Secure Archives\". Results will be disseminated using peer-reviewed publications and arxiv.org. All artifacts will be made public through the project Website: https://www.filesystems.org/secarch. The project plans to maintain the site for at least ten years following the end of the project.",
+    "pi": "Zadok, Erez",
+    "piInstitution": "SUNY at Stony Brook",
+    "allocationType": "Discover",
+    "beginDate": "2026-06-08",
+    "endDate": "2027-06-07",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 102280
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 16193
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 73773,
+    "requestTitle": "Collaborative Research: Elements: FaaSr: Enabling Cloud-native Event-driven Function-as-a-Service Computing Workflows in R",
+    "requestNumber": "CIS260990",
+    "fos": "Software Engineering, Systems, and Development",
+    "abstract": "This project develops FaaSr, a new software that will facilitate the programming and deployment of scientific computing applications written in the R language in Function-as-a-Service (FaaS) cloud computing infrastructures. The FaaS model of cloud computing supports dynamic, on-demand execution of computing functions in servers that are automatically provisioned and managed, in a way that is both cost-effective and scalable: users do not need to manage cloud servers (including on-demand scaling) nor pay for idle time of unutilized servers. The FaaS model thus has much potential for reducing the complexity and cost of performing scientific computing in cloud infrastructures. To date, however, FaaS platforms have been primarily designed to support Web-based applications, resulting in a major gap between existing FaaS platforms and the scientific community. This gap is particularly evident in the environmental sciences, where R is the focal programming language. This is because: 1) there is no native support for the R language in FaaS platforms, and 2) each FaaS platform has a unique interface to deploy and manage workflows consisting of multiple functions, thereby creating barriers for users to develop and deploy applications on one or more FaaS platforms. This project bridges this gap by developing open-source software to accelerate the adoption of event-driven FaaS workflows for scientific applications. The FaaSr software will be distributed as an easy-to-install R package and will provide simple interfaces to programmers, while supporting multiple open-source and commercial cloud computing infrastructures. The software will support a wide range of scientific computing applications, in particular those that require dynamic event-driven processing (such as forecasting and continuous data quality) in environmental science subfields (including ecology and biodiversity). Ultimately, the project aims to develop scalable, generalizable, and robust workflows that will advance the capacity, practice, and training opportunities for ecological forecasting, an active area of scientific research poised to significantly increase predictive capacity for effective environmental decision-making and management.\r\n\r\nThe FaaSr software developed in this project will greatly expand the adoption of FaaS cloud computing infrastructure. Currently, there are significant challenges to be overcome before scientific applications written in the R language can fully realize the potential of FaaS platforms, because R is not supported natively, and because different platforms have different, incompatible programming interfaces. Furthermore, scientific applications require workflows consisting of multiple functions that are executed dynamically and communicate by exchanging data as files in cloud storage. Different FaaS platforms have different programming interfaces to accomplish these capabilities, leading to increased complexity for developers and users. This collaborative, interdisciplinary project overcomes these challenges by integrating expertise in distributed systems, ecology, and forecasting together to design and implement software that: is driven by scientific computing use cases; creates easy-to-use interfaces; and builds on state-of-the-art distributed computing techniques and frameworks. Specifically, the FaaSr software will make multiple novel technical contributions, including: 1) it will allow end users to program a workflow at a high abstraction level and with the R language; 2) it will include a unified, easy-to-use interface for handling event invocation and argument parsing that hides the complexity of programming for multiple FaaS interfaces from developers, while supporting multiple FaaS frameworks, including GitHub Actions, OpenWhisk, IBM Cloud Functions, and Amazon Web Services Lambda; 3) it will include an easy-to-use interface for handling cloud data storage and access that hides low-level details (e.g., access endpoints and credentials) using de-facto standard interfaces and file formats; and 4) it will implement a unified approach to compose directed acyclic graph workflows that can be automatically mapped to programming interfaces supported by different FaaS platforms. Experiences with the design, implementation, and deployment of FaaSr will contribute new techniques and technologies in distributed/cloud computing, with lakes and reservoirs studied as part of this project providing a realistic testbed for assessing performance, extensibility, and availability of the software. Furthermore, the team will build on and expand its existing program for cross-disciplinary research exchanges of undergraduate and graduate students that provide novel training at the intersection of computer science, freshwater science, and ecosystem modeling.",
+    "pi": "Figueiredo, Renato",
+    "piInstitution": "Oregon State University",
+    "allocationType": "Discover",
+    "beginDate": "2026-06-02",
+    "endDate": "2027-06-01",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 960280
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 13493
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 73686,
+    "requestTitle": "BadVLA: Backdoor Attack Against Vision-Language-Action Models",
+    "requestNumber": "CIS261032",
+    "fos": "Computer Science",
+    "abstract": "This project focuses on the security of Vision-Language-Action (VLA) models. Specifically, we will study the vulnerability of VLA models to backdoor attacks. VLA-based systems integrate visual perception, language understanding, and action generation, and are increasingly deployed in embodied AI platforms such as robotics, dexterous robotic hands, and other manipulation systems. While these models demonstrate strong generalization ability, their security remains largely unexplored. This project aims to systematically analyze how backdoored triggers can be embedded into VLA models during training and how such triggers mislead downstream tasks at inference time.\r\n\r\nOur main goals are threefold:  First, we seek to design novel backdoor attack strategies tailored to VLA architectures. Second, we will evaluate attack transferability and stealthiness under realistic training and deployment conditions. Third, we will develop detection and mitigation strategies to strengthen the robustness of embodied AI systems.\r\n\r\nACCESS computational resources (e.g., H100 or H200) will be used to train and fine-tune VLA models, conduct backdoor attack experiments, and evaluate attack effectiveness across diverse datasets and simulated environments (e.g., NVIDIA Isaac) . The project requires high-memory GPUs for VLA model training and large-scale simulation workloads. Compute-intensive experiments include multimodal representation learning, large-batch fine-tuning, and robustness evaluation across multiple attack configurations. \r\n\r\nThe software we need in BadVLA includes open source deep learning library such as PyTorch for training, and robotics simulation environments such as NVIDIA Isaac. We will also use pre-trained VLA models (e.g., OpenVLA and pi_0.5) and embodied AI datasets (e.g., LIBERO)  to evaluate performance and attack effectiveness.\r\n\r\nTo sum up, by systematically studying backdoor vulnerabilities in VLA models, this project will provide insights into securing next-generation embodied AI systems deployed in safety-critical environments.",
+    "pi": "Li, Ang",
+    "piInstitution": "University of Michigan, Dearborn",
+    "allocationType": "Discover",
+    "beginDate": "2026-05-27",
+    "endDate": "2027-05-26",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 660000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 2000
+      },
+      {
+        "resourceId": 3197,
+        "resourceName": "Indiana Jetstream2 GPU",
+        "units": "SUs",
+        "allocation": 10000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 73324,
+    "requestTitle": "Dataset Search via LakeBench",
+    "requestNumber": "CIS260894",
+    "fos": "Computer Science",
+    "abstract": "Our objective is to develop and deploy task-based dataset search systems that take an analytic task\r\n(e.g., prediction or causal query) as input and directly identify datasets that improve task outcomes. This\r\nwork builds on our prior system that scales to millions of datasets with interactive latency by using com-\r\npressed statistical indices and task-aware search strategies. Data lake pipelines need to evaluate machine\r\nlearning tasks and operations and would ideally like to push that work into the database to avoid exces-\r\nsive data movement. To support such workloads in the database, we are exploring matrix multiplication\r\noperations in the database, under a variety of assumptions about data sparsity.\r\n\r\nOur ACCESS request covers CPU and GPU compute resources on high-memory nodes, alongside storage to represent a multi-terabyte corpus. Software packages will include relational database management systems, distributed programming frameworks, LLM APIs, and matrix multiplication libraries.",
+    "pi": "Ross, Kenneth",
+    "piInstitution": "Columbia University in the City of New York",
+    "allocationType": "Discover",
+    "beginDate": "2026-05-01",
+    "endDate": "2027-04-30",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 670000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 2000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 73266,
+    "requestTitle": "SCC-IRG Track 1: Socially-integrated robust communication and information-resource sharing technologies for post-disaster community self-reliance",
+    "requestNumber": "CIS260827",
+    "fos": "Computer Science",
+    "abstract": "When a disaster strikes, communities often become isolated and citizens come together to help each other: people share resources, pass along information, and take on tasks that are outside of their usual domains. These activities have been reported in both academic literature and anecdotal documents. Some examples include: New Yorkers\u2019 sharing private vehicles and boats during the 2005 MTA strike that crippled NYC transit services; and neighbors helping neighbors escape from flooding caused by 2016\u2019s Hurricane Matthew using rafts improvised from inflatable mattresses in Rowland, NC. These peer-to-peer resource sharing activities fill important gaps during times of disaster that cannot be fulfilled by emergency response agencies. This project helps fill this gap by working with urban and rural, higher- and lower-income communities in Washington State to understand and advance more effective local information and resource dissemination during a disaster. The project integrates hardware, robust communication technologies, social capacities, and spatial conditions to leverage and enhance place-based social networks for information-resource sharing; and investigate a little-studied scientific frontier intersecting communications, sharing, and disaster resilience. The results of the project will be scalable and useful on a daily and emergency basis to communities that increasingly face natural disaster risks and are interested in enhancing their resilience through information and resource sharing.\r\n\r\nMore specifically, the project will co-design with the two communities and conduct research in four thrusts. Thrust 1\u2014robust communications, will develop robust off-grid community-based networks that are owned and operated by the community. Thrust 2\u2014building community social networks for information-resource sharing, will conduct surveys to collect information about people\u2019s sharing behavior and their social ties within a community, and develop novel models to infer community-based social networks. Thrust 3\u2014community-based information-resource sharing, will develop models and strategies that will lead to efficient information-resource sharing. The key hypothesis is that social network structures affect the optimality and stability of information-resource sharing. Thrust 4 (Dynamic Map your Neighborhood) integrates the results of Thrusts 1-3 and uses them to co-design and pilot-test applications with two communities in WA (urban and rural). The diverse team expertise facilitates knowledge and methods across disciplines through the design of robust communication technologies, and novel ways to solicit social ties information and information-resource sharing models that considers both model optimality and human inputs (e.g., leader nominations from the communities).",
+    "pi": "Heimerl, Kurtis L.",
+    "piInstitution": "University of Washington",
+    "allocationType": "Discover",
+    "beginDate": "2026-04-28",
+    "endDate": "2027-04-27",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 710000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 1000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 73243,
+    "requestTitle": "Energy and Computational Efficient Deep Generative AI Models via Emerging Devices, Circuits, and Architectures",
+    "requestNumber": "ELE260034",
+    "fos": "Electrical, Electronic, and Information Engineering",
+    "abstract": "Deep generative artificial intelligence (AI) models can learn to reproduce their inputs or the variational versions of their inputs.  However, critical challenge needs to be addressed is their energy and computational cost. Foundational research in the design, verification, operation, and evaluation of deep generative AI hardware and software through novel approaches in emerging devices, circuits, and architectures is desirable. The energy and computational cost of AI has become a bottleneck for its applications in real world. This project targets to develop new generative AI models with simpler design and architecture. Three new deep generative AI models, 1) vision transformer-based generative AI models, 2) masked generative AI models, and 3) cross-modal generative AI models, are investigated. A novel path is explored for designing deep learning hardware accelerators via efforts that span from devices and circuits to architectures and algorithms. The Cellular Neural Network-based realizations for key operations in convolution-based networks is studied, because it allows the bulk of the computation associated with a deep generative AI model to be performed in the analog domain.  The development of mixed-signal circuits and architectures that lead to the best deep generative network designs by exploiting unique physics of emerging device technologies is investigated. The project is expected to generate orders of magnitude improvements in energy and delay for deep generative AI models, which will promote its applications and benefit the AI industry. Applications of generative AI models include virtual reality, augmented reality, autonomous driving, recommendation system, etc.",
+    "pi": "Lang, Qilian",
+    "piInstitution": "University of Texas at Arlington",
+    "allocationType": "Discover",
+    "beginDate": "2026-04-28",
+    "endDate": "2027-04-27",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 350000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 10000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 73181,
+    "requestTitle": "CTFBench: A Large-Scale Evaluation Benchmark for Assessing LLM Capabilities on Capture The Flag Challenges",
+    "requestNumber": "CIS260815",
+    "fos": "Computer Science",
+    "abstract": "This project addresses a fundamental bottleneck in AI for cybersecurity: the lack of a rigorous, large-scale benchmark for evaluating large language models on realistic, technically grounded cybersecurity tasks. We will build a benchmark of over 1,000 capture-the-flag (CTF) challenges spanning reverse engineering, exploit generation, forensics, web exploitation, and cryptography, drawn from competitions held between 2016 and 2026. \r\n\r\nCTF challenges provide a strong evaluation setting because they require general reasoning, debugging, tool use, and adaptation across diverse cybersecurity tasks, all of which are central to real-world cybersecurity. Our benchmark further incorporates a temporal split, enabling us to measure how well models generalize to newer and evolving challenge types rather than simply performing well on familiar patterns. To carry out this study, we request 1,000,000 Microsoft Azure Foundry AI credits (for Anthropic and OpenAI models) and 500,000 Google Vertex AI credits (For Gemini models) to evaluate frontier models across different cybersecurity tasks in our benchmark, compare their performance across categories and temporal shift, extract insights, and identify future directions for building more capable and reliable AI systems for cybersecurity.",
+    "pi": "Vasan, Saastha",
+    "piInstitution": "University of California, Santa Barbara",
+    "allocationType": "Discover",
+    "beginDate": "2026-04-22",
+    "endDate": "2027-04-21",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 110000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 16000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 73171,
+    "requestTitle": "Kernel data only chaining and bit flips",
+    "requestNumber": "CIS260812",
+    "fos": "Computer Science",
+    "abstract": "This thesis investigates whether an attacker with unprivileged code execution on a Linux-based system can achieve kernel privilege escalation through data-only attacks \u2014 manipulating security-sensitive kernel data structures without injecting or modifying any executable code. The central objective is to determine the feasibility of data only chaining in the linux kernel and to evaluate the practical ease of exploitability across realistic kernel configurations. To support this investigation, static analysis will be applied and cloud infrastructure (AWS) and AI-assisted tooling (Claude) will be used to validate findings and reduce false positives. Finally, targeted binaries will be generated to trigger and confirm the identified attack paths, providing concrete evidence of exploitability.",
+    "pi": "Porpora, Leonardo",
+    "piInstitution": "University of California, Santa Barbara",
+    "allocationType": "Discover",
+    "beginDate": "2026-04-22",
+    "endDate": "2027-04-21",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 350000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 10000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 73154,
+    "requestTitle": "ARL-Sys: A Hierarchical Agentic Framework for Autonomous Scientific Workflow Synthesis and Orchestration on HPC Systems",
+    "requestNumber": "EES260073",
+    "fos": "Climate and Global Dynamics",
+    "abstract": "Modern scientific discovery on high-performance computing (HPC) systems increasingly depends on\r\ncomplex, multi-stage workflows that span simulation, data analysis, machine learning, and visualization.\r\nConfiguring, submitting, monitoring, and debugging these workflows remains a major bottleneck\r\nfor domain scientists, who must reason across schedulers, container runtimes, storage tiers, MPI\r\nconfigurations, and heterogeneous accelerators. The resulting friction extends time-to-science and\r\ncauses substantial waste of allocated compute.\r\n\r\nWe propose to model DAG generation as a sequential MDP. Our existing system MARGE (Multi-\r\nAgent Reasoning for Grid/HPC Execution) is an agentic framework, developed in the PiComp Lab at\r\nOregon State University, that uses a team of specialized large language model (LLM) agents to plan,\r\nexecute, monitor, and self-correct scientific workflows on HPC and cloud HPC systems. We propose\r\nARL-Sys that uses MARL for the joint workflow and placement policy generation where MARGE\u2019s\r\nlogged runtime traces are being used for initialization. While MARGE is still reactive, it adapts within\r\na run but does not learn across runs. ARL-Sys closes that gap.",
+    "pi": "Dong, Wenqian",
+    "piInstitution": "Oregon State University",
+    "allocationType": "Discover",
+    "beginDate": "2026-04-21",
+    "endDate": "2027-04-20",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 560711
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 1000
+      },
+      {
+        "resourceId": 3197,
+        "resourceName": "Indiana Jetstream2 GPU",
+        "units": "SUs",
+        "allocation": 149289
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 73139,
+    "requestTitle": "Efficient Multimodal Language Modeling via Dynamic Expert Routing and Scalable Training",
+    "requestNumber": "CIS260790",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "This project studies how to make large language models and multimodal language models more efficient, scalable, and reliable without sacrificing performance. The primary goal is to develop training and inference methods that allocate computation dynamically, reduce GPU cost, and improve reasoning quality in both text-only and vision-language settings. The work builds on recent research in dynamic expert routing, speculative decoding, memory-efficient large-model training, and multimodal reasoning.\r\n\r\nWe will use ACCESS GPU resources to train and evaluate autoregressive language models and multimodal language models at scales beyond what local institutional resources can support. Our experiments will study efficient routing strategies for sparse or mixture-of-experts language models, scalable training methods for large-parameter models, accelerated decoding for inference, and techniques to reduce hallucination in multimodal reasoning. We will benchmark these methods on language modeling, reasoning, and vision-language tasks to understand the tradeoffs among model quality, throughput, memory footprint, and cost.\r\n\r\nThe software stack will primarily include PyTorch, Hugging Face Transformers, DeepSpeed, vLLM, FlashAttention, Triton, and standard scientific Python tools. ACCESS resources are essential because this project requires repeated large-scale ablation studies, long-context experiments, multi-GPU training runs, and extensive evaluation across text and multimodal benchmarks. The expected outcome is a set of efficient modeling methods, reproducible open-source code, and research artifacts that improve the practicality of next-generation large language and multimodal systems.",
+    "pi": "Sun, Ryan",
+    "piInstitution": "Lehigh University",
+    "allocationType": "Discover",
+    "beginDate": "2026-04-21",
+    "endDate": "2027-04-20",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 270000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 12000
+      }
+    ],
+    "publications": [
+      {
+        "title": "Expert Threshold Routing for Autoregressive Language Modeling with Dynamic Computation Allocation and Load Balancing",
+        "doi": "",
+        "publication_year": 2026,
+        "publication_type": "Other",
+        "authors": [
+          {
+            "first_name": "Hanchi",
+            "last_name": "Sun",
+            "author_order": 0
+          },
+          {
+            "first_name": "Yixin ",
+            "last_name": "Liu",
+            "author_order": 0
+          },
+          {
+            "first_name": "Yonghui",
+            "last_name": "Wu",
+            "author_order": 0
+          },
+          {
+            "first_name": "Lichao",
+            "last_name": "Sun",
+            "author_order": 0
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Description": "",
+          "Publisher": "",
+          "URL": "https://arxiv.org/abs/2603.11535"
+        }
+      }
+    ]
+  },
+  {
+    "projectId": 73103,
+    "requestTitle": "Trustworthy LLM Reasoning via Formal Argumentation and Multi-Agent Debate",
+    "requestNumber": "CIS260773",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "This project investigates how formal argumentation frameworks can improve the trustworthiness and transparency of large language model (LLM) reasoning. The work comprises three thrusts: (1) bridging natural language and formal argumentation by developing LLM-based translation between unstructured text and ASPIC- structured arguments, extending the EABIND system; (2) enhancing multi-agent LLM debate by replacing free-form discussion with structured argumentation frameworks (AFs) that mitigate known biases such as sycophancy, position bias, and rhetorical persuasion, with evaluation on CommonSenseQA, MMLU, GSM8K, and a legal reasoning dataset; and (3) benchmarking LLM long-horizon reasoning using Jubensha (Script Murder), a complex mystery role-playing game dataset of ~1,200 scripts requiring multi-document, multi-agent reasoning over extended contexts.\r\n\r\nACCESS GPU resources (primarily A100 GPUs on Delta or similar systems) will be used for fine-tuning open-source LLMs (7B-70B parameters) for argument mining, running multi-agent debate experiments with open-source models across multiple benchmarks, and evaluating long-context reasoning on the Jubensha dataset. CloudBank API credits will support experiments with frontier models. Key software includes PyTorch, Hugging Face Transformers, vLLM, and standard Python scientific computing libraries.",
+    "pi": "Liu, Haoyang",
+    "piInstitution": "University of Illinois at Urbana-Champaign",
+    "allocationType": "Discover",
+    "beginDate": "2026-04-20",
+    "endDate": "2027-04-19",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 23
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 2000
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 10049
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 73047,
+    "requestTitle": "PatchSniper: Stress-Testing and Strengthening AI-Generated Vulnerability Patches Through Guided Fuzzing and Feedback-Driven Repair",
+    "requestNumber": "CIS260733",
+    "fos": "Computer Science",
+    "abstract": "Large language models are increasingly used to automatically patch software vulnerabilities, and many such fixes have already been merged into critical open-source projects. But it remains unclear whether these patches truly fix root causes or merely mask symptoms. PatchSniper addresses this by systematically stress-testing AI-generated patches: we use the original exploit to seed a guided fuzzer that searches for bypasses, then feed structured feedback back to the AI patcher so it can iteratively strengthen its fix. In our initial evaluation of five state-of-the-art AI patching systems across 50 real-world C/C++ vulnerabilities, we found that 13\u201329% of patches could be trivially bypassed and that our feedback loop reduced that rate to zero.\r\nWe plan to use ACCESS resources primarily in the form of LLM API credits (Anthropic Claude, OpenAI GPT-4o/o3/o4-mini, and Google Gemini 2.5 Pro) to power our multi-step patching and repair pipeline. Each patching attempt involves several LLM calls for vulnerability analysis, candidate patch generation, fuzzer feedback interpretation, and iterative refinement, consuming roughly 50K\u2013150K input tokens and 10K\u201330K output tokens per attempt. Over the project's duration, we estimate 3,000\u20135,000 additional patching attempts for extended evaluation, ablation studies, and cross-model analysis. No specialized compute or storage infrastructure is required beyond API access.\r\nAll tooling and results will be released as open-source, and findings will be submitted to a top-tier security venue (targeting NDSS 2026).",
+    "pi": "Balasubramanian, Praneeth",
+    "piInstitution": "University of California, Santa Barbara",
+    "allocationType": "Discover",
+    "beginDate": "2026-04-16",
+    "endDate": "2027-04-15",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 44
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 10000
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 501
+      },
+      {
+        "resourceId": 3626,
+        "resourceName": "NCSA DeltaAI",
+        "units": "GPU Hours",
+        "allocation": 2374
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 73040,
+    "requestTitle": "Causal Evaluation of Foundation Models",
+    "requestNumber": "CIS260744",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "Foundation models show remarkable performance on predictive tasks using associative reasoning, across modalities like text and vision. This project studies whether these models can reason reliably about interventions and counterfactuals. Such interventional and \"what if\" reasoning is essential for robust decision-making. Yet, modern benchmarking methods for foundation models, which are based on correlational prediction, fail to evaluate this capability - a gap which undermines the trustworthiness and reliability of these models in safety-critical applications. \r\n\r\nFirst, we will develop a suite of intervention- and counterfactual-based benchmarks spanning text and vision. These benchmarks will encode controlled causal structures, enabling precise evaluation of models\u2019 ability to answer \u201cwhat if\u201d and \u201cwhat would have happened\u201d queries under well-defined interventions. Second, we will conduct a systematic empirical study of state-of-the-art models, evaluating their robustness and reliability under targeted perturbations, policy changes, and environment shifts. This will allow us to characterize failure modes that are invisible under standard evaluation, and to quantify the gap between predictive performance and causal reasoning.\r\n\r\nTo carry out this work, we plan to use ACCESS GPU resources for large-scale benchmark construction, synthetic data generation, multimodal processing, and evaluation. We expect to need high-memory GPUs such as NVIDIA H100s, with about 6,000 GPU hours for benchmark development and pilot studies and 12,000\u201314,000 GPU hours for full-scale evaluation. We also anticipate needing standard machine learning and multimodal software stacks, including PyTorch, Hugging Face Transformers, and related data processing and evaluation tools. In addition, we require an estimated CloudBank support of approximately $25,000 for API access to commercial frontier models so we can benchmark a broad set of systems under repeated intervention scenarios.",
+    "pi": "Bareinboim, Elias",
+    "piInstitution": "Columbia University in the City of New York",
+    "allocationType": "Discover",
+    "beginDate": "2026-04-16",
+    "endDate": "2027-04-15",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 534614
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 4000
+      },
+      {
+        "resourceId": 3031,
+        "resourceName": "NCSA Delta CPU (Delta CPU)",
+        "units": "Core-hours",
+        "allocation": 100
+      },
+      {
+        "resourceId": 3626,
+        "resourceName": "NCSA DeltaAI",
+        "units": "GPU Hours",
+        "allocation": 100
+      },
+      {
+        "resourceId": 2902,
+        "resourceName": "PSC Bridges-2 GPU (Bridges-2 GPU)",
+        "units": "GPU Hours",
+        "allocation": 100
+      },
+      {
+        "resourceId": 2932,
+        "resourceName": "PSC Bridges-2 Storage (Ocean)",
+        "units": "GB",
+        "allocation": 1000
+      },
+      {
+        "resourceId": 3827,
+        "resourceName": "Purdue Anvil AI",
+        "units": "GPU Hours",
+        "allocation": 100
+      },
+      {
+        "resourceId": 3097,
+        "resourceName": "Purdue Anvil CPU",
+        "units": "SUs",
+        "allocation": 100
+      },
+      {
+        "resourceId": 3132,
+        "resourceName": "Purdue Anvil GPU",
+        "units": "SUs",
+        "allocation": 100
+      },
+      {
+        "resourceId": 3396,
+        "resourceName": "TACC Dell/Intel Sapphire Rapids, Ice Lake, Skylake (Stampede3)",
+        "units": "Node Hours",
+        "allocation": 100
+      },
+      {
+        "resourceId": 3362,
+        "resourceName": "TAMU ACES",
+        "units": "SU",
+        "allocation": 100
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72992,
+    "requestTitle": "MedEvolve: A Unified Benchmark and Foundation Model for Self-Evolving Medical Skills in LLMs",
+    "requestNumber": "CIS260542",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "The MedEvolve project aims to develop a unified benchmark and an open-source foundation model designed to evaluate and enhance the \"self-evolving\" capabilities of Large Language Models (LLMs) in clinical settings. Current medical LLMs struggle with dynamic tool use and error correction. Our goal is to benchmark over 50 state-of-the-art LLMs on their ability to retrieve and execute from a repository of over 100,000 medical skills (e.g., ASCVD risk calculation, protein folding prediction) and iteratively refine their reasoning upon encountering errors. Subsequently, we will train \"EvolveMed-LLM,\" a 70B-parameter model specialized in self-evolution, utilizing preference optimization on expert-curated reasoning trajectories.\r\n\r\nTo achieve this, we request ACCESS resources including high-performance GPU clusters (e.g., A100/H100 nodes) for distributed training with 4000 GPU hours, and 10TB of high-speed storage for our multimodal dataset (WSI pathology images, 3D imaging, and AlphaFold PDB files). Additionally, we request CloudBank credits to access commercial LLM APIs for benchmark evaluation and synthetic trajectory generation. The project will heavily utilize software packages including PyTorch, Hugging Face Transformers, DeepSpeed for distributed training, vLLM for high-throughput inference, and agentic frameworks for skill execution.",
+    "pi": "Yan, Zhiling",
+    "piInstitution": "Lehigh University",
+    "allocationType": "Discover",
+    "beginDate": "2026-04-14",
+    "endDate": "2027-04-13",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 269483
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 8750
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 1000
+      },
+      {
+        "resourceId": 2902,
+        "resourceName": "PSC Bridges-2 GPU (Bridges-2 GPU)",
+        "units": "GPU Hours",
+        "allocation": 1000
+      },
+      {
+        "resourceId": 2932,
+        "resourceName": "PSC Bridges-2 Storage (Ocean)",
+        "units": "GB",
+        "allocation": 1000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72991,
+    "requestTitle": "AI-Driven Sink-Guided Vulnerability Discovery in Java Software at Scale",
+    "requestNumber": "CIS260723",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "Automated vulnerability discovery in Java software remains a critical challenge for software security. While fuzzing tools such as Jazzer and OSS-Fuzz have demonstrated success at scale, they depend on manually written fuzzing harnesses and hand-tuned sanitizers, creating a fundamental bottleneck: the effort required to set up and target fuzzing campaigns does not scale to the millions of open-source Java packages in active use. Recent work on LLM-assisted program analysis has shown promise in isolated tasks (e.g., code summarization, test generation), but no end-to-end pipeline yet exists that leverages AI agents to automatically identify security-relevant code, verify exploitability, and synthesize targeted fuzzing harnesses without human intervention.\r\n\r\nWe propose to build and evaluate an AI-driven pipeline for automated, sink-guided vulnerability discovery in Java software at scale. The pipeline uses LLM agents at three critical stages: (1) an agentic build system that autonomously compiles diverse Java projects inside Docker containers, (2) an LLM-assisted dataflow verification agent that triages static analysis findings to distinguish true vulnerability candidates from benign sink usage, and (3) an LLM-based harness generation agent that synthesizes targeted Jazzer fuzzing harnesses from verified dataflows. This work falls under the NAIRR focus area of **AI for science and engineering**, specifically applying foundation models to automate security-critical software analysis tasks that currently require deep domain expertise. The AI/ML component is central: each pipeline stage is driven by LLM agents with tool-call access to build environments, source code, and compilation feedback, and the quality of their output directly determines pipeline yield.",
+    "pi": "Kattimuttathu Suresh, Suraj",
+    "piInstitution": "University of California, Santa Barbara",
+    "allocationType": "Discover",
+    "beginDate": "2026-04-14",
+    "endDate": "2027-04-13",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 349999
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 10000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72867,
+    "requestTitle": "Automated Discovery of Network-Layer Interference",
+    "requestNumber": "CIS260591",
+    "fos": "Computer Science",
+    "abstract": "We propose to research and build an open-source system that uses large language models (LLMs) to automatically discover, classify, and characterize emerging forms of information suppression and network-layer availability interference across the Internet stack. Rather than focusing only on evasion after a technique is already understood, this project creates a continuous discovery pipeline that identifies how filtering systems disrupt traffic at multiple layers, including DNS, TCP/IP, TLS, HTTP, and QUIC. The system will help researchers and resilience-tool developers detect previously unseen interference tactics more quickly, understand how they operate, and reduce the time required to design effective responses. By combining active network measurements with LLM-guided experiment design, the project aims to make the study of evolving interference more systematic, scalable, and timely.",
+    "pi": "Chai, Zimo",
+    "piInstitution": "University of California, Berkeley",
+    "allocationType": "Discover",
+    "beginDate": "2026-04-06",
+    "endDate": "2027-04-05",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 0
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 18750
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72838,
+    "requestTitle": "Grounding Large Language Models with Physical Laws",
+    "requestNumber": "CIS260624",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "This project develops novel algorithms to steer large language models (LLMs) toward physically consistent, trustworthy reasoning. Despite their strong performance on mathematical and scientific benchmarks, current LLMs frequently produce outputs that violate fundamental physical principles\u2014generating implausible predictions, inconsistent unit analyses, and reasoning chains that contradict conservation laws. We address this gap through constraint-aware fine-tuning and inference-time steering methods applied to open-weight LLMs (LLaMA, Gemma, Qwen3.5) across multiple model scales. Our approach integrates physical priors such as conservation of energy, dimensional consistency, and symmetry constraints into the fine-tuning process via parameter-efficient transfer learning (LoRA/QLoRA). We evaluate on the MATH-500 and GPQA benchmarks to measure improvements in both mathematical reasoning and graduate-level scientific question answering. We request approximately 20,000 GPU-hours on Delta GPU nodes for fine-tuning experiments, inference evaluation, and hyperparameter ablations using PyTorch and the HuggingFace ecosystem. This work is supported by NSF award IIS-2146343.",
+    "pi": "Yu, Rose",
+    "piInstitution": "University of California, San Diego",
+    "allocationType": "Discover",
+    "beginDate": "2026-04-06",
+    "endDate": "2027-04-05",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 393648
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 2000
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 4145
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72770,
+    "requestTitle": "Wasserstein-Geodesic Token Alignment for Physics-Plausible Video Generation",
+    "requestNumber": "CIS260584",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "The project is aimed at addressing the fundamental geometric flaw in the current best-performing video representation alignment techniques for video diffusion model (VDM) fine-tuning. VideoREPA, the current best method for injecting physical knowledge into VDMs, aligns intermediate VDM representations with the video foundation model (VFM) representations using Token Relation Distillation (TRD). TRD calculates the pairwise cosine similarity matrices for both models separately and then seeks to minimize their L1 distance. We found two major problems with the current method, which compound to hinder its performance in effectively injecting physical knowledge.\r\n\r\n The project applies these methods to surgical video generation on the Cataract-101 dataset, with evaluation spanning generation quality (FVD), physics plausibility (object contact prediction), and downstream surgical phase recognition.",
+    "pi": "PATEL, VISHAL",
+    "piInstitution": "Johns Hopkins University",
+    "allocationType": "Discover",
+    "beginDate": "2026-03-31",
+    "endDate": "2027-03-30",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 350071
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 5000
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 6000
+      },
+      {
+        "resourceId": 3626,
+        "resourceName": "NCSA DeltaAI",
+        "units": "GPU Hours",
+        "allocation": 4124
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72682,
+    "requestTitle": "The Impact of LLMs on Skill Demand in Labor Market",
+    "requestNumber": "SOC260024",
+    "fos": "Economics and Business",
+    "abstract": "Generative AI is reshaping white-collar work at scale, yet the gap between what large language models can theoretically do and what employers are actually demanding remains to be explored. Job postings offer a real-time window into shifting employer skill signals, and prior work has shown that these signals respond durably to technological change and carry through to measurable labor market outcomes. Our research examines how generative AI has shifted employer skill demand across the occupational preparation spectrum, using approximately a dataset of ~120 million job postings that were posted between Jan 2019 and Jan 2026. We will leverage the AI Occupational Exposure index (Felten et al., 2021), which rates occupations by the degree to which recent AI progress overlaps with the abilities each occupation requires, and the GPT-4 (\u03b2) measure (Eloundou et al., 2023), which scores occupations by the share of tasks where LLM access could reduce completion time by at least 50 percent, to capture how much an occupation is impacted by generative AI. We will extract skills from job descriptions using the Lightcast skill extractor and mapped to ten Deming and Kahn (2018) categories. We will examine heterogeneity across O*NET job zones, which classify occupations by required education, training, and experience, ranging from Zone 2 (high school diploma) through Zone 5 (graduate degree) (O*NET OnLine Help: Job Zones, 2026).\r\n\r\nWe have preliminary results on a smaller sample of the data but want to validate our results with the entire dataset. \r\n\r\nWe need the ACCESS resources in order to handle the computationally heavy task of skill extraction and skill categorization. We will be carrying out the data processing and extraction using jupyter notebooks.",
+    "pi": "Singh, Tanya",
+    "piInstitution": "Rensselaer Polytechnic Institute",
+    "allocationType": "Discover",
+    "beginDate": "2026-03-26",
+    "endDate": "2027-03-25",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 710000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 1000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72510,
+    "requestTitle": "Continual LLM Collaboration with Meta Reinforcement Learning",
+    "requestNumber": "CIS260475",
+    "fos": "Computer Science",
+    "abstract": "Recent work on multi-LLM systems studies how to improve coordination among LLM agents, and prior results show that Multi-Agent Reinforcement Learning (MARL) can effectively optimize decentralized collaboration across tasks like writing, coding, and games. However, most MARL methods assume fixed environments, while real-world settings require adaptation to changing conditions. This project addresses that gap by using Meta-Reinforcement Learning to enable LLM agents to adapt to evolving tasks and environments, while also tackling challenges like catastrophic forgetting and maintaining relevant information over long interactions.",
+    "pi": "Amato, Christopher",
+    "piInstitution": "Northeastern University",
+    "allocationType": "Discover",
+    "beginDate": "2026-03-18",
+    "endDate": "2027-03-17",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 200103
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 2000
+      },
+      {
+        "resourceId": 3626,
+        "resourceName": "NCSA DeltaAI",
+        "units": "GPU Hours",
+        "allocation": 3524
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72471,
+    "requestTitle": "AI-Powered Automated Discovery of Internet Suppression Evasion Strategies",
+    "requestNumber": "CIS260413",
+    "fos": "Computer Science",
+    "abstract": "The project aims to explore the impact and opportunities that arise from automating the discovery of Internet suppression evasion strategies using large language models (LLMs). Internet suppression is a growing global challenge: nation-states deploy Deep Packet Inspection (DPI) systems that block traffic across DNS, HTTP, TLS, QUIC, and TCP/IP. Discovering new circumvention strategies is currently manual and slow, often leaving vulnerable users without access for extended periods after censors deploy new blocking techniques. The combination of LLM-driven program synthesis and evolutionary\r\nsearch offers a new opportunity to systematically discover evasion methods across the full network stack, including encrypted protocols like TLS and QUIC, by expressing strategies as short programs that craft network packets in unusual ways and iteratively refining them based on feedback from testing against censors.\r\n\r\nOver the next year, the project's primary goal is to measure, implement, and validate an LLM-driven evolutionary system for Internet suppression evasion. Our focus will be on building on an evolutionary framework with suppression-specific evaluation modules, developing protocol-specific seed programs and evaluators for DNS, HTTP, TLS, and QUIC, and running discovery campaigns against both simulated censors and real suppression infrastructure. \r\n\r\nWe request two categories of ACCESS resources via CloudBank (1) AWS: We need Amazon EC2 (or equivalent) capacity to run evaluation instances in multiple regions worldwide. Suppression behavior varies by geography; testing from within or near censoring regions is essential to validate evasion strategies against real DPI infrastructure. EC2 instances in relevant regions will run our evaluator and packet-capture tooling. (2) AZURE: We also require access to closed-source large language models via the Microsoft Azure AI Foundry API. These models are a necessary component of our experimental pipeline, where they will be used to drive the evolutionary search framework underlying our experiments. In particular, the models will support iterative generation, refinement, and selection processes used to explore and optimize candidate evasion strategies.",
+    "pi": "Houmansadr, Amir",
+    "piInstitution": "University of Massachusetts, Amherst",
+    "allocationType": "Discover",
+    "beginDate": "2026-03-17",
+    "endDate": "2027-08-31",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 150000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 15000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72422,
+    "requestTitle": "Democratized Cyberinfrastructure for Open Discovery to Enable Research (DeCODER)",
+    "requestNumber": "EES260047",
+    "fos": "Geophysics and Geochemistry",
+    "abstract": "The Democratized Cyberinfrastructure for Open Discovery to Enable Research (DeCODER) project develops open cyberinfrastructure to improve discovery and reuse of scientific data across distributed repositories. DeCODER expands the EarthCube GeoCODES framework and community to standardize how data and tools are described using \u201cscience-on-schema,\u201d enabling search engines and APIs to index datasets across multiple data facilities and scientific domains. By exposing datasets, notebooks, and computational resources through common schema standards, DeCODER enables cross-domain discovery and integration of geoscience data and tools from distributed repositories, supporting research communities including ecological forecasting, earth surface processes, and deep ocean observing. The ACCESS allocation will support several operational components: (1) ingestion pipelines that crawl partner repositories adopting science-on-schema metadata; (2) indexing and graph-building processes that generate searchable registries of datasets, tools, and notebooks; (3) analytics and testing environments used by the DeCODER team and community contributors; and (4) development resources used to implement new capabilities. These workloads include periodic large-scale re-indexing of partner repositories, automated schema validation, and computational experiments evaluating new discovery and integration services.",
+    "pi": "Kirkpatrick, Christine",
+    "piInstitution": "University of California, San Diego",
+    "allocationType": "Discover",
+    "beginDate": "2026-03-13",
+    "endDate": "2027-03-12",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 0
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 18750
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72405,
+    "requestTitle": "Strategic Reasoning and Communication in LLM Agents",
+    "requestNumber": "CIS260435",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "This project studies the emerging phenomenon of LLM-to-LLM strategic communication in high-stakes domains such as health insurance claims, hiring, and compliance, where AI agents increasingly generate and evaluate persuasive information on behalf of institutions and individuals. While classical theory treats communication as either cheap talk (unverifiable messages) or full disclosure (verifiable facts), many real-world settings combine verifiable evidence with subjective narratives, creating complex strategic environments that current models do not capture. To address this gap, the project develops a game-theoretic framework for analyzing how LLM agents strategically construct and interpret mixed-credibility messages under varying verification tools. The framework will be used to evaluate frontier LLMs and identify their emergent strategic behaviors and responses to information credibility. Building on these insights, the project will design a multi-agent reinforcement learning (MARL) approach to improve LLM agents\u2019 strategic reasoning and communication capabilities, fine-tune open-source models, and rigorously assess whether the proposed methods produce more reliable and aligned agent interactions in consequential decision-making contexts.",
+    "pi": "Zilberstein, Shlomo",
+    "piInstitution": "University of Massachusetts, Amherst",
+    "allocationType": "Discover",
+    "beginDate": "2026-03-11",
+    "endDate": "2027-03-10",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 466656
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 3250
+      },
+      {
+        "resourceId": 3626,
+        "resourceName": "NCSA DeltaAI",
+        "units": "GPU Hours",
+        "allocation": 1150
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72349,
+    "requestTitle": "Spectrum Sharing and Digital Twin Emulation",
+    "requestNumber": "CIS260414",
+    "fos": "Computer Science",
+    "abstract": "The unprecedented growth of wireless connectivity and increasing demand for high data rates necessitate a transition to the FR3 frequency band (7-24 GHz), which offers the combined benefits of extensive coverage, high capacity, and ultra-fast data rates. This project addresses the critical need for enhanced Spectrum Access Systems (SAS) within the FR3 band to ensure efficient coexistence among its diverse applications, such as mobile satellite services, radio astronomy, and various federal and commercial operations. The project undertakes the development of a precise wireless digital twin to accurately model signal propagation and enable spectrum management systems to improve spectrum sharing requests for general users, as well as identify optimal bands at any given time and location, allowing more effective channel requests from access systems.",
+    "pi": "Jamieson, Kyle",
+    "piInstitution": "Princeton University",
+    "allocationType": "Discover",
+    "beginDate": "2026-03-09",
+    "endDate": "2027-03-08",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 670000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 2000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72248,
+    "requestTitle": "Towards Next-Generation Multi-Agent Collaboration Paradigms",
+    "requestNumber": "CIS260347",
+    "fos": "Computer Science",
+    "abstract": "This project develops efficient collaboration methods for large language model (LLM)\u2013based multi-agent systems, focusing on adaptive communication, dynamic task allocation, and shared coordination to improve scalability and reliability beyond current prompt-engineered approaches. ACCESS resources will be used to run large-scale GPU experiments that involve simultaneous fine-tuning of multiple LLM agents, training coordination modules, and conducting extensive multi-agent simulations and evaluation. This work aims to advance efficient and robust collective intelligence for complex AI applications.",
+    "pi": "Sun, Weixiang",
+    "piInstitution": "University of Notre Dame",
+    "allocationType": "Discover",
+    "beginDate": "2026-03-03",
+    "endDate": "2027-03-02",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 351689
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 8291
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 1000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72221,
+    "requestTitle": "CAPTIVATE-KY",
+    "requestNumber": "EES260037",
+    "fos": "Climate and Global Dynamics",
+    "abstract": "CAPTIVATE KY aims to cultivate collaboration in environmental preparedness and resilience research by creating and sustaining an open data and communication network for more effective coordination of R&D and education across the Commonwealth of Kentucky. The project addresses specific infrastructure challenges by developing a dedicated climate and environmental (C&E) science gateway\u2014the CAPTIVATE Databank\u2014to host, share, manage, and support scientists and engineers working with large-scale environmental data. Our plan is to begin simple and expand over time, ultimately building a powerful AI Data Analytics-Ready System. Initially, we require ACCESS resources to support a basic web portal providing search capabilities for C&E data (including links to external systems such as KGS and Mesonet), user-friendly visualization tools such as Jupyter Notebooks and RStudio, a collaboration platform for researchers to communicate and share data, and an educational section supporting C&E-oriented STEM lesson plans for middle and high school educators. As the project grows, we plan to expand both compute and storage capacity to meet the needs of EPSCoR CLIMBS researchers and other regional C&E users identified in the project.",
+    "pi": "Brogna, Hunter",
+    "piInstitution": "Kentucky Science & Technology Corporation",
+    "allocationType": "Discover",
+    "beginDate": "2026-02-27",
+    "endDate": "2027-02-26",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 0
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 18750
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72183,
+    "requestTitle": "Scaling up Query Optimization using Distributed Program Synthesis",
+    "requestNumber": "CIS260305",
+    "fos": "Computer Science",
+    "abstract": "This project constitutes the core of my Ph.D. dissertation and investigates scalable query optimization using search-based program synthesis. Building on prior work that established the feasibility of synthesis-based optimization and introduced offline acceleration techniques, the current phase focuses on scaling online synthesis through distributed computation by reformulating it as a computation graph and developing distributed scheduling algorithms.\r\n\r\nACCESS resources will be used to iterate on the system development and conduct large-scale experiments on standard database benchmarks, including TPC-H, TPC-DS, and the Join Order Benchmark. High-core-count CPU nodes and large shared-memory configurations are required to evaluate scalability across abstraction granularities and parallel configurations, while storage resources will support benchmark datasets, synthesis artifacts, and experimental logs. Slurm, OpenMP, OpenMPI, C++ tool chain, and PostgreSQL are needed.\r\n\r\nThe objective is to systematically evaluate the scalability and robustness of distributed synthesis-based query optimization on realistic workloads as part of my doctoral research.",
+    "pi": "Dong, Rui",
+    "piInstitution": "University of Michigan",
+    "allocationType": "Discover",
+    "beginDate": "2026-02-25",
+    "endDate": "2027-02-24",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 0
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 18750
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72170,
+    "requestTitle": "Linguistically Grounded Dialect Modeling for Robust AI Systems",
+    "requestNumber": "CIS260295",
+    "fos": "Applied Computer Science",
+    "abstract": "Research Objectives:\r\nLarge language models and automated speech recognition systems are increasingly deployed in consequential real-world contexts, yet their linguistic representations are built predominantly on majority dialect text and speech. This creates a fundamental robustness problem: when a system has not accurately learned the grammar of a dialect, every downstream task that processes speakers of that dialect \u2014 transcription, classification, summarization, inference \u2014 inherits that error. This project addresses two concrete, tractable problems that a robust dialect modeling infrastructure would solve.\r\nThe first is a problem of AI robustness. Current NLP systems do not perform reliably on African American English, one of the most linguistically well-documented varieties of American English. This is not because AAE is irregular or unpredictable \u2014 it has a well-described, rule-governed grammar \u2014 but because the tools needed to represent and evaluate that grammar computationally do not yet exist at the scale and reliability modern AI systems require. Any practitioner deploying a language model in a context where AAE speakers are present is working with a system whose linguistic foundations are incomplete. Fixing this requires building better representations from the ground up.\r\nThe second is a problem of scientific infrastructure for linguistics. Quantifying dialect usage in naturalistic speech is a longstanding methodological challenge in variationist sociolinguistics. Researchers studying language change, dialect contact, or the social meaning of linguistic variation need reliable, scalable tools for labeling and measuring dialect features in large corpora. Currently, such tools require extensive manual annotation, limiting the scale at which linguistic hypotheses can be tested. Computational tools that automate this process with high accuracy would substantially expand what is possible in the science of language.\r\nWe aim to address both problems by building a Dialect Density Measure (DDM) for AAE: a validated computational pipeline that quantifies the degree of AAE feature usage in transcribed speech by detecting morphosyntactic, phonological, and phonetic features at scale. The DDM has two direct applications. First, it provides a diagnostic instrument for evaluating and improving the robustness of AI systems to dialectal variation \u2014 enabling researchers and developers to identify precisely where models fail on AAE and measure progress as systems improve. Second, it provides the linguistics community with an open-source tool for large-scale dialect labeling, enabling new empirical studies of language variation that are currently infeasible due to annotation bottlenecks.\r\nTo build the DDM, we first develop a linguistically grounded, multi-label classifier for morphosyntactic features of AAE in transcribed speech, extending an existing 17-feature taxonomy into a more comprehensive feature set motivated by decades of variationist sociolinguistic research. We evaluate fine-tuned transformer models (RoBERTa, ModernBERT) and prompted LLMs (GPT-4/5, LLaMA) on feature detection reliability, conducting systematic error analysis and clause-level disambiguation experiments to identify where and why model representations break down. We then integrate text-based grammatical features with phonological and phonetic cues from audio into a unified DDM pipeline, validate it against human linguistic judgment, and release it publicly as an open-source tool. We estimate the project to have a duration of 12 months. The final two months will be dedicated to open-source release and submission of results to leading venues including ACL, EMNLP, NAACL, and journals spanning computational linguistics and the science of language.\r\n\r\nResource Estimate:\r\nBuilding the DDM requires large-scale API compute at multiple stages: evaluating prompted LLMs on AAE feature classification across annotated corpora with clause-level multi-label outputs, running DDM inference over large naturalistic speech corpora, and iterative pipeline validation. We estimate total API costs at approximately $40,000, to be accessed via CloudBank through ACCESS.\r\n\r\nTeam:\r\nMarie Tano is a PhD student in Linguistics at Stanford University. Her research focuses on the computational modeling of African American English, NLP evaluation, and the science of language variation. Her work has been published in leading linguistics venues including the Journal of English Linguistics, Linguistics Vanguard, Language, College Composition and Communication, and American Speech, and presented at top computational linguistics conferences including EMNLP. She has conducted research at IBM, Google Research, and the Brookings Institution, where she developed large-scale bias evaluation pipelines, LLM evaluation methods, and AI policy frameworks. She is supported by the NSF Graduate Research Fellowship, the Stanford DARE Doctoral Fellowship, the Stanford RAISE Doctoral Fellowship, and the Stanford EDGE Doctoral Fellowship, and is a recipient of the Stanford HAI Tech Ethics and Policy Fellowship.\r\nDan Jurafsky is Professor of Computer Science, Linguistics, and the Reynolds Professor in Humanities at Stanford University. He is the recipient of a 2002 MacArthur Fellowship; a member of the American Academy of Arts and Sciences; a fellow of the Association for Computational Linguistics, the Linguistic Society of America, and the American Association for the Advancement of Science; the co-author of the textbook Speech and Language Processing; and co-creator of the first massively open online course in NLP.",
+    "pi": "Tano, Marie-Emmanuelle",
+    "piInstitution": "Stanford University",
+    "allocationType": "Discover",
+    "beginDate": "2026-02-24",
+    "endDate": "2027-02-23",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 187320
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 14067
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72139,
+    "requestTitle": "Establishing Safe Multi-Agent Systems",
+    "requestNumber": "CIS260280",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "This proposal develops a principled, scalable evaluation and auditing pipeline for trustworthy LLM-powered multi-agent systems, targeting communication-driven risks such as persuasion/belief manipulation, privacy leakage, security failures, and collusion that degrades intended cooperative outcomes. It builds on prior MAS safety infrastructure (e.g., Terrarium for modular safety/privacy/security testbeds and Colosseum for DCOP-grounded collusion auditing) to (1) establish a benchmark and leaderboard for auditing collusion across model families, (2) create communication- and system-level mitigations for real-time detection and reduction of collusive behavior, and (3) investigate identity and trust mechanisms for longer-term, decentrally-owned agent teams. ACCESS resources will be used to run high-throughput, parallel multi-agent simulations and evaluations: CloudBank/API access will support closed-source model experimentation at scale, while high-VRAM GPU nodes (preferably A100/H100/H200-class) will enable local hosting of open-source models. Required software packages include the Terrarium/Colosseum codebases and standard Python ML/serving tooling such as PyTorch, Hugging Face Transformers, and vLLM (or similar inference servers).",
+    "pi": "Nakamura, Mason",
+    "piInstitution": "University of Massachusetts, Amherst",
+    "allocationType": "Discover",
+    "beginDate": "2026-02-20",
+    "endDate": "2027-02-19",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 501800
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 6205
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72041,
+    "requestTitle": "Learning to Coordinate: Scalable Reinforcement Learning for Multi-Agent Large Language Models",
+    "requestNumber": "CIS260232",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "Multi-agent large language models (LLMs) promise powerful collective reasoning but remain difficult to train reliably in multi-turn interaction settings using existing reinforcement learning methods such as PPO and GRPO. Challenges including inaccurate credit assignment, long-horizon dependencies, and reward misattribution often lead to training instability and reasoning collapse. This project aims to develop scalable and stable reinforcement learning algorithms for multi-agent LLM systems operating in both cooperative and competitive environments. The approach combines a systematic analysis of failure modes in current training pipelines with the design of improved learning mechanisms that provide turn-level and agent-specific feedback. The proposed methods will be evaluated in cooperative frameworks such as Multi-Agent Debate and AutoGen, as well as in competitive strategic game environments, using established reasoning benchmarks. The expected outcome is a robust reinforcement learning framework that enables reliable, generalizable multi-agent reasoning across diverse interaction settings.",
+    "pi": "Zilberstein, Shlomo",
+    "piInstitution": "University of Massachusetts, Amherst",
+    "allocationType": "Discover",
+    "beginDate": "2026-02-13",
+    "endDate": "2027-02-12",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 598682
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 2000
+      },
+      {
+        "resourceId": 3132,
+        "resourceName": "Purdue Anvil GPU",
+        "units": "SUs",
+        "allocation": 100
+      },
+      {
+        "resourceId": 3396,
+        "resourceName": "TACC Dell/Intel Sapphire Rapids, Ice Lake, Skylake (Stampede3)",
+        "units": "Node Hours",
+        "allocation": 1011
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72040,
+    "requestTitle": "Security of Reasoning LLMs in Agentic Systems",
+    "requestNumber": "CIS260231",
+    "fos": "Computer Science",
+    "abstract": "Reasoning language models are being integrated in modern applications, chatbots, agentic systems, autonomous systems. We plan to study resource-exhaustion and inference-time scaling attacks: how can adversaries exploit the reasoning and inference-time scaling capabilities of RLMs to increase cost, latency, and failure rates in real-world RLM agents, and what mitigations (e.g., adaptive budgets, early-exit criteria, anomaly detection, and robust prompt/tooling constraints) can defend against these attacks?\r\nAnother direction we plan to investigate is how to mitigate attacks by AI agents on web infrastructure: how can adversaries leverage the advanced reasoning abilities of RLM agents to impersonate benign users and attack or circumvent existing infrastructure. We will design and evaluate systems that make infrastructure resilient via non-interactive reasoning challenges.",
+    "pi": "Bagdasarian, Eugene",
+    "piInstitution": "University of Massachusetts, Amherst",
+    "allocationType": "Discover",
+    "beginDate": "2026-02-13",
+    "endDate": "2027-02-12",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 703332
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 1000
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 100
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 72006,
+    "requestTitle": "Enabling Communication in Multi-Agent VLAs",
+    "requestNumber": "CIS260215",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "Vision\u2013language\u2013action models (VLAs) unify perception, language, and control to enable general-purpose robotic behavior, yet scaling single-agent VLAs to high-dimensional tasks introduces prohibitive data and action-space bottlenecks. This project develops multi-agent VLA architectures with explicit, efficient communication mechanisms that support real-time coordination without relying on long-form natural language. The proposed approach combines offline trajectory annotation using compact coordination vocabularies with multi-agent reinforcement learning to learn scalable communication protocols. The resulting models will be evaluated on a suite of multi-agent robotics tasks in IsaacLab, measuring coordination efficiency, generalization, and robustness. The work requires fine-tuning and evaluating large-scale VLAs using high-VRAM GPUs (preferably NVIDIA A100, H100, or H200) and approximately 9 TB of storage, with an estimated allocation of 2,000 GPU hours for architecture development, 8,000 GPU hours for multi-task training and evaluation, and 2,000 GPU hours for scaling single-agent VLAs to 1,000 actions.",
+    "pi": "Zilberstein, Shlomo",
+    "piInstitution": "University of Massachusetts, Amherst",
+    "allocationType": "Discover",
+    "beginDate": "2026-02-12",
+    "endDate": "2027-02-11",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 369231
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 5063
+      },
+      {
+        "resourceId": 3197,
+        "resourceName": "Indiana Jetstream2 GPU",
+        "units": "SUs",
+        "allocation": 0
+      },
+      {
+        "resourceId": 3031,
+        "resourceName": "NCSA Delta CPU (Delta CPU)",
+        "units": "Core-hours",
+        "allocation": 24327
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 1041
+      },
+      {
+        "resourceId": 3626,
+        "resourceName": "NCSA DeltaAI",
+        "units": "GPU Hours",
+        "allocation": 538
+      },
+      {
+        "resourceId": 3396,
+        "resourceName": "TACC Dell/Intel Sapphire Rapids, Ice Lake, Skylake (Stampede3)",
+        "units": "Node Hours",
+        "allocation": 200
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 71900,
+    "requestTitle": "Global dryland intermittent streams dynamic analysis",
+    "requestNumber": "BIO260058",
+    "fos": "Ecology",
+    "abstract": "Rivers and streams are two of the key components of global water and biogeochemical cycle, and are especially important in the drylands where a disproportionate contribution to carbon cycle was observed. However, how the rivers and streams dynamics cross space and time remain unknown. This project leverage the big-data remote sensing observations and Geospatial AI techniques to help us better understand how the rivers and streams change over time. Stakeholders can directly benefit from our study to use the information to better manage water resources and prepare for natural disaster such as drought and flooding.",
+    "pi": "Jiao, Wenzhe",
+    "piInstitution": "Texas A&M University",
+    "allocationType": "Discover",
+    "beginDate": "2026-02-04",
+    "endDate": "2027-02-03",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 119401
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 11511
+      },
+      {
+        "resourceId": 3196,
+        "resourceName": "Indiana Jetstream2",
+        "units": "SUs",
+        "allocation": 14158
+      },
+      {
+        "resourceId": 3197,
+        "resourceName": "Indiana Jetstream2 GPU",
+        "units": "SUs",
+        "allocation": 136001
+      },
+      {
+        "resourceId": 3229,
+        "resourceName": "Indiana Jetstream2 Storage",
+        "units": "GB",
+        "allocation": 20000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 71759,
+    "requestTitle": "Collaborative Research: CIRC: Dev: UnionLabs: Facilitating Shared Access to Heterogeneous Wireless Testbeds Through Grassroots-Driven Federation",
+    "requestNumber": "ELE260002",
+    "fos": "Electrical, Electronic, and Information Engineering",
+    "abstract": "Project Overview and Goals\r\n\r\nSupported by the NSF CIRC program, this project aims to design, implement, and operate UnionLabs, a cloud-based federation and resource-sharing platform that enables secure, remote access to heterogeneous NextG and IoT wireless testbeds across multiple institutions. Through a unified web portal, UnionLabs abstracts complex backend operations, such as testbed registration, container image management, automation, namespace association, and remote access, allowing researchers to integrate multiple testbeds and launch experiments with minimal configuration overhead. \r\n\r\nThe ultimate goal is to lower the barrier to entry for large-scale, reproducible wireless experimentation, while fostering a sustainable research community around shared NextG and IoT infrastructure. The platform supports both cloud-hosted and geographically distributed edge testbeds, enabling scalable experimentation workflows that would otherwise be difficult to deploy and manage.\r\n\r\nPlanned Use of ACCESS Resources\r\n\r\nACCESS cloud resources will be used to support the core backend infrastructure of the UnionLabs platform, primarily through Amazon Web Services (AWS). Specifically:\r\n\r\n* Compute (EC2): Used to provision on-demand cloud instances that support scalable, bidirectional communication between the UnionLabs cloud backend and distributed edge testbeds. These instances also host automation services and user-triggered experiment workflows.\r\n\r\n* Container Infrastructure (ECR): Provides centralized storage for Docker container images used by researchers to deploy experiments across cloud and edge environments. Expanded capacity is required to support heterogeneous testbeds and user-defined workloads.\r\n\r\n* Storage (S3): Used to manage static web assets, user file exchanges, experiment bundles, configuration artifacts, and system logs generated by large-scale experimentation.\r\n\r\n* Automation Services (CodeBuild): Enables continuous integration and automation pipelines, including Docker image builds, secure uploads to ECR, and dynamic provisioning of EC2 instances in response to user demand.\r\n\r\n* Relational Database (RDS): Supports platform metadata, user management, experiment tracking, and system state persistence.",
+    "pi": "Guan, Zhangyu",
+    "piInstitution": "University of Minnesota",
+    "allocationType": "Discover",
+    "beginDate": "2026-01-27",
+    "endDate": "2027-01-26",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 0
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 18750
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 71752,
+    "requestTitle": "Nexus: Developing and Operating a Federated Compute Infrastructure",
+    "requestNumber": "CIS260096",
+    "fos": "Applied Computer Science",
+    "abstract": "Nexus is a Category I ACCESS resource designed to support data-intensive, AI-driven, and interdisciplinary research. A core goal of Nexus is to enable federated computing, allowing researchers to seamlessly use local, cloud, and national-scale ACCESS resources together as part of a single workflow. This allocation is requested to establish and validate federation capabilities between Nexus, CloudBank 2, and existing ACCESS resources, with an initial focus on Delta and Delta AI. Today, researchers often prototype work on cloud or local systems and then manually migrate workflows to HPC resources, creating friction and limiting effective use of national cyberinfrastructure. Nexus aims to remove these barriers by providing a unified software layer that coordinates workflows, data movement, and execution across resources. ACCESS resources will be used for development, testing, and early operational validation of this federation model.",
+    "pi": "Marru, Suresh",
+    "piInstitution": "Georgia Institute of Technology",
+    "allocationType": "Discover",
+    "beginDate": "2026-01-27",
+    "endDate": "2027-01-26",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 170000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 10000
+      },
+      {
+        "resourceId": 3196,
+        "resourceName": "Indiana Jetstream2",
+        "units": "SUs",
+        "allocation": 70000
+      },
+      {
+        "resourceId": 3197,
+        "resourceName": "Indiana Jetstream2 GPU",
+        "units": "SUs",
+        "allocation": 80000
+      },
+      {
+        "resourceId": 3229,
+        "resourceName": "Indiana Jetstream2 Storage",
+        "units": "GB",
+        "allocation": 30000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 71737,
+    "requestTitle": "CAREER: Understanding and Ensuring Secure-by-design Microarchitecture in Modern Era of Computing",
+    "requestNumber": "CIS260090",
+    "fos": "Computer Science",
+    "abstract": "Microarchitectural attacks, such as timing side channels and covert channels, pose growing security threats to modern computing systems by exploiting subtle hardware behaviors to leak sensitive information or enable unauthorized communication. As processors and accelerators rapidly incorporate new microarchitectural features, the potential attack surface continues to expand, making manual security evaluation increasingly impractical. This project aims to systematically understand and explore microarchitectural vulnerabilities in modern CPUs and GPUs, develop automated reasoning techniques to identify new leakage behaviors, and design low-overhead architectural and system-level mitigation strategies to prevent information leakage. ACCESS resources will be used to conduct this research on state-of-the-art server-class hardware, leveraging both cloud-based servers and high-performance computing (HPC) platforms that provide powerful processing capabilities for scalable microarchitectural modeling, vulnerability analysis, and experimental validation. The computational capacity and hardware diversity available through ACCESS are essential for evaluating security risks and defenses across realistic processor designs and configurations that cannot be supported by local infrastructure",
+    "pi": "Yao, Fan",
+    "piInstitution": "University of Central Florida",
+    "allocationType": "Discover",
+    "beginDate": "2026-01-26",
+    "endDate": "2027-01-25",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 751360
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 18716
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 71622,
+    "requestTitle": "CRII: SaTC: Towards Cost-Efficient MPC for Cloud Data Science",
+    "requestNumber": "CIS260054",
+    "fos": "Computer Science",
+    "abstract": "Collaborative data science leads to scientific advancement: the better the data, the better the science. Cryptographic protocols such as secure multiparty computation (MPC) enable collaborative data science on private datasets for richer scientific discovery, especially in fields with downstream societal relevance such as genomics. MPC, however, incurs non-trivial computational overhead; so, in the face of increasing cloud computing costs, data scientists are disincentivized from adopting MPC. The objective of this project is to advance knowledge in private, collaborative computation by developing techniques that reduce the cost of practical MPC for data science in the cloud. The project's novelties are providing valuable insights into the real-world characteristics of private computation on data science tasks and instantiating the first cost-efficient protocol for cloud MPC. The project's broader significance and importance are minimizing the costs of generating the transformative scientific insights enabled by private, collaborative data science, thereby making judicious use of limited resources to achieve the greatest impact.\r\n\r\nThe project uses ACCESS resources through the use of spot instances, which are heavily discounted cloud instances with the caveat that they can be revoked (or shut down) at any time. The project studies how dynamic MPC -- a theoretical primitive that allows computing nodes to enter and exit during MPC -- can be deployed to handle this revocation. The project provides the first comprehensive analysis of dynamic MPC in practice, evaluating these protocols on representative data science workloads via ACCESS cloud instances. Then, it applies these experimental insights to develop the first MPC system specifically tailored for spot instances, adapting dynamic MPC techniques to continue computation even when spot nodes are revoked. ACCESS resources will be used in the evaluation of this novel MPC system. By building MPC on top of spot instances, the project lays the foundation for an open-source, cost-efficient platform for large-scale data science over sensitive datasets, which will empower greater scientific discovery without compromising privacy.",
+    "pi": "Jois, Tushar",
+    "piInstitution": "CUNY The City College of New York",
+    "allocationType": "Discover",
+    "beginDate": "2026-01-20",
+    "endDate": "2027-01-19",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 676680
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 1833
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 71565,
+    "requestTitle": "Cutting Too Deep: Tracking a Decade of Benign Lung Resections After the Rise of LDCT Cancer Screening",
+    "requestNumber": "MED260005",
+    "fos": "Clinical Medicine",
+    "abstract": "This project uses ACCESS computing resources to analyze the SEER-Medicare dataset and measure how often benign lung resections occur in the era of low-dose CT screening, while evaluating the real-world impact of these operations on older adults nationwide. By extending earlier benchmarking work to a larger, more representative population, the study will quantify postoperative outcomes, map the distribution of benign diagnoses, examine demographic and geographic disparities, and run sensitivity analyses to separate true changes in surgical decision-making from shifts in case-mix. High-memory, multi-core CPU nodes and substantial storage will support the large-scale data processing and statistical modeling required for these analyses.",
+    "pi": "Yang, Chi-Fu",
+    "piInstitution": "Massachusetts General Hospital",
+    "allocationType": "Discover",
+    "beginDate": "2026-01-15",
+    "endDate": "2027-01-14",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 550000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 5000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 71562,
+    "requestTitle": "Human Centered Visual Analytics for Evidence Based Decision Making in Hunger Relief",
+    "requestNumber": "CIS260041",
+    "fos": "Visualization and Human-Computer Systems",
+    "abstract": "This project applies machine learning, optimization, and predictive modeling to enterprise-level hunger relief data collected from 3 food banks. The project aims to develop a decision support system that provides strategies for the equitable, efficient, and effective delivery of food to people in need. We plan to use ACCESS resources to develop a common data platform for building the application, process the machine learning and optimization models, and utilize natural language processing to automate common user tasks and workflows. The software needed to achieve our goals includes Microsoft SQL Server (on Amazon AWS), Amazon S3 storage buckets, and compute environment (EC2 instance) for running machine learning models.",
+    "pi": "Davis, Lauren",
+    "piInstitution": "North Carolina A&T State University",
+    "allocationType": "Discover",
+    "beginDate": "2026-01-15",
+    "endDate": "2027-01-14",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 726000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 600
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 71545,
+    "requestTitle": "Advancing Trustworthy AI by Understanding and Mitigating Social Sycophancy in Large Language Models",
+    "requestNumber": "CIS260038",
+    "fos": "Computer Science",
+    "abstract": "As large language models (LLMs) are increasingly used for everyday guidance by millions of people worldwide, an emerging issue is that these systems exhibit social sycophancy: excessively agreeing with or validating users\u2019 perspectives, values, or actions even when they are incorrect or harmful. This project seeks to identify and address the root causes of social sycophancy across the LLM development pipeline and develop interpretable mitigation strategies. Building on our benchmark for social sycophancy, we will investigate how this phenomenon arises during post-training and at inference time. At inference time, we hypothesize that models may have implicit assumptions, like assuming that the user seeks validation or has greater epistemic authority than the model. We will model these assumptions and intervene on them to control sycophantic behavior. This work will methodologically contribute to the emerging field of user modeling and interpretability by making models\u2019 assumptions about users measurable and controllable. The project will use ACCESS resources to access state-of-the-art LLMs to use for understanding, measuring, and evaluating modeling behavior.",
+    "pi": "Cheng, Myra",
+    "piInstitution": "Stanford University",
+    "allocationType": "Discover",
+    "beginDate": "2026-01-14",
+    "endDate": "2027-01-13",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 0
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 18750
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 71398,
+    "requestTitle": "Multi-Agent System for Automated Information Collection and Idea Generation",
+    "requestNumber": "CIS251418",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "This project aims to develop and train a multi-agent system capable of automatically collecting diverse information from various sources and generating novel research ideas. The system will employ multiple specialized agents that work collaboratively to collect and synthesize information from academic literature, databases, and other relevant sources, analyze patterns and relationships across different domains, and generate innovative research ideas and hypotheses.\r\n\r\nThe project requires significant computational resources for training deep learning models, particularly GPU resources for training multiple agent models with reinforcement learning and/or large language model fine-tuning, processing large-scale datasets for information extraction and synthesis, and running distributed training across multiple nodes to handle the complexity of multi-agent interactions.\r\n\r\nWe plan to use ACCESS resources to train and evaluate our multi-agent system, requiring GPU clusters for model training (PyTorch/TensorFlow), high-memory nodes for processing large datasets, and distributed computing capabilities for parallel agent training.\r\n\r\nSoftware packages needed include: PyTorch, Transformers (Hugging Face), Ray/RLlib for multi-agent reinforcement learning, CUDA for GPU acceleration, and various NLP libraries for information extraction.",
+    "pi": "Song, Dingjie",
+    "piInstitution": "Lehigh University",
+    "allocationType": "Discover",
+    "beginDate": "2025-12-22",
+    "endDate": "2026-12-21",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 103146
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 15833
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 203
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 71293,
+    "requestTitle": "R2R Academic Research Fleet Data Management",
+    "requestNumber": "EES250179",
+    "fos": "Oceanography and Ocean Sciences",
+    "abstract": "The Rolling Deck to Repository (R2R) program provides fleet-wide management of underway data to ensure preservation of, and access to, our national oceanographic research assets. With their global capability and diverse array of sensors, research vessels are essential mobile observing platforms for ocean science. Data collected on every expedition are highly valuable, given the high cost and increasingly limited resources for ocean exploration. \r\nWe will use ACCESS resources to host the R2R metadata database in the cloud, to test out data storage and access methods, to build out and manage an API, and to review what other options a cloud provider can add to our project.",
+    "pi": "Stocks, Karen",
+    "piInstitution": "University of California, San Diego",
+    "allocationType": "Discover",
+    "beginDate": "2025-12-11",
+    "endDate": "2026-12-10",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 560160
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 4746
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 71245,
+    "requestTitle": "Understanding Contention Within the Edge Network",
+    "requestNumber": "CIS251339",
+    "fos": "Computer Science",
+    "abstract": "This project investigates network contention \u2014 situations where multiple users or services compete for the same network resources \u2014 using network traces collected from Columbia University residential buildings. As Internet usage continues to grow and diversify, understanding contention is critical for ensuring stable, fair, and efficient network performance.\r\n\r\nOur goal is to determine when, where, and how contention occurs, assess its impact on different types of applications, and explore whether certain usage patterns (e.g., pacing) can help alleviate it. The results will highlight periods and causes of congestion, inform strategies for better resource allocation, and contribute to a deeper understanding of how to maintain quality of service during high demand.\r\n\r\nWe work with real-world network traffic collected via a dedicated pipeline in Columbia University\u2019s residential networks. We need to process the raw .pcapng files to extract key fields such as timestamps, packet sizes, flow identifiers, and application-level metadat and to examine contention at both the flow level (e.g., concurrent flows sharing a bottleneck) and the packet level (e.g., latency spikes, packet loss patterns).\r\n\r\nBecause data is collected daily \u2014 and one hour of processed fields can require several GB of memory \u2014 we use Google Cloud Platform (GCP) virtual instances for preprocessing and analysis. We plan to run these workloads on a high-performance GCP compute engine capable of parallel processing, with large attached storage to handle long-term datasets efficiently.",
+    "pi": "Katz-Bassett, Ethan",
+    "piInstitution": "Columbia University in the City of New York",
+    "allocationType": "Discover",
+    "beginDate": "2025-12-05",
+    "endDate": "2026-12-04",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 622000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 3200
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 71083,
+    "requestTitle": "CAREER: Toward Scalable Wide Area Network-enabled Geo-distributed Data Analytics",
+    "requestNumber": "CIS251279",
+    "fos": "Computer Science",
+    "abstract": "Geo-distributed data analytics (GDA) is widely used across commercial, scientific, and social domains to extract insights and train large-scale AI/ML models using distributed data across multiple cloud environments. This project aims to develop a lightweight framework that enables GDA systems to efficiently exploit diverse and heterogeneous cloud resources, including network (wide-area network (WAN)), compute (virtual machine (VM) and serverless (SL) platforms), and accelerators (GPUs, FPGAs, etc), to improve performance while minimizing cost. \r\n\r\nTo fully leverage these cloud resources across geographically distributed sites and avoid performance bottlenecks, the research objectives are to (1) develop an accurate runtime prediction model for required WAN bandwidth and accelerator-enabled compute resources, (2) determine scalable WAN bandwidth and compute resources requirements, (3) idenify optimal cloud configurations for scalable WAN and compute resources, and (4) emulate live WAN environments within local cluster settings to support reproducible and cost-efficient experimentation.\r\n\r\nIn geo-distributed multi-cloud settings, WAN data transfer can introduce significant costs. To support a scalable WAN, the PI plans to deploy diverse compute resources (VMs and SLs) at each site and transfer large-scale datasets among them to implement and validate the system prototypes. Additionally, determining the optimal compute resources for AI/ML models requires access to diverse accelerator-enabled compute resource instances across regions. The PI therefore plans to use several currently available GPU-enabled VMs and SLs (Azure for now) to build and evaluate performance prediction models and to determine optimal cloud configurations in multi-cloud environments.",
+    "pi": "Oh, Kwangsung",
+    "piInstitution": "University of Nebraska, Omaha",
+    "allocationType": "Discover",
+    "beginDate": "2025-11-17",
+    "endDate": "2026-11-16",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 350000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 10000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 71020,
+    "requestTitle": "Accurate and Low-cost Performance Analysis and Testing for Serverless Computing",
+    "requestNumber": "CIS251252",
+    "fos": "Computer Science",
+    "abstract": "As organizations increasingly port their applications to cloud services instead of using local resources, they face the challenge of determining how to use cloud resources and maintain good interactive experiences for their application users while reducing their cloud usage costs. Serverless computing greatly simplifies the deployment of large-scale cloud applications by automatically provisioning and managing the servers and removing this burden from cloud developers. However, cloud developers still need to determine the most cost-effective cloud-resource allocations for their deployments and debug performance issues in their serverless applications. This research focuses on providing cloud-application developers with accurate performance knowledge by addressing the lack of performance analysis and testing tools to accurately determine the performance variations of serverless cloud applications. The success of this research can reduce the deployment costs and improve the performance satisfaction for organizations, such as education, research, and health institutions, that utilize serverless clouds.\r\n\r\nThis research specifically addresses the scalability and workflow challenges that serverless computing sets forth to accurate performance testing through the design of novel performance analysis and testing frameworks that will utilize correlation-aware, non-parametric statistical tools. It will provide three accurate, low-cost, and automated serverless performance analysis and testing frameworks.",
+    "pi": "Wang, Wei",
+    "piInstitution": "University of Texas at San Antonio",
+    "allocationType": "Discover",
+    "beginDate": "2025-11-12",
+    "endDate": "2026-11-11",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 350000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 10000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 70952,
+    "requestTitle": "Responsible Algorithms  and Data Structures for Data Management",
+    "requestNumber": "CIS251215",
+    "fos": "Computer Science",
+    "abstract": "The abundance of data, coupled with recent advancements in computation, has revolutionized almost every aspect of modern life, and the central role of data-centric algorithms and data structures in this revolution is undeniable. As data-driven technologies grow roots in our lives, their drawbacks and potential harms when they make irresponsible decisions become increasingly evident. \r\nTo resolve such bias issues, this project revisits the pipeline of data management, including the classical approximate query processing data structures, through the lens of responsibility. \r\nOur project envisions a future where responsibility metrics, such as reliability and trustworthiness, are a first-class citizen of database systems.\r\n\r\nTo effectively accomplish its objective, this project aims to design data-centric algorithms, indices, and data structures for AI and Big Data pipeline, with theoretical guarantees across domains such as entity matching, membership estimation, aggregate query estimation, and approximate ranking and selection query answering.\r\n\r\nWe plan to use the ACCESS resources for the evaluation of our proposed solution in practice on public benchmarks and to compare against STOA baselines.\r\n\r\nGenAI, particularly LLMs and Foundation Models, has emerged as a versatile tool, extending its influence beyond traditional applications, including almost all aspects of Data Management. However, LLMs' randomized nature and historical stereotypes in data raise critical concerns regarding responsibility.\r\n\r\nTherefore, we aim to study (a) the potential reliability issues of using these technologies within data management, and to develop effective resolutions for resolving these issues. For example, as an initial step, we developed a Monte Carlo method based on repeated sampling to find more reliable and unbiased outputs for an LLM task (NAACL 2024).\r\n\r\nIn the reverse direction, we plan to study (b) how GenAI technologies can help improve fairness in web database applications. For example, our system Chameleon (VLDB 2024) utilizes foundation models such as DALL.E to minimally augment a dataset with synthetically generated data to enhance the coverage of all groups in multi-modal datasets.",
+    "pi": "Asudeh, Abolfazl",
+    "piInstitution": "University of Illinois at Chicago",
+    "allocationType": "Discover",
+    "beginDate": "2025-11-06",
+    "endDate": "2026-11-05",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 663332
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 2000
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 100
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 70938,
+    "requestTitle": "Enabling Smart Cities in Coastal Regions of Environmental and Industrial Change",
+    "requestNumber": "EVE250014",
+    "fos": "Environmental Engineering",
+    "abstract": "We are proposing support from CloudBank to utilize Microsoft Azure servers for our research computing needs over the next two years. This support will enable us to deploy an integrated air and water quality data dashboard, as outlined in our NSF grant titled \u201cSCC-IRG Track 1: Enabling Smart Cities in Coastal Regions of Environmental and Industrial Change: Building Adaptive Capacity through Sociotechnical Networks on the Texas Gulf Coast.\u201d Specifically, this support will help us to migrate our server, currently transitioning from a privately managed local server to an NSF-sponsored cloud environment, and maintain its operation to provide air/water quality data access for community residents in support of the project\u2019s long-term objectives.\r\n\r\nOur key objective is to deploy collected sensor data using a cloud platform to support real-time monitoring and data access for residents and community stakeholders. Through this platform, we aim to address several key questions, including: how to effectively visualize overall trends of air and water quality; how to identify major industrial contributors to environmental degradation under specific weather conditions; and how to assess the long-term impacts of potential new industrial developments on local environmental quality.\r\n\r\nThese results will be shared with the regional communities targeted in our proposal as part of a sociotechnical network study, along with the sensor data visualized on the web dashboard. Feedback will be continuously collected, and the dashboard will be adjusted based on refined interests of project stakeholders.\r\n\r\nThe key resources needed on Microsoft Azure include:\r\n\r\n1. Reserved Virtual Machines with static IPs to host database and web-service applications.\r\n2. Storage disk to store time-series sensor data collected from field-deployed devices.\r\n3. Azure Bandwidth for public access to the dashboard and data downloading for community users.\r\n\r\nWe expect approximately 4 people on our team to be responsible for managing these resources, and 3 to be accessing them regularly.",
+    "pi": "Hummel, Michelle",
+    "piInstitution": "University of Texas at Arlington",
+    "allocationType": "Discover",
+    "beginDate": "2025-11-05",
+    "endDate": "2026-11-04",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 302000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 11200
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 70796,
+    "requestTitle": "Cloudbank Classroom",
+    "requestNumber": "TRA250035",
+    "fos": "Training",
+    "abstract": "CloudBank Classroom Hub, an open-source software stack for teaching Fundamentals of Data Science that runs on Google Cloud. This software stack supports trainings at 19 community colleges , 3 CSUs, and 2HBCUs.  \r\n\r\ncloud calculator:\r\nhttps://cloud.google.com/products/calculator?hl=en&dl=CjhDaVJrTmpneU56RTBZUzB6TkRJNUxUUTRPR010T0RjMFlTMDBaakl3WmpCbE5ESTRNRE1RQVE9PRAIGiQ3NUY1MTA0RC05QzA5LTRFMDgtQUEwRi1DOTY3NkJFMTlEQjM",
+    "pi": "Van Dusen, Eric",
+    "piInstitution": "University of California, Berkeley",
+    "allocationType": "Discover",
+    "beginDate": "2025-10-22",
+    "endDate": "2026-10-21",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 139400
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 34015
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 70768,
+    "requestTitle": "Causal concept models for causal reasoning and concept discovery in generative AI",
+    "requestNumber": "CIS251119",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "The main goal of this project is to design and train the next generation of deep generative models to learn \u201ccausal concepts\u201d for both causal reasoning and abstraction. This will require prototyping and training generative models such as variational autoencoders, diffusion models, and language models. We will use the Google Cloud Platform to train and store machine learning models at scale.\r\nWe propose using Google Cloud Platform for research computing needs over three years as described in our proposal \u201cRI: SMALL: Causal concept models for causal reasoning and concept discovery in generative AI\u201d. Per the Project Description, we begin with benchmark datasets that are readily available online \r\nLINK TO OFFICIAL CLOUD CALCULATOR ESTIMATE:\r\n",
+    "pi": "Aragam, Nikhyl",
+    "piInstitution": "University of Chicago",
+    "allocationType": "Discover",
+    "beginDate": "2025-10-21",
+    "endDate": "2026-10-20",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 80280
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 16743
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 70647,
+    "requestTitle": "Towards Efficient Multi-Turn Reinforcement Learning for LLM Agents",
+    "requestNumber": "CIS251063",
+    "fos": "Computer Science",
+    "abstract": "Our project aims to develop Verlog, a scalable and stable reinforcement learning framework for multi-turn LLM agents that improves GPU efficiency while maintaining training stability. Specifically, we seek to quantify the asynchrony tax of asynchronous training framework, reduce variance in rollout lengths with early truncation, and stabilize long-horizon training using dual-discounted GAE and pretrained value functions. To achieve this, we will leverage ACCESS resources, primarily the NCSA Delta system with A40 and A100 GPUs, to run large-scale rollouts and fine-tuning experiments across models ranging from 3B to 8B parameters. These resources will support synchronized vs. asynchronous comparisons, throughput measurements, and stability analyses under long-horizon tasks. We plan to use standard software stacks including PyTorch, vLLM, and Hugging Face Transformers to ensure reproducibility and scalability. This workflow will allow us to rigorously evaluate efficiency-performance trade-offs and advance RL frameworks suitable for real-world interactive environments.\r\n",
+    "pi": "Schneider, Jeff",
+    "piInstitution": "Carnegie Mellon University",
+    "allocationType": "Discover",
+    "beginDate": "2025-10-13",
+    "endDate": "2026-10-12",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 34
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 0
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 22498
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 70550,
+    "requestTitle": "Assessment of Student Interprofessional Education Experiences Using AI Chatbots",
+    "requestNumber": "MED250063",
+    "fos": "Health Sciences",
+    "abstract": "The project will develop a scalable oral assessment system powered by large language models (LLMs), specifically adapted for interprofessional education (IPE) in medical training. By leveraging NSF-ACCESS advanced computing resources, the system will be fine-tuned, load-tested, and deployed in a secure environment to deliver immediate, personalized feedback through realistic formative oral examinations. This approach aims to retain the benefits of oral questioning while reducing the heavy faculty time demands that limit traditional oral exams, thereby improving medical education outcomes at scale.",
+    "pi": "Schmidt, Martin",
+    "piInstitution": "Des Moines University",
+    "allocationType": "Discover",
+    "beginDate": "2025-10-03",
+    "endDate": "2026-10-02",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 342322
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 1000
+      },
+      {
+        "resourceId": 3197,
+        "resourceName": "Indiana Jetstream2 GPU",
+        "units": "SUs",
+        "allocation": 188000
+      },
+      {
+        "resourceId": 3031,
+        "resourceName": "NCSA Delta CPU (Delta CPU)",
+        "units": "Core-hours",
+        "allocation": 20000
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 2395
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 70100,
+    "requestTitle": "CloudBank2 trial allocation",
+    "requestNumber": "STA250002",
+    "fos": "Staff Activities (ACCESS or SP)",
+    "abstract": "In preparation for Cloudbank2 going into production in December for testing and support",
+    "pi": "Wolter, Nicole",
+    "piInstitution": "University of California, San Diego",
+    "allocationType": "Discover",
+    "beginDate": "2025-08-26",
+    "endDate": "2026-08-25",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 702420
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 1167
+      },
+      {
+        "resourceId": 2900,
+        "resourceName": "PSC Bridges-2 Regular Memory (Bridges-2)",
+        "units": "Core-hours",
+        "allocation": 100
+      },
+      {
+        "resourceId": 2932,
+        "resourceName": "PSC Bridges-2 Storage (Ocean)",
+        "units": "GB",
+        "allocation": 10
+      },
+      {
+        "resourceId": 3097,
+        "resourceName": "Purdue Anvil CPU",
+        "units": "SUs",
+        "allocation": 100
+      },
+      {
+        "resourceId": 2899,
+        "resourceName": "SDSC Dell Cluster with AMD Rome HDR IB (Expanse)",
+        "units": "Core-hours",
+        "allocation": 100
+      },
+      {
+        "resourceId": 2934,
+        "resourceName": "SDSC Expanse Projects Storage",
+        "units": "GB",
+        "allocation": 500
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 69718,
+    "requestTitle": "Discoverer: LLM based RAGs with high-confidence domain expertise for supercharging scientific discoveries",
+    "requestNumber": "CIS250780",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "Discoverer is a Large Language Model based Retrieval Augmented Generation (LLM+RAG) solution where a knowledge graph will be generated using a set of keywords most pertinent to the research area, with tunable search parameters and a GUI for training and retrieval. The LLM+RAG will be trainable on less than 4 GPUs, allowing for several subject-specific models. Discoverer will facilitate unbiased and efficient construction of and search through a knowledge graph built from scientific literature archives (such as PubMed). It will reduce the time for literature survey by at least 10x and will be accessible to scientific research groups for research and training of students.",
+    "pi": "Paul, Ayan",
+    "piInstitution": "Northeastern University",
+    "allocationType": "Discover",
+    "beginDate": "2025-08-19",
+    "endDate": "2026-08-18",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 180757
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 1000
+      },
+      {
+        "resourceId": 3196,
+        "resourceName": "Indiana Jetstream2",
+        "units": "SUs",
+        "allocation": 428698
+      },
+      {
+        "resourceId": 3197,
+        "resourceName": "Indiana Jetstream2 GPU",
+        "units": "SUs",
+        "allocation": 100445
+      },
+      {
+        "resourceId": 3229,
+        "resourceName": "Indiana Jetstream2 Storage",
+        "units": "GB",
+        "allocation": 100
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 56149,
+    "requestTitle": "Enabling Student Access to Computational Resources for Workforce Training in Trustworthy AI",
+    "requestNumber": "CIS250099",
+    "fos": "Computer Science",
+    "abstract": "Training AI workforce via course works and student traning at IUB.",
+    "pi": "Le, Thai",
+    "piInstitution": "Indiana University",
+    "allocationType": "Discover",
+    "beginDate": "2025-02-04",
+    "endDate": "2027-01-28",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 0
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 5000
+      },
+      {
+        "resourceId": 3196,
+        "resourceName": "Indiana Jetstream2",
+        "units": "SUs",
+        "allocation": 10000
+      },
+      {
+        "resourceId": 3197,
+        "resourceName": "Indiana Jetstream2 GPU",
+        "units": "SUs",
+        "allocation": 2419504
+      },
+      {
+        "resourceId": 3229,
+        "resourceName": "Indiana Jetstream2 Storage",
+        "units": "GB",
+        "allocation": 25000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 22645,
+    "requestTitle": "Discover Allocation Proposal for University of Arizona HPC consultants and Constituents",
+    "requestNumber": "TRA220030",
+    "fos": "Training",
+    "abstract": "This allocation aims to extend our success with ACCESS in supporting UArizona consultants and constituents in their exploration of the national level cyberinfrastructure offerings. This renewal request marks our two-year anniversary of our latest Discover allocation and it has been an ideal size for our activities. In this time ACCESS has consistently been there to fill the gaps in our existing services, allowing researchers to keep moving at the pace of their science. Members of our Research Technologies consultant team were able to develop and test software solutions for individual researchers ahead of applying any changes to our clusters. Other uses involved hosting tools that support our facilitation drop in hours, experimenting with unfamiliar hardware architectures/configurations, and supporting instructional environments of advanced computation needs around campus. With this renewal we will expand on many of these existing activities, investigate new frontiers in ACCESS for AI, while maintaining a focus on transitioning researchers to their own allocations.",
+    "pi": "Bayly, Devin",
+    "piInstitution": "University of Arizona",
+    "allocationType": "Discover",
+    "beginDate": "2022-10-10",
+    "endDate": "2027-01-07",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 703595
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 1092
+      },
+      {
+        "resourceId": 3196,
+        "resourceName": "Indiana Jetstream2",
+        "units": "SUs",
+        "allocation": 753592
+      },
+      {
+        "resourceId": 3197,
+        "resourceName": "Indiana Jetstream2 GPU",
+        "units": "SUs",
+        "allocation": 2758410
+      },
+      {
+        "resourceId": 3229,
+        "resourceName": "Indiana Jetstream2 Storage",
+        "units": "GB",
+        "allocation": 50000
+      },
+      {
+        "resourceId": 3097,
+        "resourceName": "Purdue Anvil CPU",
+        "units": "SUs",
+        "allocation": 40000
+      },
+      {
+        "resourceId": 2899,
+        "resourceName": "SDSC Dell Cluster with AMD Rome HDR IB (Expanse)",
+        "units": "Core-hours",
+        "allocation": 110000
+      },
+      {
+        "resourceId": 2901,
+        "resourceName": "SDSC Dell Cluster with NVIDIA V100 GPUs NVLINK and HDR IB (Expanse GPU)",
+        "units": "GPU Hours",
+        "allocation": 233
+      },
+      {
+        "resourceId": 2934,
+        "resourceName": "SDSC Expanse Projects Storage",
+        "units": "GB",
+        "allocation": 1500
+      },
+      {
+        "resourceId": 2829,
+        "resourceName": "The Science Gateways Community Institute (SGCI)",
+        "units": "[Yes = 1, No = 0]",
+        "allocation": 2
+      }
+    ],
+    "publications": []
+  }
+]

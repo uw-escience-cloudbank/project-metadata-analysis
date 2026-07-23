@@ -1,0 +1,6960 @@
+[
+  {
+    "projectId": 2266,
+    "requestTitle": "Investigating the Structure, Function, and Dynamics of Complex Biological Systems",
+    "requestNumber": "CHE060063",
+    "fos": "Biophysics",
+    "abstract": "The Amaro lab develops and applies state-of-the-art computational and theoretical techniques to investigate the structure, function, and dynamics of complex biological systems. At the interface of chemistry, biology, physics, and pharmacology, our work integrates both applied and basic science components. We aim to leverage multiple high-powered ACCESS supercomputers and cloud resources to advance methods and applications to estimate the binding/unbinding kinetics of medically relevant systems such as Adenosine A2A receptor, 5HT2a receptor, and APOBEC. We also aim to run the Gaussian accelerated molecular dynamics enhanced sampling method to characterize dissociation mechanisms between APOBEC and viral proteins, and also to design nanobodies and short peptide binders against APOBEC for the purposes of discovering novel methods of inhibition. We also propose to continue previous work on cytosolic phospholipase A2 to examine allosteric regulation. We also wish to examine the HIV-1 Env-mediated mechanism of infection by running molecular simulations in order to observe dynamical transitions between Env states. Finally, we aim to perform simulations on SARS-Cov-2 helicase, in order to understand its translocation mechanism and obtain potential strategies for inhibition. Many different software packages will be used to accomplish this work, including AMBER, NAMD, and OpenMM.",
+    "pi": "Amaro, Rommie",
+    "piInstitution": "University of California, San Diego",
+    "allocationType": "Maximize",
+    "beginDate": "2017-10-01",
+    "endDate": "2027-03-31",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 1
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 1212
+      },
+      {
+        "resourceId": 3031,
+        "resourceName": "NCSA Delta CPU (Delta CPU)",
+        "units": "Core-hours",
+        "allocation": 19800
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 1399061
+      },
+      {
+        "resourceId": 3033,
+        "resourceName": "NCSA Delta Storage (Delta Storage)",
+        "units": "GB",
+        "allocation": 235460
+      },
+      {
+        "resourceId": 3626,
+        "resourceName": "NCSA DeltaAI",
+        "units": "GPU Hours",
+        "allocation": 36940
+      },
+      {
+        "resourceId": 2902,
+        "resourceName": "PSC Bridges-2 GPU (Bridges-2 GPU)",
+        "units": "GPU Hours",
+        "allocation": 59680
+      },
+      {
+        "resourceId": 2932,
+        "resourceName": "PSC Bridges-2 Storage (Ocean)",
+        "units": "GB",
+        "allocation": 2000
+      },
+      {
+        "resourceId": 2824,
+        "resourceName": "PSC GPU (Bridges GPU)",
+        "units": "GPU Hours",
+        "allocation": 115330
+      },
+      {
+        "resourceId": 2819,
+        "resourceName": "PSC Regular Memory (Bridges)",
+        "units": "SUs",
+        "allocation": 14924462
+      },
+      {
+        "resourceId": 2821,
+        "resourceName": "PSC Storage (Bridges Pylon)",
+        "units": "GB",
+        "allocation": 1750
+      },
+      {
+        "resourceId": 3132,
+        "resourceName": "Purdue Anvil GPU",
+        "units": "SUs",
+        "allocation": 35814
+      },
+      {
+        "resourceId": 2828,
+        "resourceName": "SDSC Comet GPU Nodes (Comet GPU)",
+        "units": "GPU Hours",
+        "allocation": 103590
+      },
+      {
+        "resourceId": 2899,
+        "resourceName": "SDSC Dell Cluster with AMD Rome HDR IB (Expanse)",
+        "units": "Core-hours",
+        "allocation": 103846
+      },
+      {
+        "resourceId": 2814,
+        "resourceName": "SDSC Dell Cluster with Intel Haswell Processors (Comet)",
+        "units": "SUs",
+        "allocation": 3859189
+      },
+      {
+        "resourceId": 2901,
+        "resourceName": "SDSC Dell Cluster with NVIDIA V100 GPUs NVLINK and HDR IB (Expanse GPU)",
+        "units": "GPU Hours",
+        "allocation": 195104
+      },
+      {
+        "resourceId": 2934,
+        "resourceName": "SDSC Expanse Projects Storage",
+        "units": "GB",
+        "allocation": 38880
+      },
+      {
+        "resourceId": 2803,
+        "resourceName": "SDSC Medium-term disk storage (Data Oasis)",
+        "units": "GB",
+        "allocation": 2000
+      },
+      {
+        "resourceId": 2825,
+        "resourceName": "TACC Dell/Intel Knights Landing, Skylake System (Stampede2)",
+        "units": "Node Hours",
+        "allocation": 297330
+      },
+      {
+        "resourceId": 2804,
+        "resourceName": "TACC Long-term tape Archival Storage (Ranch)",
+        "units": "GB",
+        "allocation": 2500
+      }
+    ],
+    "publications": [
+      {
+        "title": "Prediction of Threonine-Tyrosine Kinase Receptor\u2013Ligand Unbinding Kinetics with Multiscale Milestoning and Metadynamics",
+        "doi": "https://doi.org/10.1021/acs.jpclett.4c02332",
+        "publication_year": 2024,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Lane W.",
+            "last_name": "Votapka",
+            "author_order": 0
+          },
+          {
+            "first_name": "Anupam Anand",
+            "last_name": "Ojha",
+            "author_order": 0
+          },
+          {
+            "first_name": "Naoya",
+            "last_name": "Asada",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 0
+          }
+        ],
+        "journal": {
+          "title": [
+            "The Journal of Physical Chemistry Letters",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "The Journal of Physical Chemistry Letters",
+          "Volume/Issue": "42",
+          "Pages": "10473-10478",
+          "URL": "https://doi.org/10.1021/acs.jpclett.4c02332"
+        }
+      },
+      {
+        "title": "Advances and Challenges in Milestoning Simulations for Drug\u2013Target Kinetics",
+        "doi": "https://doi.org/10.1021/acs.jctc.4c01108",
+        "publication_year": 2024,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Anupam Anand",
+            "last_name": "Ojha",
+            "author_order": 0
+          },
+          {
+            "first_name": "Lane W.",
+            "last_name": "Votapka",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 0
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Chemical Theory and Computation",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Chemical Theory and Computation",
+          "Volume/Issue": "22",
+          "Pages": "9759-9769",
+          "URL": "https://doi.org/10.1021/acs.jctc.4c01108"
+        }
+      },
+      {
+        "title": "seekrflow: Towards end-to-end automated simulation pipeline with machine-learned force fields for accelerated drug-target kinetic and thermodynamic predictions",
+        "doi": "https://doi.org/10.1101/2025.08.13.669965",
+        "publication_year": 2026,
+        "publication_type": "Other",
+        "authors": [
+          {
+            "first_name": "Anupam A.",
+            "last_name": "Ojha",
+            "author_order": 0
+          },
+          {
+            "first_name": "Lane W.",
+            "last_name": "Votapka",
+            "author_order": 0
+          },
+          {
+            "first_name": "Shiksha",
+            "last_name": "Dutta",
+            "author_order": 0
+          },
+          {
+            "first_name": "Anson F.",
+            "last_name": "Noland",
+            "author_order": 0
+          },
+          {
+            "first_name": "Sonya M.",
+            "last_name": "Hanson",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 0
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Description": "",
+          "URL": "https://doi.org/10.1101/2025.08.13.669965",
+          "Publisher": "openRxiv"
+        }
+      },
+      {
+        "title": "Regulatory Interactions between APOBEC3B N- and C-Terminal Domains",
+        "doi": "https://doi.org/10.1021/acs.jcim.4c02272",
+        "publication_year": 2025,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Mac Kevin E.",
+            "last_name": "Braza",
+            "author_order": 0
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 0
+          },
+          {
+            "first_name": "Surl-Hee",
+            "last_name": "Ahn",
+            "author_order": 0
+          },
+          {
+            "first_name": "Clare K.",
+            "last_name": "Morris",
+            "author_order": 0
+          },
+          {
+            "first_name": "Carla",
+            "last_name": "Calv\u00f3-Tusell",
+            "author_order": 0
+          },
+          {
+            "first_name": "Kelly L.",
+            "last_name": "McGuire",
+            "author_order": 0
+          },
+          {
+            "first_name": "B\u00e1rbara",
+            "last_name": "de la Pe\u00f1a Avalos",
+            "author_order": 0
+          },
+          {
+            "first_name": "Michael A.",
+            "last_name": "Carpenter",
+            "author_order": 0
+          },
+          {
+            "first_name": "Yanjun",
+            "last_name": "Chen",
+            "author_order": 0
+          },
+          {
+            "first_name": "Lorenzo",
+            "last_name": "Casalino",
+            "author_order": 0
+          },
+          {
+            "first_name": "Hideki",
+            "last_name": "Aihara",
+            "author_order": 0
+          },
+          {
+            "first_name": "Mark A.",
+            "last_name": "Herzik",
+            "author_order": 0
+          },
+          {
+            "first_name": "Reuben S.",
+            "last_name": "Harris",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 0
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Chemical Information and Modeling",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Chemical Information and Modeling",
+          "Volume/Issue": "7",
+          "Pages": "3593-3604",
+          "URL": "https://doi.org/10.1021/acs.jcim.4c02272"
+        }
+      },
+      {
+        "title": "Conformational Dynamics and Activation of Membrane-Associated Human Group IVA Cytosolic Phospholipase A\n                    <sub>2</sub>\n                    (cPLA\n                    <sub>2</sub>\n                    )",
+        "doi": "https://doi.org/10.1021/acs.jpclett.5c00860",
+        "publication_year": 2025,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Mac Kevin E.",
+            "last_name": "Braza",
+            "author_order": 0
+          },
+          {
+            "first_name": "Edward A.",
+            "last_name": "Dennis",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 0
+          }
+        ],
+        "journal": {
+          "title": [
+            "The Journal of Physical Chemistry Letters",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "The Journal of Physical Chemistry Letters",
+          "Volume/Issue": "24",
+          "Pages": "6059-6065",
+          "URL": "https://doi.org/10.1021/acs.jpclett.5c00860"
+        }
+      },
+      {
+        "title": "An\n                  <i>in vitro</i>\n                  platform for the enzymatic characterization of the rhomboid protease RHBDL4",
+        "doi": "https://doi.org/10.1101/2024.10.13.618094",
+        "publication_year": 2026,
+        "publication_type": "Other",
+        "authors": [
+          {
+            "first_name": "Satarupa",
+            "last_name": "Bhaduri",
+            "author_order": 0
+          },
+          {
+            "first_name": "Mac Kevin E.",
+            "last_name": "Braza",
+            "author_order": 0
+          },
+          {
+            "first_name": "Stancho",
+            "last_name": "Stanchev",
+            "author_order": 0
+          },
+          {
+            "first_name": "Marina",
+            "last_name": "Tauber",
+            "author_order": 0
+          },
+          {
+            "first_name": "Raghad",
+            "last_name": "Al-Bawab",
+            "author_order": 0
+          },
+          {
+            "first_name": "Lawrence J.",
+            "last_name": "Liu",
+            "author_order": 0
+          },
+          {
+            "first_name": "Diego F.",
+            "last_name": "Trujillo",
+            "author_order": 0
+          },
+          {
+            "first_name": "Kristina",
+            "last_name": "Solorio-Kirpichyan",
+            "author_order": 0
+          },
+          {
+            "first_name": "Ambuj",
+            "last_name": "Srivastava",
+            "author_order": 0
+          },
+          {
+            "first_name": "Javier",
+            "last_name": "Sanlley-Hernandez",
+            "author_order": 0
+          },
+          {
+            "first_name": "Anthony J.",
+            "last_name": "O\u2019Donoghue",
+            "author_order": 0
+          },
+          {
+            "first_name": "Marius K.",
+            "last_name": "Lemberg",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amario",
+            "author_order": 0
+          },
+          {
+            "first_name": "Kvido",
+            "last_name": "Strisovsky",
+            "author_order": 0
+          },
+          {
+            "first_name": "Sonya E.",
+            "last_name": "Neal",
+            "author_order": 0
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Description": "",
+          "URL": "https://doi.org/10.1101/2024.10.13.618094",
+          "Publisher": "openRxiv"
+        }
+      },
+      {
+        "title": "D614G reshapes allosteric networks and opening mechanisms of SARS-CoV-2 spikes",
+        "doi": "https://doi.org/10.1101/2025.03.07.642081",
+        "publication_year": 2026,
+        "publication_type": "Other",
+        "authors": [
+          {
+            "first_name": "Fiona L.",
+            "last_name": "Kearns",
+            "author_order": 0
+          },
+          {
+            "first_name": "Anthony T.",
+            "last_name": "Bogetti",
+            "author_order": 0
+          },
+          {
+            "first_name": "Carla",
+            "last_name": "Calv\u00f3-Tusell",
+            "author_order": 0
+          },
+          {
+            "first_name": "Mac Kevin E.",
+            "last_name": "Braza",
+            "author_order": 0
+          },
+          {
+            "first_name": "Lorenzo",
+            "last_name": "Casalino",
+            "author_order": 0
+          },
+          {
+            "first_name": "Amanda J.",
+            "last_name": "Gramm",
+            "author_order": 0
+          },
+          {
+            "first_name": "Sean",
+            "last_name": "Braet",
+            "author_order": 0
+          },
+          {
+            "first_name": "Mia A.",
+            "last_name": "Rosenfeld",
+            "author_order": 0
+          },
+          {
+            "first_name": "Harinda",
+            "last_name": "Rajapaksha",
+            "author_order": 0
+          },
+          {
+            "first_name": "Bryan",
+            "last_name": "Barker",
+            "author_order": 0
+          },
+          {
+            "first_name": "Ganesh",
+            "last_name": "Anand",
+            "author_order": 0
+          },
+          {
+            "first_name": "Surl-Hee",
+            "last_name": "Ahn",
+            "author_order": 0
+          },
+          {
+            "first_name": "Lillian T.",
+            "last_name": "Chong",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 0
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Description": "",
+          "URL": "https://doi.org/10.1101/2025.03.07.642081",
+          "Publisher": "openRxiv"
+        }
+      },
+      {
+        "title": "RNA Metabolism Guided by RNA Modifications: The Role of SMUG1 in rRNA Quality Control",
+        "doi": "10.3390/biom11010076",
+        "publication_year": 2021,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Lisa",
+            "last_name": "Lirussi",
+            "author_order": 0
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 1
+          },
+          {
+            "first_name": "Panpan",
+            "last_name": "You",
+            "author_order": 2
+          },
+          {
+            "first_name": "Antonio",
+            "last_name": "Sarno",
+            "author_order": 3
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 4
+          },
+          {
+            "first_name": "Hilde",
+            "last_name": "Nilsen",
+            "author_order": 5
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biomolecules",
+          "Volume/Issue": "1",
+          "Pages": "76",
+          "URL": "http://dx.doi.org/10.3390/biom11010076"
+        }
+      },
+      {
+        "title": "Structural Characterization of a Minimal Antibody against Human APOBEC3B",
+        "doi": "10.3390/v13040663",
+        "publication_year": 2021,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Heng",
+            "last_name": "Tang",
+            "author_order": 0
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 1
+          },
+          {
+            "first_name": "Fredy",
+            "last_name": "Kurniawan",
+            "author_order": 2
+          },
+          {
+            "first_name": "William L.",
+            "last_name": "Brown",
+            "author_order": 3
+          },
+          {
+            "first_name": "Ke",
+            "last_name": "Shi",
+            "author_order": 4
+          },
+          {
+            "first_name": "Nicholas H.",
+            "last_name": "Moeller",
+            "author_order": 5
+          },
+          {
+            "first_name": "Michael A.",
+            "last_name": "Carpenter",
+            "author_order": 6
+          },
+          {
+            "first_name": "Christopher",
+            "last_name": "Belica",
+            "author_order": 7
+          },
+          {
+            "first_name": "Kayo",
+            "last_name": "Orellana",
+            "author_order": 8
+          },
+          {
+            "first_name": "Guocheng",
+            "last_name": "Du",
+            "author_order": 9
+          },
+          {
+            "first_name": "Aaron M.",
+            "last_name": "LeBeau",
+            "author_order": 10
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 11
+          },
+          {
+            "first_name": "Reuben S.",
+            "last_name": "Harris",
+            "author_order": 12
+          },
+          {
+            "first_name": "Hideki",
+            "last_name": "Aihara",
+            "author_order": 13
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Viruses",
+          "Volume/Issue": "4",
+          "Pages": "663",
+          "URL": "http://dx.doi.org/10.3390/v13040663"
+        }
+      },
+      {
+        "title": "Cation-Driven Lipopolysaccharide Morphological Changes Impact Heterogeneous Reactions of Nitric Acid with Sea Spray Aerosol Particles",
+        "doi": "10.1021/acs.jpclett.1c00810",
+        "publication_year": 2021,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Christopher",
+            "last_name": "Lee",
+            "author_order": 0
+          },
+          {
+            "first_name": "Abigail C.",
+            "last_name": "Dommer",
+            "author_order": 1
+          },
+          {
+            "first_name": "Jamie M.",
+            "last_name": "Schiffer",
+            "author_order": 2
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 3
+          },
+          {
+            "first_name": "Vicki H.",
+            "last_name": "Grassian",
+            "author_order": 4
+          },
+          {
+            "first_name": "Kimberly A.",
+            "last_name": "Prather",
+            "author_order": 5
+          }
+        ],
+        "journal": {
+          "title": [
+            "The Journal of Physical Chemistry Letters",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "The Journal of Physical Chemistry Letters",
+          "Volume/Issue": "20",
+          "Pages": "5023-5029",
+          "URL": "http://dx.doi.org/10.1021/acs.jpclett.1c00810"
+        }
+      },
+      {
+        "title": "Derlin rhomboid pseudoproteases employ substrate engagement and lipid distortion function for retrotranslocation of ER multi-spanning membrane substrates",
+        "doi": "10.1101/2021.06.15.448428",
+        "publication_year": 2021,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Anahita",
+            "last_name": "Nejatfard",
+            "author_order": 0
+          },
+          {
+            "first_name": "Nicholas",
+            "last_name": "Wauer",
+            "author_order": 1
+          },
+          {
+            "first_name": "Satarupa",
+            "last_name": "Bhaduri",
+            "author_order": 2
+          },
+          {
+            "first_name": "Adam",
+            "last_name": "Conn",
+            "author_order": 3
+          },
+          {
+            "first_name": "Saroj",
+            "last_name": "Gourkanti",
+            "author_order": 4
+          },
+          {
+            "first_name": "Narinderbir",
+            "last_name": "Singh",
+            "author_order": 5
+          },
+          {
+            "first_name": "Tiffany",
+            "last_name": "Kuo",
+            "author_order": 6
+          },
+          {
+            "first_name": "Rachel",
+            "last_name": "Kandel",
+            "author_order": 7
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 8
+          },
+          {
+            "first_name": "Sonya E.",
+            "last_name": "Neal",
+            "author_order": 9
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "",
+          "Volume/Issue": null,
+          "Pages": null,
+          "URL": "http://dx.doi.org/10.1101/2021.06.15.448428"
+        }
+      },
+      {
+        "title": "SEEKR2: Versatile Multiscale Milestoning Utilizing the OpenMM 7.5 Molecular Dynamics Engine",
+        "doi": "10.33774/chemrxiv-2021-pplfs",
+        "publication_year": 2021,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Lane",
+            "last_name": "Votapka",
+            "author_order": 0
+          },
+          {
+            "first_name": "Andrew",
+            "last_name": "Stokely",
+            "author_order": 1
+          },
+          {
+            "first_name": "Anupam",
+            "last_name": "Ojha",
+            "author_order": 2
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 3
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "",
+          "Volume/Issue": null,
+          "Pages": null,
+          "URL": "http://dx.doi.org/10.33774/chemrxiv-2021-pplfs"
+        }
+      },
+      {
+        "title": "Incorporation of sensing modalities into de novo designed fluorescence-activating proteins",
+        "doi": "10.1038/s41467-020-18911-w",
+        "publication_year": 2021,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Jason C.",
+            "last_name": "Klima",
+            "author_order": 0
+          },
+          {
+            "first_name": "Lindsey A.",
+            "last_name": "Doyle",
+            "author_order": 1
+          },
+          {
+            "first_name": "Justin Daho",
+            "last_name": "Lee",
+            "author_order": 2
+          },
+          {
+            "first_name": "Michael",
+            "last_name": "Rappleye",
+            "author_order": 3
+          },
+          {
+            "first_name": "Lauren A.",
+            "last_name": "Gagnon",
+            "author_order": 4
+          },
+          {
+            "first_name": "Min Yen",
+            "last_name": "Lee",
+            "author_order": 5
+          },
+          {
+            "first_name": "Emilia P.",
+            "last_name": "Barros",
+            "author_order": 6
+          },
+          {
+            "first_name": "Anastassia A.",
+            "last_name": "Vorobieva",
+            "author_order": 7
+          },
+          {
+            "first_name": "Jiayi",
+            "last_name": "Dou",
+            "author_order": 8
+          },
+          {
+            "first_name": "Samantha",
+            "last_name": "Bremner",
+            "author_order": 9
+          },
+          {
+            "first_name": "Jacob S.",
+            "last_name": "Quon",
+            "author_order": 10
+          },
+          {
+            "first_name": "Cameron M.",
+            "last_name": "Chow",
+            "author_order": 11
+          },
+          {
+            "first_name": "Lauren",
+            "last_name": "Carter",
+            "author_order": 12
+          },
+          {
+            "first_name": "David L.",
+            "last_name": "Mack",
+            "author_order": 13
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 14
+          },
+          {
+            "first_name": "Joshua C.",
+            "last_name": "Vaughan",
+            "author_order": 15
+          },
+          {
+            "first_name": "Andre",
+            "last_name": "Berndt",
+            "author_order": 16
+          },
+          {
+            "first_name": "Barry L.",
+            "last_name": "Stoddard",
+            "author_order": 17
+          },
+          {
+            "first_name": "David",
+            "last_name": "Baker",
+            "author_order": 18
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Nature Communications",
+          "Volume/Issue": "1",
+          "Pages": null,
+          "URL": "http://dx.doi.org/10.1038/s41467-020-18911-w"
+        }
+      },
+      {
+        "title": "Disease-related mutations in PI3K\u03b3 disrupt regulatory C-terminal dynamics and reveal a path to selective inhibitors",
+        "doi": "10.7554/elife.64691",
+        "publication_year": 2021,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Manoj K",
+            "last_name": "Rathinaswamy",
+            "author_order": 0
+          },
+          {
+            "first_name": "Zied",
+            "last_name": "Gaieb",
+            "author_order": 1
+          },
+          {
+            "first_name": "Kaelin D",
+            "last_name": "Fleming",
+            "author_order": 2
+          },
+          {
+            "first_name": "Chiara",
+            "last_name": "Borsari",
+            "author_order": 3
+          },
+          {
+            "first_name": "Noah J",
+            "last_name": "Harris",
+            "author_order": 4
+          },
+          {
+            "first_name": "Brandon E",
+            "last_name": "Moeller",
+            "author_order": 5
+          },
+          {
+            "first_name": "Matthias P",
+            "last_name": "Wymann",
+            "author_order": 6
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 7
+          },
+          {
+            "first_name": "John E",
+            "last_name": "Burke",
+            "author_order": 8
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "eLife",
+          "Volume/Issue": null,
+          "Pages": null,
+          "URL": "http://dx.doi.org/10.7554/eLife.64691"
+        }
+      },
+      {
+        "title": "An integrated view of p53 dynamics, function, and reactivation",
+        "doi": "10.1016/j.sbi.2020.11.005",
+        "publication_year": 2021,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 0
+          },
+          {
+            "first_name": "Emilia P",
+            "last_name": "Barros",
+            "author_order": 1
+          },
+          {
+            "first_name": "Tavina L",
+            "last_name": "Offutt",
+            "author_order": 2
+          },
+          {
+            "first_name": "Mia",
+            "last_name": "Rosenfeld",
+            "author_order": 3
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 4
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Current Opinion in Structural Biology",
+          "Volume/Issue": null,
+          "Pages": "187-194",
+          "URL": "http://dx.doi.org/10.1016/j.sbi.2020.11.005"
+        }
+      },
+      {
+        "title": "Markov state models and NMR uncover an overlooked allosteric loop in p53",
+        "doi": "10.1039/d0sc05053a",
+        "publication_year": 2021,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Emilia P.",
+            "last_name": "Barros",
+            "author_order": 0
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 1
+          },
+          {
+            "first_name": "Jenaro",
+            "last_name": "Soto",
+            "author_order": 2
+          },
+          {
+            "first_name": "Melanie J.",
+            "last_name": "Cocco",
+            "author_order": 3
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 4
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Chemical Science",
+          "Volume/Issue": "5",
+          "Pages": "1891-1900",
+          "URL": "http://dx.doi.org/10.1039/D0SC05053A"
+        }
+      },
+      {
+        "title": "The flexibility of ACE2 in the context of SARS-CoV-2 infection",
+        "doi": "10.1016/j.bpj.2020.10.036",
+        "publication_year": 2021,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Emilia P.",
+            "last_name": "Barros",
+            "author_order": 0
+          },
+          {
+            "first_name": "Lorenzo",
+            "last_name": "Casalino",
+            "author_order": 1
+          },
+          {
+            "first_name": "Zied",
+            "last_name": "Gaieb",
+            "author_order": 2
+          },
+          {
+            "first_name": "Abigail C.",
+            "last_name": "Dommer",
+            "author_order": 3
+          },
+          {
+            "first_name": "Yuzhang",
+            "last_name": "Wang",
+            "author_order": 4
+          },
+          {
+            "first_name": "Lucy",
+            "last_name": "Fallon",
+            "author_order": 5
+          },
+          {
+            "first_name": "Lauren",
+            "last_name": "Raguette",
+            "author_order": 6
+          },
+          {
+            "first_name": "Kellon",
+            "last_name": "Belfon",
+            "author_order": 7
+          },
+          {
+            "first_name": "Carlos",
+            "last_name": "Simmerling",
+            "author_order": 8
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 9
+          }
+        ],
+        "journal": {
+          "title": [
+            "Biophysical Journal",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biophysical Journal",
+          "Volume/Issue": "6",
+          "Pages": "1072-1084",
+          "URL": "http://dx.doi.org/10.1016/j.bpj.2020.10.036"
+        }
+      },
+      {
+        "title": "#COVIDisAirborne: AI-Enabled Multiscale Computational Microscopy of Delta SARS-CoV-2 in a Respiratory Aerosol",
+        "doi": "10.1101/2021.11.12.468428",
+        "publication_year": 2021,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Abigail",
+            "last_name": "Dommer",
+            "author_order": 0
+          },
+          {
+            "first_name": "Lorenzo",
+            "last_name": "Casalino",
+            "author_order": 1
+          },
+          {
+            "first_name": "Fiona",
+            "last_name": "Kearns",
+            "author_order": 2
+          },
+          {
+            "first_name": "Mia",
+            "last_name": "Rosenfeld",
+            "author_order": 3
+          },
+          {
+            "first_name": "Nicholas",
+            "last_name": "Wauer",
+            "author_order": 4
+          },
+          {
+            "first_name": "Surl-Hee",
+            "last_name": "Ahn",
+            "author_order": 5
+          },
+          {
+            "first_name": "John",
+            "last_name": "Russo",
+            "author_order": 6
+          },
+          {
+            "first_name": "Sofia",
+            "last_name": "Oliveira",
+            "author_order": 7
+          },
+          {
+            "first_name": "Clare",
+            "last_name": "Morris",
+            "author_order": 8
+          },
+          {
+            "first_name": "Anthony",
+            "last_name": "Bogetti",
+            "author_order": 9
+          },
+          {
+            "first_name": "Anda",
+            "last_name": "Trifan",
+            "author_order": 10
+          },
+          {
+            "first_name": "Alexander",
+            "last_name": "Brace",
+            "author_order": 11
+          },
+          {
+            "first_name": "Terra",
+            "last_name": "Sztain",
+            "author_order": 12
+          },
+          {
+            "first_name": "Austin",
+            "last_name": "Clyde",
+            "author_order": 13
+          },
+          {
+            "first_name": "Heng",
+            "last_name": "Ma",
+            "author_order": 14
+          },
+          {
+            "first_name": "Chakra",
+            "last_name": "Chennubhotla",
+            "author_order": 15
+          },
+          {
+            "first_name": "Hyungro",
+            "last_name": "Lee",
+            "author_order": 16
+          },
+          {
+            "first_name": "Matteo",
+            "last_name": "Turilli",
+            "author_order": 17
+          },
+          {
+            "first_name": "Syma",
+            "last_name": "Khalid",
+            "author_order": 18
+          },
+          {
+            "first_name": "Teresa",
+            "last_name": "Tamayo-Mendoza",
+            "author_order": 19
+          },
+          {
+            "first_name": "Matthew",
+            "last_name": "Welborn",
+            "author_order": 20
+          },
+          {
+            "first_name": "Anders",
+            "last_name": "Christensen",
+            "author_order": 21
+          },
+          {
+            "first_name": "Daniel G. A.",
+            "last_name": "Smith",
+            "author_order": 22
+          },
+          {
+            "first_name": "Zhuoran",
+            "last_name": "Qiao",
+            "author_order": 23
+          },
+          {
+            "first_name": "Sai Krishna",
+            "last_name": "Sirumalla",
+            "author_order": 24
+          },
+          {
+            "first_name": "Michael",
+            "last_name": "O\u2019Connor",
+            "author_order": 25
+          },
+          {
+            "first_name": "Frederick",
+            "last_name": "Manby",
+            "author_order": 26
+          },
+          {
+            "first_name": "Anima",
+            "last_name": "Anandkumar",
+            "author_order": 27
+          },
+          {
+            "first_name": "David",
+            "last_name": "Hardy",
+            "author_order": 28
+          },
+          {
+            "first_name": "James",
+            "last_name": "Phillips",
+            "author_order": 29
+          },
+          {
+            "first_name": "Abraham",
+            "last_name": "Stern",
+            "author_order": 30
+          },
+          {
+            "first_name": "Josh",
+            "last_name": "Romero",
+            "author_order": 31
+          },
+          {
+            "first_name": "David",
+            "last_name": "Clark",
+            "author_order": 32
+          },
+          {
+            "first_name": "Mitchell",
+            "last_name": "Dorrell",
+            "author_order": 33
+          },
+          {
+            "first_name": "Tom",
+            "last_name": "Maiden",
+            "author_order": 34
+          },
+          {
+            "first_name": "Lei",
+            "last_name": "Huang",
+            "author_order": 35
+          },
+          {
+            "first_name": "John",
+            "last_name": "McCalpin",
+            "author_order": 36
+          },
+          {
+            "first_name": "Christopher",
+            "last_name": "Woods",
+            "author_order": 37
+          },
+          {
+            "first_name": "Alan",
+            "last_name": "Gray",
+            "author_order": 38
+          },
+          {
+            "first_name": "Matt",
+            "last_name": "Williams",
+            "author_order": 39
+          },
+          {
+            "first_name": "Bryan",
+            "last_name": "Barker",
+            "author_order": 40
+          },
+          {
+            "first_name": "Harinda",
+            "last_name": "Rajapaksha",
+            "author_order": 41
+          },
+          {
+            "first_name": "Richard",
+            "last_name": "Pitts",
+            "author_order": 42
+          },
+          {
+            "first_name": "Tom",
+            "last_name": "Gibbs",
+            "author_order": 43
+          },
+          {
+            "first_name": "John",
+            "last_name": "Stone",
+            "author_order": 44
+          },
+          {
+            "first_name": "Daniel",
+            "last_name": "Zuckerman",
+            "author_order": 45
+          },
+          {
+            "first_name": "Adrian",
+            "last_name": "Mulholland",
+            "author_order": 46
+          },
+          {
+            "first_name": "Thomas",
+            "last_name": "Miller",
+            "author_order": 47
+          },
+          {
+            "first_name": "Shantenu",
+            "last_name": "Jha",
+            "author_order": 48
+          },
+          {
+            "first_name": "Arvind",
+            "last_name": "Ramanathan",
+            "author_order": 49
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "",
+          "Volume/Issue": null,
+          "Pages": null,
+          "URL": "http://dx.doi.org/10.1101/2021.11.12.468428"
+        }
+      },
+      {
+        "title": "GlycoGrip: Cell Surface-Inspired Universal Sensor for Betacoronaviruses",
+        "doi": "10.1021/acscentsci.1c01080",
+        "publication_year": 2021,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Sang Hoon",
+            "last_name": "Kim",
+            "author_order": 0
+          },
+          {
+            "first_name": "Fiona L.",
+            "last_name": "Kearns",
+            "author_order": 1
+          },
+          {
+            "first_name": "Mia A.",
+            "last_name": "Rosenfeld",
+            "author_order": 2
+          },
+          {
+            "first_name": "Lorenzo",
+            "last_name": "Casalino",
+            "author_order": 3
+          },
+          {
+            "first_name": "Micah J.",
+            "last_name": "Papanikolas",
+            "author_order": 4
+          },
+          {
+            "first_name": "Carlos",
+            "last_name": "Simmerling",
+            "author_order": 5
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 6
+          },
+          {
+            "first_name": "Ronit",
+            "last_name": "Freeman",
+            "author_order": 7
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "ACS Central Science",
+          "Volume/Issue": "",
+          "Pages": "",
+          "URL": "http://dx.doi.org/10.1021/acscentsci.1c01080"
+        }
+      },
+      {
+        "title": "A glycan gate controls opening of the SARS-CoV-2 spike protein",
+        "doi": "10.1038/s41557-021-00758-3",
+        "publication_year": 2021,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Terra",
+            "last_name": "Sztain",
+            "author_order": 0
+          },
+          {
+            "first_name": "Surl-Hee",
+            "last_name": "Ahn",
+            "author_order": 1
+          },
+          {
+            "first_name": "Anthony T.",
+            "last_name": "Bogetti",
+            "author_order": 2
+          },
+          {
+            "first_name": "Lorenzo",
+            "last_name": "Casalino",
+            "author_order": 3
+          },
+          {
+            "first_name": "Jory A.",
+            "last_name": "Goldsmith",
+            "author_order": 4
+          },
+          {
+            "first_name": "Evan",
+            "last_name": "Seitz",
+            "author_order": 5
+          },
+          {
+            "first_name": "Ryan S.",
+            "last_name": "McCool",
+            "author_order": 6
+          },
+          {
+            "first_name": "Fiona L.",
+            "last_name": "Kearns",
+            "author_order": 7
+          },
+          {
+            "first_name": "Francisco",
+            "last_name": "Acosta-Reyes",
+            "author_order": 8
+          },
+          {
+            "first_name": "Suvrajit",
+            "last_name": "Maji",
+            "author_order": 9
+          },
+          {
+            "first_name": "Ghoncheh",
+            "last_name": "Mashayekhi",
+            "author_order": 10
+          },
+          {
+            "first_name": "J. Andrew",
+            "last_name": "McCammon",
+            "author_order": 11
+          },
+          {
+            "first_name": "Abbas",
+            "last_name": "Ourmazd",
+            "author_order": 12
+          },
+          {
+            "first_name": "Joachim",
+            "last_name": "Frank",
+            "author_order": 13
+          },
+          {
+            "first_name": "Jason S.",
+            "last_name": "McLellan",
+            "author_order": 14
+          },
+          {
+            "first_name": "Lillian T.",
+            "last_name": "Chong",
+            "author_order": 15
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 16
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Nature Chemistry",
+          "Volume/Issue": "10",
+          "Pages": "963-968",
+          "URL": "http://dx.doi.org/10.1038/s41557-021-00758-3"
+        }
+      },
+      {
+        "title": "AI-driven multiscale simulations illuminate mechanisms of SARS-CoV-2 spike dynamics",
+        "doi": "10.1177/10943420211006452",
+        "publication_year": 2021,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Lorenzo",
+            "last_name": "Casalino",
+            "author_order": 0
+          },
+          {
+            "first_name": "Abigail C",
+            "last_name": "Dommer",
+            "author_order": 1
+          },
+          {
+            "first_name": "Zied",
+            "last_name": "Gaieb",
+            "author_order": 2
+          },
+          {
+            "first_name": "Emilia P",
+            "last_name": "Barros",
+            "author_order": 3
+          },
+          {
+            "first_name": "Terra",
+            "last_name": "Sztain",
+            "author_order": 4
+          },
+          {
+            "first_name": "Surl-Hee",
+            "last_name": "Ahn",
+            "author_order": 5
+          },
+          {
+            "first_name": "Anda",
+            "last_name": "Trifan",
+            "author_order": 6
+          },
+          {
+            "first_name": "Alexander",
+            "last_name": "Brace",
+            "author_order": 7
+          },
+          {
+            "first_name": "Anthony T",
+            "last_name": "Bogetti",
+            "author_order": 8
+          },
+          {
+            "first_name": "Austin",
+            "last_name": "Clyde",
+            "author_order": 9
+          },
+          {
+            "first_name": "Heng",
+            "last_name": "Ma",
+            "author_order": 10
+          },
+          {
+            "first_name": "Hyungro",
+            "last_name": "Lee",
+            "author_order": 11
+          },
+          {
+            "first_name": "Matteo",
+            "last_name": "Turilli",
+            "author_order": 12
+          },
+          {
+            "first_name": "Syma",
+            "last_name": "Khalid",
+            "author_order": 13
+          },
+          {
+            "first_name": "Lillian T",
+            "last_name": "Chong",
+            "author_order": 14
+          },
+          {
+            "first_name": "Carlos",
+            "last_name": "Simmerling",
+            "author_order": 15
+          },
+          {
+            "first_name": "David J",
+            "last_name": "Hardy",
+            "author_order": 16
+          },
+          {
+            "first_name": "Julio DC",
+            "last_name": "Maia",
+            "author_order": 17
+          },
+          {
+            "first_name": "James C",
+            "last_name": "Phillips",
+            "author_order": 18
+          },
+          {
+            "first_name": "Thorsten",
+            "last_name": "Kurth",
+            "author_order": 19
+          },
+          {
+            "first_name": "Abraham C",
+            "last_name": "Stern",
+            "author_order": 20
+          },
+          {
+            "first_name": "Lei",
+            "last_name": "Huang",
+            "author_order": 21
+          },
+          {
+            "first_name": "John D",
+            "last_name": "McCalpin",
+            "author_order": 22
+          },
+          {
+            "first_name": "Mahidhar",
+            "last_name": "Tatineni",
+            "author_order": 23
+          },
+          {
+            "first_name": "Tom",
+            "last_name": "Gibbs",
+            "author_order": 24
+          },
+          {
+            "first_name": "John E",
+            "last_name": "Stone",
+            "author_order": 25
+          },
+          {
+            "first_name": "Shantenu",
+            "last_name": "Jha",
+            "author_order": 26
+          },
+          {
+            "first_name": "Arvind",
+            "last_name": "Ramanathan",
+            "author_order": 27
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 28
+          }
+        ],
+        "journal": {
+          "title": [
+            "The International Journal of High Performance Computing Applications",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "The International Journal of High Performance Computing Applications",
+          "Volume/Issue": "5",
+          "Pages": "432-451",
+          "URL": "http://dx.doi.org/10.1177/10943420211006452"
+        }
+      },
+      {
+        "title": "AI-driven multiscale simulations illuminate mechanisms of SARS-CoV-2 spike dynamics",
+        "doi": "10.1177/10943420211006452",
+        "publication_year": 2021,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Lorenzo",
+            "last_name": "Casalino",
+            "author_order": 0
+          },
+          {
+            "first_name": "Abigail C",
+            "last_name": "Dommer",
+            "author_order": 1
+          },
+          {
+            "first_name": "Zied",
+            "last_name": "Gaieb",
+            "author_order": 2
+          },
+          {
+            "first_name": "Emilia P",
+            "last_name": "Barros",
+            "author_order": 3
+          },
+          {
+            "first_name": "Terra",
+            "last_name": "Sztain",
+            "author_order": 4
+          },
+          {
+            "first_name": "Surl-Hee",
+            "last_name": "Ahn",
+            "author_order": 5
+          },
+          {
+            "first_name": "Anda",
+            "last_name": "Trifan",
+            "author_order": 6
+          },
+          {
+            "first_name": "Alexander",
+            "last_name": "Brace",
+            "author_order": 7
+          },
+          {
+            "first_name": "Anthony T",
+            "last_name": "Bogetti",
+            "author_order": 8
+          },
+          {
+            "first_name": "Austin",
+            "last_name": "Clyde",
+            "author_order": 9
+          },
+          {
+            "first_name": "Heng",
+            "last_name": "Ma",
+            "author_order": 10
+          },
+          {
+            "first_name": "Hyungro",
+            "last_name": "Lee",
+            "author_order": 11
+          },
+          {
+            "first_name": "Matteo",
+            "last_name": "Turilli",
+            "author_order": 12
+          },
+          {
+            "first_name": "Syma",
+            "last_name": "Khalid",
+            "author_order": 13
+          },
+          {
+            "first_name": "Lillian T",
+            "last_name": "Chong",
+            "author_order": 14
+          },
+          {
+            "first_name": "Carlos",
+            "last_name": "Simmerling",
+            "author_order": 15
+          },
+          {
+            "first_name": "David J",
+            "last_name": "Hardy",
+            "author_order": 16
+          },
+          {
+            "first_name": "Julio DC",
+            "last_name": "Maia",
+            "author_order": 17
+          },
+          {
+            "first_name": "James C",
+            "last_name": "Phillips",
+            "author_order": 18
+          },
+          {
+            "first_name": "Thorsten",
+            "last_name": "Kurth",
+            "author_order": 19
+          },
+          {
+            "first_name": "Abraham C",
+            "last_name": "Stern",
+            "author_order": 20
+          },
+          {
+            "first_name": "Lei",
+            "last_name": "Huang",
+            "author_order": 21
+          },
+          {
+            "first_name": "John D",
+            "last_name": "McCalpin",
+            "author_order": 22
+          },
+          {
+            "first_name": "Mahidhar",
+            "last_name": "Tatineni",
+            "author_order": 23
+          },
+          {
+            "first_name": "Tom",
+            "last_name": "Gibbs",
+            "author_order": 24
+          },
+          {
+            "first_name": "John E",
+            "last_name": "Stone",
+            "author_order": 25
+          },
+          {
+            "first_name": "Shantenu",
+            "last_name": "Jha",
+            "author_order": 26
+          },
+          {
+            "first_name": "Arvind",
+            "last_name": "Ramanathan",
+            "author_order": 27
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 28
+          }
+        ],
+        "journal": {
+          "title": [
+            "The International Journal of High Performance Computing Applications",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "The International Journal of High Performance Computing Applications",
+          "Volume/Issue": "5",
+          "Pages": "432-451",
+          "URL": "http://dx.doi.org/10.1177/10943420211006452"
+        }
+      },
+      {
+        "title": "Shielding and Beyond: The Roles of Glycans in SARS-CoV-2 Spike Protein",
+        "doi": "10.1101/2020.06.11.146522",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Lorenzo",
+            "last_name": "Casalino",
+            "author_order": 0
+          },
+          {
+            "first_name": "Zied",
+            "last_name": "Gaieb",
+            "author_order": 1
+          },
+          {
+            "first_name": "Abigail C.",
+            "last_name": "Dommer",
+            "author_order": 2
+          },
+          {
+            "first_name": "Aoife M.",
+            "last_name": "Harbison",
+            "author_order": 3
+          },
+          {
+            "first_name": "Carl A.",
+            "last_name": "Fogarty",
+            "author_order": 4
+          },
+          {
+            "first_name": "Emilia P.",
+            "last_name": "Barros",
+            "author_order": 5
+          },
+          {
+            "first_name": "Bryn C.",
+            "last_name": "Taylor",
+            "author_order": 6
+          },
+          {
+            "first_name": "Elisa",
+            "last_name": "Fadda",
+            "author_order": 7
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 8
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "",
+          "Volume/Issue": null,
+          "Pages": null,
+          "URL": "http://dx.doi.org/10.1101/2020.06.11.146522"
+        }
+      },
+      {
+        "title": "Functional and Structural Insights into a Vif/PPP2R5 Complex Elucidated Using Patient HIV-1 Isolates and Computational Modeling",
+        "doi": "10.1128/jvi.00631-20",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Daniel J.",
+            "last_name": "Salamango",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jennifer L.",
+            "last_name": "McCann",
+            "author_order": 1
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 2
+          },
+          {
+            "first_name": "Jordan T.",
+            "last_name": "Becker",
+            "author_order": 3
+          },
+          {
+            "first_name": "Jiayi",
+            "last_name": "Wang",
+            "author_order": 4
+          },
+          {
+            "first_name": "Jairam R.",
+            "last_name": "Lingappa",
+            "author_order": 5
+          },
+          {
+            "first_name": "Nuri A.",
+            "last_name": "Temiz",
+            "author_order": 6
+          },
+          {
+            "first_name": "William L.",
+            "last_name": "Brown",
+            "author_order": 7
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 8
+          },
+          {
+            "first_name": "Reuben S.",
+            "last_name": "Harris",
+            "author_order": 9
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Virology",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Virology",
+          "Volume/Issue": "21",
+          "Pages": null,
+          "URL": "http://dx.doi.org/10.1128/JVI.00631-20"
+        }
+      },
+      {
+        "title": "Functional and Structural Insights into a Vif/PPP2R5 Complex Elucidated Using Patient HIV-1 Isolates and Computational Modeling",
+        "doi": "10.1128/jvi.00631-20",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Daniel J.",
+            "last_name": "Salamango",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jennifer L.",
+            "last_name": "McCann",
+            "author_order": 1
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 2
+          },
+          {
+            "first_name": "Jordan T.",
+            "last_name": "Becker",
+            "author_order": 3
+          },
+          {
+            "first_name": "Jiayi",
+            "last_name": "Wang",
+            "author_order": 4
+          },
+          {
+            "first_name": "Jairam R.",
+            "last_name": "Lingappa",
+            "author_order": 5
+          },
+          {
+            "first_name": "Nuri A.",
+            "last_name": "Temiz",
+            "author_order": 6
+          },
+          {
+            "first_name": "William L.",
+            "last_name": "Brown",
+            "author_order": 7
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 8
+          },
+          {
+            "first_name": "Reuben S.",
+            "last_name": "Harris",
+            "author_order": 9
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Virology",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Virology",
+          "Volume/Issue": "21",
+          "Pages": null,
+          "URL": "http://dx.doi.org/10.1128/JVI.00631-20"
+        }
+      },
+      {
+        "title": "Functional and Structural Insights into a Vif/PPP2R5 Complex Elucidated Using Patient HIV-1 Isolates and Computational Modeling",
+        "doi": "10.1128/jvi.00631-20",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Daniel J.",
+            "last_name": "Salamango",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jennifer L.",
+            "last_name": "McCann",
+            "author_order": 1
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 2
+          },
+          {
+            "first_name": "Jordan T.",
+            "last_name": "Becker",
+            "author_order": 3
+          },
+          {
+            "first_name": "Jiayi",
+            "last_name": "Wang",
+            "author_order": 4
+          },
+          {
+            "first_name": "Jairam R.",
+            "last_name": "Lingappa",
+            "author_order": 5
+          },
+          {
+            "first_name": "Nuri A.",
+            "last_name": "Temiz",
+            "author_order": 6
+          },
+          {
+            "first_name": "William L.",
+            "last_name": "Brown",
+            "author_order": 7
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 8
+          },
+          {
+            "first_name": "Reuben S.",
+            "last_name": "Harris",
+            "author_order": 9
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Virology",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Virology",
+          "Volume/Issue": "21",
+          "Pages": null,
+          "URL": "http://dx.doi.org/10.1128/JVI.00631-20"
+        }
+      },
+      {
+        "title": "Predicting Ligand Binding Kinetics Using a Markovian Milestoning with Voronoi Tessellations Multiscale Approach",
+        "doi": "10.1021/acs.jctc.0c00495",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Benjamin R.",
+            "last_name": "Jagger",
+            "author_order": 0
+          },
+          {
+            "first_name": "Anupam A.",
+            "last_name": "Ojha",
+            "author_order": 1
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 2
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Chemical Theory and Computation",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Chemical Theory and Computation",
+          "Volume/Issue": "8",
+          "Pages": "5348-5357",
+          "URL": "http://dx.doi.org/10.1021/acs.jctc.0c00495"
+        }
+      },
+      {
+        "title": "Insights into the behavior of nonanoic acid and its conjugate base at the air/water interface through a combined experimental and theoretical approach",
+        "doi": "10.1039/d0sc02354j",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Man",
+            "last_name": "Luo",
+            "author_order": 0
+          },
+          {
+            "first_name": "Nicholas A.",
+            "last_name": "Wauer",
+            "author_order": 1
+          },
+          {
+            "first_name": "Kyle J.",
+            "last_name": "Angle",
+            "author_order": 2
+          },
+          {
+            "first_name": "Abigail C.",
+            "last_name": "Dommer",
+            "author_order": 3
+          },
+          {
+            "first_name": "Meishi",
+            "last_name": "Song",
+            "author_order": 4
+          },
+          {
+            "first_name": "Christopher M.",
+            "last_name": "Nowak",
+            "author_order": 5
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 6
+          },
+          {
+            "first_name": "Vicki H.",
+            "last_name": "Grassian",
+            "author_order": 7
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Chemical Science",
+          "Volume/Issue": "39",
+          "Pages": "10647-10656",
+          "URL": "http://dx.doi.org/10.1039/D0SC02354J"
+        }
+      },
+      {
+        "title": "Ranking of Ligand Binding Kinetics Using a Weighted Ensemble Approach and Comparison with a Multiscale Milestoning Approach",
+        "doi": "10.1021/acs.jcim.9b00968",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Surl-Hee",
+            "last_name": "Ahn",
+            "author_order": 0
+          },
+          {
+            "first_name": "Benjamin R.",
+            "last_name": "Jagger",
+            "author_order": 1
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 2
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Chemical Information and Modeling",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Chemical Information and Modeling",
+          "Volume/Issue": null,
+          "Pages": null,
+          "URL": "http://dx.doi.org/10.1021/acs.jcim.9b00968"
+        }
+      },
+      {
+        "title": "Multiscale simulations examining glycan shield effects on drug binding to influenza neuraminidase",
+        "doi": "10.1101/2020.08.12.248690",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "C.",
+            "last_name": "Seitz",
+            "author_order": 0
+          },
+          {
+            "first_name": "L.",
+            "last_name": "Casalino",
+            "author_order": 1
+          },
+          {
+            "first_name": "R.",
+            "last_name": "Konecny",
+            "author_order": 2
+          },
+          {
+            "first_name": "G.",
+            "last_name": "Huber",
+            "author_order": 3
+          },
+          {
+            "first_name": "R. E.",
+            "last_name": "Amaro",
+            "author_order": 4
+          },
+          {
+            "first_name": "J. A.",
+            "last_name": "McCammon",
+            "author_order": 5
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "",
+          "Volume/Issue": null,
+          "Pages": null,
+          "URL": "http://dx.doi.org/10.1101/2020.08.12.248690"
+        }
+      },
+      {
+        "title": "Editorial: Multiscale Modeling From Macromolecules to Cell: Opportunities and Challenges of Biomolecular Simulations",
+        "doi": "10.3389/fmolb.2020.00194",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Giulia",
+            "last_name": "Palermo",
+            "author_order": 0
+          },
+          {
+            "first_name": "Alexandre M. J. J.",
+            "last_name": "Bonvin",
+            "author_order": 1
+          },
+          {
+            "first_name": "Matteo",
+            "last_name": "Dal Peraro",
+            "author_order": 2
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 3
+          },
+          {
+            "first_name": "Valentina",
+            "last_name": "Tozzini",
+            "author_order": 4
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Frontiers in Molecular Biosciences",
+          "Volume/Issue": null,
+          "Pages": null,
+          "URL": "http://dx.doi.org/10.3389/fmolb.2020.00194"
+        }
+      },
+      {
+        "title": "Multiscale simulation approaches to modeling drug\u2013protein binding",
+        "doi": "10.1016/j.sbi.2020.01.014",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Benjamin R",
+            "last_name": "Jagger",
+            "author_order": 0
+          },
+          {
+            "first_name": "Sarah E",
+            "last_name": "Kochanek",
+            "author_order": 1
+          },
+          {
+            "first_name": "Susanta",
+            "last_name": "Haldar",
+            "author_order": 2
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 3
+          },
+          {
+            "first_name": "Adrian J",
+            "last_name": "Mulholland",
+            "author_order": 4
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Current Opinion in Structural Biology",
+          "Volume/Issue": null,
+          "Pages": "213-221",
+          "URL": "http://dx.doi.org/10.1016/j.sbi.2020.01.014"
+        }
+      },
+      {
+        "title": "Mesoscale All-Atom Influenza Virus Simulations Suggest New Substrate Binding Mechanism",
+        "doi": "10.1021/acscentsci.9b01071",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Jacob D.",
+            "last_name": "Durrant",
+            "author_order": 0
+          },
+          {
+            "first_name": "Sarah E.",
+            "last_name": "Kochanek",
+            "author_order": 1
+          },
+          {
+            "first_name": "Lorenzo",
+            "last_name": "Casalino",
+            "author_order": 2
+          },
+          {
+            "first_name": "Pek U.",
+            "last_name": "Ieong",
+            "author_order": 3
+          },
+          {
+            "first_name": "Abigail C.",
+            "last_name": "Dommer",
+            "author_order": 4
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 5
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "ACS Central Science",
+          "Volume/Issue": "2",
+          "Pages": "189-196",
+          "URL": "http://dx.doi.org/10.1021/acscentsci.9b01071"
+        }
+      },
+      {
+        "title": "Molecular Insights into the Activity and Structural Impacts of Enzymes Across the Dynamic pH Environment in Sea Spray Aerosols",
+        "doi": "10.1016/j.bpj.2019.11.2899",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Nicholas A.",
+            "last_name": "Wauer",
+            "author_order": 0
+          },
+          {
+            "first_name": "Abigail C.",
+            "last_name": "Dommer",
+            "author_order": 1
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 2
+          }
+        ],
+        "journal": {
+          "title": [
+            "Biophysical Journal",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biophysical Journal",
+          "Volume/Issue": "3",
+          "Pages": "528a",
+          "URL": "http://dx.doi.org/10.1016/j.bpj.2019.11.2899"
+        }
+      },
+      {
+        "title": "Impacts of Biochemical Complexity on Climate-Relevant Properties of Model Marine Aerosols",
+        "doi": "10.1016/j.bpj.2019.11.3023",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Abigail C.",
+            "last_name": "Dommer",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 1
+          }
+        ],
+        "journal": {
+          "title": [
+            "Biophysical Journal",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biophysical Journal",
+          "Volume/Issue": "3",
+          "Pages": "553a",
+          "URL": "http://dx.doi.org/10.1016/j.bpj.2019.11.3023"
+        }
+      },
+      {
+        "title": "Exploring the Effects of 2.Deoxy-ATP on SERCA 2A using Multiscale Modeling",
+        "doi": "10.1016/j.bpj.2019.11.1508",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Kimberly J.",
+            "last_name": "McCabe",
+            "author_order": 0
+          },
+          {
+            "first_name": "Sophia P.",
+            "last_name": "Hirakis",
+            "author_order": 1
+          },
+          {
+            "first_name": "Abigail E.",
+            "last_name": "Teitgen",
+            "author_order": 2
+          },
+          {
+            "first_name": "Alexandre B.",
+            "last_name": "Duclos",
+            "author_order": 3
+          },
+          {
+            "first_name": "Michael",
+            "last_name": "Regnier",
+            "author_order": 4
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 5
+          },
+          {
+            "first_name": "Andrew D.",
+            "last_name": "McCulloch",
+            "author_order": 6
+          }
+        ],
+        "journal": {
+          "title": [
+            "Biophysical Journal",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biophysical Journal",
+          "Volume/Issue": "3",
+          "Pages": "260a",
+          "URL": "http://dx.doi.org/10.1016/j.bpj.2019.11.1508"
+        }
+      },
+      {
+        "title": "Using Molecular Simulations to Inform Drug Development Efforts for the GPCR CCR2",
+        "doi": "10.1016/j.bpj.2019.11.1242",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Bryn C.",
+            "last_name": "Taylor",
+            "author_order": 0
+          },
+          {
+            "first_name": "Christopher T.",
+            "last_name": "Lee",
+            "author_order": 1
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 2
+          }
+        ],
+        "journal": {
+          "title": [
+            "Biophysical Journal",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biophysical Journal",
+          "Volume/Issue": "3",
+          "Pages": "207a",
+          "URL": "http://dx.doi.org/10.1016/j.bpj.2019.11.1242"
+        }
+      },
+      {
+        "title": "Uncovering the Dynamical Landscape of P53 DNA Binding Domain with Markov State Models",
+        "doi": "10.1016/j.bpj.2019.11.1799",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Emilia",
+            "last_name": "Pecora de Barros",
+            "author_order": 0
+          },
+          {
+            "first_name": "Ozlem",
+            "last_name": "Demir",
+            "author_order": 1
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 2
+          }
+        ],
+        "journal": {
+          "title": [
+            "Biophysical Journal",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biophysical Journal",
+          "Volume/Issue": "3",
+          "Pages": "320a",
+          "URL": "http://dx.doi.org/10.1016/j.bpj.2019.11.1799"
+        }
+      },
+      {
+        "title": "Investigating Full-Length p53 Tetramer Dynamics with Multi-Microsecond Molecular Dynamics Simulations",
+        "doi": "10.1016/j.bpj.2019.11.1247",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Ozlem",
+            "last_name": "Demir",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 1
+          }
+        ],
+        "journal": {
+          "title": [
+            "Biophysical Journal",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biophysical Journal",
+          "Volume/Issue": "3",
+          "Pages": "208a",
+          "URL": "http://dx.doi.org/10.1016/j.bpj.2019.11.1247"
+        }
+      },
+      {
+        "title": "OCRE Domains of Splicing Factors RBM5 and RBM10: Tyrosine Ring\u2010Flip Frequencies Determined by Integrated Use of\r\n            1\r\n            H NMR Spectroscopy and Molecular Dynamics Simulations",
+        "doi": "10.1002/cbic.202000517",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Bryan T.",
+            "last_name": "Martin",
+            "author_order": 0
+          },
+          {
+            "first_name": "Robert D.",
+            "last_name": "Malmstrom",
+            "author_order": 1
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 2
+          },
+          {
+            "first_name": "Kurt",
+            "last_name": "W\u00fcthrich",
+            "author_order": 3
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "ChemBioChem",
+          "Volume/Issue": "3",
+          "Pages": "565-570",
+          "URL": "http://dx.doi.org/10.1002/cbic.202000517"
+        }
+      },
+      {
+        "title": "Functional and Structural Insights into a Vif/PPP2R5 Complex Elucidated Using Patient HIV-1 Isolates and Computational Modeling",
+        "doi": "10.1128/jvi.00631-20",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Daniel J.",
+            "last_name": "Salamango",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jennifer L.",
+            "last_name": "McCann",
+            "author_order": 1
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 2
+          },
+          {
+            "first_name": "Jordan T.",
+            "last_name": "Becker",
+            "author_order": 3
+          },
+          {
+            "first_name": "Jiayi",
+            "last_name": "Wang",
+            "author_order": 4
+          },
+          {
+            "first_name": "Jairam R.",
+            "last_name": "Lingappa",
+            "author_order": 5
+          },
+          {
+            "first_name": "Nuri A.",
+            "last_name": "Temiz",
+            "author_order": 6
+          },
+          {
+            "first_name": "William L.",
+            "last_name": "Brown",
+            "author_order": 7
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 8
+          },
+          {
+            "first_name": "Reuben S.",
+            "last_name": "Harris",
+            "author_order": 9
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Virology",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Virology",
+          "Volume/Issue": "21",
+          "Pages": null,
+          "URL": "http://dx.doi.org/10.1128/JVI.00631-20"
+        }
+      },
+      {
+        "title": "Insights into the behavior of nonanoic acid and its conjugate base at the air/water interface through a combined experimental and theoretical approach",
+        "doi": "10.1039/d0sc02354j",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Man",
+            "last_name": "Luo",
+            "author_order": 0
+          },
+          {
+            "first_name": "Nicholas A.",
+            "last_name": "Wauer",
+            "author_order": 1
+          },
+          {
+            "first_name": "Kyle J.",
+            "last_name": "Angle",
+            "author_order": 2
+          },
+          {
+            "first_name": "Abigail C.",
+            "last_name": "Dommer",
+            "author_order": 3
+          },
+          {
+            "first_name": "Meishi",
+            "last_name": "Song",
+            "author_order": 4
+          },
+          {
+            "first_name": "Christopher M.",
+            "last_name": "Nowak",
+            "author_order": 5
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 6
+          },
+          {
+            "first_name": "Vicki H.",
+            "last_name": "Grassian",
+            "author_order": 7
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Chemical Science",
+          "Volume/Issue": "39",
+          "Pages": "10647-10656",
+          "URL": "http://dx.doi.org/10.1039/D0SC02354J"
+        }
+      },
+      {
+        "title": "3D mesh processing using GAMer 2 to enable reaction-diffusion simulations in realistic cellular geometries",
+        "doi": "10.1371/journal.pcbi.1007756",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Christopher T.",
+            "last_name": "Lee",
+            "author_order": 0
+          },
+          {
+            "first_name": "Justin G.",
+            "last_name": "Laughlin",
+            "author_order": 1
+          },
+          {
+            "first_name": "Nils",
+            "last_name": "Angliviel de La Beaumelle",
+            "author_order": 2
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 3
+          },
+          {
+            "first_name": "J. Andrew",
+            "last_name": "McCammon",
+            "author_order": 4
+          },
+          {
+            "first_name": "Ravi",
+            "last_name": "Ramamoorthi",
+            "author_order": 5
+          },
+          {
+            "first_name": "Michael",
+            "last_name": "Holst",
+            "author_order": 6
+          },
+          {
+            "first_name": "Padmini",
+            "last_name": "Rangamani",
+            "author_order": 7
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "PLOS Computational Biology",
+          "Volume/Issue": "4",
+          "Pages": "e1007756",
+          "URL": "http://dx.doi.org/10.1371/journal.pcbi.1007756"
+        }
+      },
+      {
+        "title": "An Open-Source Mesh Generation Platform for Biophysical Modeling Using Realistic Cellular Geometries",
+        "doi": "10.1016/j.bpj.2019.11.3400",
+        "publication_year": 2020,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Christopher T.",
+            "last_name": "Lee",
+            "author_order": 0
+          },
+          {
+            "first_name": "Justin G.",
+            "last_name": "Laughlin",
+            "author_order": 1
+          },
+          {
+            "first_name": "John B.",
+            "last_name": "Moody",
+            "author_order": 2
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 3
+          },
+          {
+            "first_name": "J. Andrew",
+            "last_name": "McCammon",
+            "author_order": 4
+          },
+          {
+            "first_name": "Michael",
+            "last_name": "Holst",
+            "author_order": 5
+          },
+          {
+            "first_name": "Padmini",
+            "last_name": "Rangamani",
+            "author_order": 6
+          }
+        ],
+        "journal": {
+          "title": [
+            "Biophysical Journal",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biophysical Journal",
+          "Volume/Issue": "5",
+          "Pages": "1003-1008",
+          "URL": "http://dx.doi.org/10.1016/j.bpj.2019.11.3400"
+        }
+      },
+      {
+        "title": "Human Influenza A Virus Hemagglutinin Glycan Evolution Follows a Temporal Pattern to a Glycan Limit",
+        "doi": "10.1128/mbio.00204-19",
+        "publication_year": 2019,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Meghan O.",
+            "last_name": "Altman",
+            "author_order": 0
+          },
+          {
+            "first_name": "Matthew",
+            "last_name": "Angel",
+            "author_order": 1
+          },
+          {
+            "first_name": "Ivan",
+            "last_name": "Ko\u0161\u00edk",
+            "author_order": 2
+          },
+          {
+            "first_name": "N\u00eddia S.",
+            "last_name": "Trov\u00e3o",
+            "author_order": 3
+          },
+          {
+            "first_name": "Seth J.",
+            "last_name": "Zost",
+            "author_order": 4
+          },
+          {
+            "first_name": "James S.",
+            "last_name": "Gibbs",
+            "author_order": 5
+          },
+          {
+            "first_name": "Lorenzo",
+            "last_name": "Casalino",
+            "author_order": 6
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 7
+          },
+          {
+            "first_name": "Scott E.",
+            "last_name": "Hensley",
+            "author_order": 8
+          },
+          {
+            "first_name": "Martha I.",
+            "last_name": "Nelson",
+            "author_order": 9
+          },
+          {
+            "first_name": "Jonathan W.",
+            "last_name": "Yewdell",
+            "author_order": 10
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "mBio",
+          "Volume/Issue": "2",
+          "Pages": "",
+          "URL": "http://dx.doi.org/10.1128/mBio.00204-19"
+        }
+      },
+      {
+        "title": "Mechanisms for Benzene Dissociation through the Excited State of T4 Lysozyme L99A Mutant",
+        "doi": "10.1016/j.bpj.2018.09.035",
+        "publication_year": 2019,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Victoria A.",
+            "last_name": "Feher",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jamie M.",
+            "last_name": "Schiffer",
+            "author_order": 1
+          },
+          {
+            "first_name": "Daniel J.",
+            "last_name": "Mermelstein",
+            "author_order": 2
+          },
+          {
+            "first_name": "Nathan",
+            "last_name": "Mih",
+            "author_order": 3
+          },
+          {
+            "first_name": "Levi C.T.",
+            "last_name": "Pierce",
+            "author_order": 4
+          },
+          {
+            "first_name": "J. Andrew",
+            "last_name": "McCammon",
+            "author_order": 5
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 6
+          }
+        ],
+        "journal": {
+          "title": [
+            "Biophysical Journal",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biophysical Journal",
+          "Volume/Issue": "2",
+          "Pages": "205-214",
+          "URL": "http://dx.doi.org/10.1016/j.bpj.2018.09.035"
+        }
+      },
+      {
+        "title": "Structural basis for ligand modulation of the CCR2 conformational landscape",
+        "doi": null,
+        "publication_year": 2019,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Bryn",
+            "last_name": "Taylor",
+            "author_order": 0
+          },
+          {
+            "first_name": "Christopher",
+            "last_name": "Lee",
+            "author_order": 1
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 2
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "PNAS",
+          "Volume/Issue": "",
+          "Pages": "",
+          "URL": "https://www.pnas.org/content/early/2019/04/10/1814131116"
+        }
+      },
+      {
+        "title": "Active site plasticity and possible modes of chemical inhibition of the human DNA deaminase APOBEC3B",
+        "doi": "10.1096/fba.2019-00068",
+        "publication_year": 2019,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Ke",
+            "last_name": "Shi",
+            "author_order": 0
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 1
+          },
+          {
+            "first_name": "Michael A.",
+            "last_name": "Carpenter",
+            "author_order": 2
+          },
+          {
+            "first_name": "Surajit",
+            "last_name": "Banerjee",
+            "author_order": 3
+          },
+          {
+            "first_name": "Daniel A.",
+            "last_name": "Harki",
+            "author_order": 4
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 5
+          },
+          {
+            "first_name": "Reuben S.",
+            "last_name": "Harris",
+            "author_order": 6
+          },
+          {
+            "first_name": "Hideki",
+            "last_name": "Aihara",
+            "author_order": 7
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "FASEB BioAdvances",
+          "Volume/Issue": "1",
+          "Pages": "49-58",
+          "URL": "http://dx.doi.org/10.1096/fba.2019-00068"
+        }
+      },
+      {
+        "title": "Surfactant Charge Modulates Structure and Stability of Lipase-Embedded Monolayers at Marine-Relevant Aerosol Surfaces",
+        "doi": "10.1021/acs.langmuir.9b00689",
+        "publication_year": 2019,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Man",
+            "last_name": "Luo",
+            "author_order": 0
+          },
+          {
+            "first_name": "Abigail C.",
+            "last_name": "Dommer",
+            "author_order": 1
+          },
+          {
+            "first_name": "Jamie M.",
+            "last_name": "Schiffer",
+            "author_order": 2
+          },
+          {
+            "first_name": "Donald J.",
+            "last_name": "Rez",
+            "author_order": 3
+          },
+          {
+            "first_name": "Andrew R.",
+            "last_name": "Mitchell",
+            "author_order": 4
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 5
+          },
+          {
+            "first_name": "Vicki H.",
+            "last_name": "Grassian",
+            "author_order": 6
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Langmuir",
+          "Volume/Issue": "27",
+          "Pages": "9050-9060",
+          "URL": "http://dx.doi.org/10.1021/acs.langmuir.9b00689"
+        }
+      },
+      {
+        "title": "Markov State Model of Influenza Hemagglutinin Reveals Structural Basis for Group 1 Influenza Inhibition by Arbidol",
+        "doi": "10.1016/j.bpj.2018.11.909",
+        "publication_year": 2019,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Sarah E.",
+            "last_name": "Kochanek",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 1
+          }
+        ],
+        "journal": {
+          "title": [
+            "Biophysical Journal",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biophysical Journal",
+          "Volume/Issue": "3",
+          "Pages": "163a-164a",
+          "URL": "http://dx.doi.org/10.1016/j.bpj.2018.11.909"
+        }
+      },
+      {
+        "title": "Computational Predictions of Drug-Protein Binding Kinetics with a Hybrid Molecular Dynamics, Brownian Dynamics, and Milestoning Approach",
+        "doi": "10.1016/j.bpj.2018.11.3020",
+        "publication_year": 2019,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Benjamin R.",
+            "last_name": "Jagger",
+            "author_order": 0
+          },
+          {
+            "first_name": "Christopher T.",
+            "last_name": "Lee",
+            "author_order": 1
+          },
+          {
+            "first_name": "J. Andrew",
+            "last_name": "McCammon",
+            "author_order": 2
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 3
+          }
+        ],
+        "journal": {
+          "title": [
+            "Biophysical Journal",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biophysical Journal",
+          "Volume/Issue": "3",
+          "Pages": "562a",
+          "URL": "http://dx.doi.org/10.1016/j.bpj.2018.11.3020"
+        }
+      },
+      {
+        "title": "Influenza Virulence and Transmissibility through the Computational Microscope",
+        "doi": "10.1016/j.bpj.2018.11.1862",
+        "publication_year": 2019,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Lorenzo",
+            "last_name": "Casalino",
+            "author_order": 0
+          },
+          {
+            "first_name": "Christian",
+            "last_name": "Seitz",
+            "author_order": 1
+          },
+          {
+            "first_name": "Ian A.",
+            "last_name": "Wilson",
+            "author_order": 2
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 3
+          }
+        ],
+        "journal": {
+          "title": [
+            "Biophysical Journal",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biophysical Journal",
+          "Volume/Issue": "3",
+          "Pages": "342a",
+          "URL": "http://dx.doi.org/10.1016/j.bpj.2018.11.1862"
+        }
+      },
+      {
+        "title": "How does Glycosylation Affect Drug Binding on Influenza? The Roles of\u00a0Electrostatics and Sterics Examined through Brownian Dynamics Simulations",
+        "doi": "10.1016/j.bpj.2018.11.2610",
+        "publication_year": 2019,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Christian",
+            "last_name": "Seitz",
+            "author_order": 0
+          },
+          {
+            "first_name": "Lorenzo",
+            "last_name": "Casalino",
+            "author_order": 1
+          },
+          {
+            "first_name": "Gary",
+            "last_name": "Huber",
+            "author_order": 2
+          },
+          {
+            "first_name": "Robert",
+            "last_name": "Konecny",
+            "author_order": 3
+          },
+          {
+            "first_name": "Yu-Ming",
+            "last_name": "Huang",
+            "author_order": 4
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 5
+          },
+          {
+            "first_name": "J. Andrew",
+            "last_name": "McCammon",
+            "author_order": 6
+          }
+        ],
+        "journal": {
+          "title": [
+            "Biophysical Journal",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biophysical Journal",
+          "Volume/Issue": "3",
+          "Pages": "483a",
+          "URL": "http://dx.doi.org/10.1016/j.bpj.2018.11.2610"
+        }
+      },
+      {
+        "title": "Improving the Efficiency of Ligand-Binding Protein Design with Molecular Dynamics Simulations",
+        "doi": "10.1021/acs.jctc.9b00483",
+        "publication_year": 2019,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Emilia P.",
+            "last_name": "Barros",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jamie M.",
+            "last_name": "Schiffer",
+            "author_order": 1
+          },
+          {
+            "first_name": "Anastassia",
+            "last_name": "Vorobieva",
+            "author_order": 2
+          },
+          {
+            "first_name": "Jiayi",
+            "last_name": "Dou",
+            "author_order": 3
+          },
+          {
+            "first_name": "David",
+            "last_name": "Baker",
+            "author_order": 4
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 5
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Chemical Theory and Computation",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Chemical Theory and Computation",
+          "Volume/Issue": "10",
+          "Pages": "5703-5715",
+          "URL": "http://dx.doi.org/10.1021/acs.jctc.9b00483"
+        }
+      },
+      {
+        "title": "A demonstration of modularity, reuse, reproducibility, portability and scalability for modeling and simulation of cardiac electrophysiology using Kepler Workflows",
+        "doi": "10.1371/journal.pcbi.1006856",
+        "publication_year": 2019,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Pei-Chi",
+            "last_name": "Yang",
+            "author_order": 0
+          },
+          {
+            "first_name": "Shweta",
+            "last_name": "Purawat",
+            "author_order": 1
+          },
+          {
+            "first_name": "Pek U.",
+            "last_name": "Ieong",
+            "author_order": 2
+          },
+          {
+            "first_name": "Mao-Tsuen",
+            "last_name": "Jeng",
+            "author_order": 3
+          },
+          {
+            "first_name": "Kevin R.",
+            "last_name": "DeMarco",
+            "author_order": 4
+          },
+          {
+            "first_name": "Igor",
+            "last_name": "Vorobyov",
+            "author_order": 5
+          },
+          {
+            "first_name": "Andrew D.",
+            "last_name": "McCulloch",
+            "author_order": 6
+          },
+          {
+            "first_name": "Ilkay",
+            "last_name": "Altintas",
+            "author_order": 7
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 8
+          },
+          {
+            "first_name": "Colleen E.",
+            "last_name": "Clancy",
+            "author_order": 9
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "PLOS Computational Biology",
+          "Volume/Issue": "3",
+          "Pages": "e1006856",
+          "URL": "http://dx.doi.org/10.1371/journal.pcbi.1006856"
+        }
+      },
+      {
+        "title": "Sea Spray Aerosol: Where Marine Biology Meets Atmospheric Chemistry",
+        "doi": "10.1021/acscentsci.8b00674",
+        "publication_year": 2018,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Jamie M.",
+            "last_name": "Schiffer",
+            "author_order": 0
+          },
+          {
+            "first_name": "Liora E.",
+            "last_name": "Mael",
+            "author_order": 1
+          },
+          {
+            "first_name": "Kimberly A.",
+            "last_name": "Prather",
+            "author_order": 2
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 3
+          },
+          {
+            "first_name": "Vicki H.",
+            "last_name": "Grassian",
+            "author_order": 4
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "ACS Central Science",
+          "Volume/Issue": "12",
+          "Pages": "1617-1623",
+          "URL": "http://dx.doi.org/10.1021/acscentsci.8b00674"
+        }
+      },
+      {
+        "title": "Determinants of Oligonucleotide Selectivity of APOBEC3B",
+        "doi": "10.1021/acs.jcim.8b00427",
+        "publication_year": 2018,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Jeffrey R.",
+            "last_name": "Wagner",
+            "author_order": 0
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 1
+          },
+          {
+            "first_name": "Michael A.",
+            "last_name": "Carpenter",
+            "author_order": 2
+          },
+          {
+            "first_name": "Hideki",
+            "last_name": "Aihara",
+            "author_order": 3
+          },
+          {
+            "first_name": "Daniel A.",
+            "last_name": "Harki",
+            "author_order": 4
+          },
+          {
+            "first_name": "Reuben S.",
+            "last_name": "Harris",
+            "author_order": 5
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 6
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Chemical Information and Modeling",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Chemical Information and Modeling",
+          "Volume/Issue": "",
+          "Pages": "",
+          "URL": "http://dx.doi.org/10.1021/acs.jcim.8b00427"
+        }
+      },
+      {
+        "title": "A Computational Assay that Explores the Hemagglutinin/Neuraminidase Functional Balance Reveals the Neuraminidase Secondary Site as a Novel Anti-Influenza Target",
+        "doi": "10.1021/acscentsci.8b00666",
+        "publication_year": 2018,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 0
+          },
+          {
+            "first_name": "Pek U",
+            "last_name": "Ieong",
+            "author_order": 1
+          },
+          {
+            "first_name": "Gary",
+            "last_name": "Huber",
+            "author_order": 2
+          },
+          {
+            "first_name": "Abigail",
+            "last_name": "Dommer",
+            "author_order": 3
+          },
+          {
+            "first_name": "Alasdair C.",
+            "last_name": "Steven",
+            "author_order": 4
+          },
+          {
+            "first_name": "Robin M.",
+            "last_name": "Bush",
+            "author_order": 5
+          },
+          {
+            "first_name": "Jacob D.",
+            "last_name": "Durrant",
+            "author_order": 6
+          },
+          {
+            "first_name": "Lane W.",
+            "last_name": "Votapka",
+            "author_order": 7
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "ACS Central Science",
+          "Volume/Issue": "11",
+          "Pages": "1570-1577",
+          "URL": "http://dx.doi.org/10.1021/acscentsci.8b00666"
+        }
+      },
+      {
+        "title": "Neolymphostin A Is a Covalent Phosphoinositide 3-Kinase (PI3K)/Mammalian Target of Rapamycin (mTOR) Dual Inhibitor That Employs an Unusual Electrophilic Vinylogous Ester",
+        "doi": "10.1021/acs.jmedchem.8b00975",
+        "publication_year": 2018,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Gabriel",
+            "last_name": "Castro-Falc\u00f3n",
+            "author_order": 0
+          },
+          {
+            "first_name": "Grant S.",
+            "last_name": "Seiler",
+            "author_order": 1
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 2
+          },
+          {
+            "first_name": "Manoj K.",
+            "last_name": "Rathinaswamy",
+            "author_order": 3
+          },
+          {
+            "first_name": "David",
+            "last_name": "Hamelin",
+            "author_order": 4
+          },
+          {
+            "first_name": "Reece M.",
+            "last_name": "Hoffmann",
+            "author_order": 5
+          },
+          {
+            "first_name": "Stefanie L.",
+            "last_name": "Makowski",
+            "author_order": 6
+          },
+          {
+            "first_name": "Anne-Catrin",
+            "last_name": "Letzel",
+            "author_order": 7
+          },
+          {
+            "first_name": "Seth J.",
+            "last_name": "Field",
+            "author_order": 8
+          },
+          {
+            "first_name": "John E.",
+            "last_name": "Burke",
+            "author_order": 9
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 10
+          },
+          {
+            "first_name": "Chambers C.",
+            "last_name": "Hughes",
+            "author_order": 11
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Medicinal Chemistry",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Medicinal Chemistry",
+          "Volume/Issue": "23",
+          "Pages": "10463-10472",
+          "URL": "http://dx.doi.org/10.1021/acs.jmedchem.8b00975"
+        }
+      },
+      {
+        "title": "Dynamics and Molecular Mechanisms of p53 Transcriptional Activation",
+        "doi": "10.1021/acs.biochem.8b01005",
+        "publication_year": 2018,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Tavina L.",
+            "last_name": "Offutt",
+            "author_order": 0
+          },
+          {
+            "first_name": "Pek U.",
+            "last_name": "Ieong",
+            "author_order": 1
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 2
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 3
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biochemistry",
+          "Volume/Issue": "46",
+          "Pages": "6528-6537",
+          "URL": "http://dx.doi.org/10.1021/acs.biochem.8b01005"
+        }
+      },
+      {
+        "title": "Quantitative Ranking of Ligand Binding Kinetics with a Multiscale Milestoning Simulation Approach",
+        "doi": "10.1021/acs.jpclett.8b02047",
+        "publication_year": 2018,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Benjamin R.",
+            "last_name": "Jagger",
+            "author_order": 0
+          },
+          {
+            "first_name": "Christopher T.",
+            "last_name": "Lee",
+            "author_order": 1
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 2
+          }
+        ],
+        "journal": {
+          "title": [
+            "The Journal of Physical Chemistry Letters",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "The Journal of Physical Chemistry Letters",
+          "Volume/Issue": "17",
+          "Pages": "4941-4948",
+          "URL": "http://dx.doi.org/10.1021/acs.jpclett.8b02047"
+        }
+      },
+      {
+        "title": "APOBEC3H Subcellular Localization Determinants Define Zipcode for Targeting HIV-1 for Restriction",
+        "doi": "10.1128/mcb.00356-18",
+        "publication_year": 2018,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Daniel J.",
+            "last_name": "Salamango",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jordan T.",
+            "last_name": "Becker",
+            "author_order": 1
+          },
+          {
+            "first_name": "Jennifer L.",
+            "last_name": "McCann",
+            "author_order": 2
+          },
+          {
+            "first_name": "Adam Z.",
+            "last_name": "Cheng",
+            "author_order": 3
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 4
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 5
+          },
+          {
+            "first_name": "William L.",
+            "last_name": "Brown",
+            "author_order": 6
+          },
+          {
+            "first_name": "Nadine M.",
+            "last_name": "Shaban",
+            "author_order": 7
+          },
+          {
+            "first_name": "Reuben S.",
+            "last_name": "Harris",
+            "author_order": 8
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Molecular and Cellular Biology",
+          "Volume/Issue": "23",
+          "Pages": "",
+          "URL": "http://dx.doi.org/10.1128/MCB.00356-18"
+        }
+      },
+      {
+        "title": "Impacts of Lipase Enzyme on the Surface Properties of Marine Aerosols",
+        "doi": "10.1021/acs.jpclett.8b01363",
+        "publication_year": 2018,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "J. M.",
+            "last_name": "Schiffer",
+            "author_order": 0
+          },
+          {
+            "first_name": "M.",
+            "last_name": "Luo",
+            "author_order": 1
+          },
+          {
+            "first_name": "A. C.",
+            "last_name": "Dommer",
+            "author_order": 2
+          },
+          {
+            "first_name": "G.",
+            "last_name": "Thoron",
+            "author_order": 3
+          },
+          {
+            "first_name": "M.",
+            "last_name": "Pendergraft",
+            "author_order": 4
+          },
+          {
+            "first_name": "M. V.",
+            "last_name": "Santander",
+            "author_order": 5
+          },
+          {
+            "first_name": "D.",
+            "last_name": "Lucero",
+            "author_order": 6
+          },
+          {
+            "first_name": "E.",
+            "last_name": "Pecora de Barros",
+            "author_order": 7
+          },
+          {
+            "first_name": "K. A.",
+            "last_name": "Prather",
+            "author_order": 8
+          },
+          {
+            "first_name": "V. H.",
+            "last_name": "Grassian",
+            "author_order": 9
+          },
+          {
+            "first_name": "R. E.",
+            "last_name": "Amaro",
+            "author_order": 10
+          }
+        ],
+        "journal": {
+          "title": [
+            "The Journal of Physical Chemistry Letters",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "The Journal of Physical Chemistry Letters",
+          "Volume/Issue": "14",
+          "Pages": "3839-3849",
+          "URL": "http://dx.doi.org/10.1021/acs.jpclett.8b01363"
+        }
+      },
+      {
+        "title": "APOBEC3B Nuclear Localization Requires Two Distinct N-Terminal Domain Surfaces",
+        "doi": "10.1016/j.jmb.2018.04.044",
+        "publication_year": 2018,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Daniel J.",
+            "last_name": "Salamango",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jennifer L.",
+            "last_name": "McCann",
+            "author_order": 1
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 2
+          },
+          {
+            "first_name": "William L.",
+            "last_name": "Brown",
+            "author_order": 3
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 4
+          },
+          {
+            "first_name": "Reuben S.",
+            "last_name": "Harris",
+            "author_order": 5
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Molecular Biology",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Molecular Biology",
+          "Volume/Issue": "17",
+          "Pages": "2695-2708",
+          "URL": "http://dx.doi.org/10.1016/j.jmb.2018.04.044"
+        }
+      },
+      {
+        "title": "Protein Cofactors Are Essential for High-Affinity DNA Binding by the Nuclear Factor \u03baB RelA Subunit",
+        "doi": "10.1021/acs.biochem.8b00158",
+        "publication_year": 2018,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Maria Carmen",
+            "last_name": "Mulero",
+            "author_order": 0
+          },
+          {
+            "first_name": "Shandy",
+            "last_name": "Shahabi",
+            "author_order": 1
+          },
+          {
+            "first_name": "Myung Soo",
+            "last_name": "Ko",
+            "author_order": 2
+          },
+          {
+            "first_name": "Jamie M.",
+            "last_name": "Schiffer",
+            "author_order": 3
+          },
+          {
+            "first_name": "De-Bin",
+            "last_name": "Huang",
+            "author_order": 4
+          },
+          {
+            "first_name": "Vivien Ya-Fan",
+            "last_name": "Wang",
+            "author_order": 5
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 6
+          },
+          {
+            "first_name": "Tom",
+            "last_name": "Huxford",
+            "author_order": 7
+          },
+          {
+            "first_name": "Gourisankar",
+            "last_name": "Ghosh",
+            "author_order": 8
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biochemistry",
+          "Volume/Issue": "20",
+          "Pages": "2943-2957",
+          "URL": "http://dx.doi.org/10.1021/acs.biochem.8b00158"
+        }
+      },
+      {
+        "title": "The substrate-binding cap of the UDP-diacylglucosamine pyrophosphatase LpxH is highly flexible, enabling facile substrate binding and product release",
+        "doi": "10.1074/jbc.ra118.002503",
+        "publication_year": 2018,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Thomas E.",
+            "last_name": "Bohl",
+            "author_order": 0
+          },
+          {
+            "first_name": "Pek",
+            "last_name": "Ieong",
+            "author_order": 1
+          },
+          {
+            "first_name": "John K.",
+            "last_name": "Lee",
+            "author_order": 2
+          },
+          {
+            "first_name": "Thomas",
+            "last_name": "Lee",
+            "author_order": 3
+          },
+          {
+            "first_name": "Jayakanth",
+            "last_name": "Kankanala",
+            "author_order": 4
+          },
+          {
+            "first_name": "Ke",
+            "last_name": "Shi",
+            "author_order": 5
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 6
+          },
+          {
+            "first_name": "Kayo",
+            "last_name": "Kurahashi",
+            "author_order": 7
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 8
+          },
+          {
+            "first_name": "Zhengqiang",
+            "last_name": "Wang",
+            "author_order": 9
+          },
+          {
+            "first_name": "Hideki",
+            "last_name": "Aihara",
+            "author_order": 10
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Biological Chemistry",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Biological Chemistry",
+          "Volume/Issue": "21",
+          "Pages": "7969-7981",
+          "URL": "http://dx.doi.org/10.1074/jbc.RA118.002503"
+        }
+      },
+      {
+        "title": "Development of an AlphaLISA high throughput technique to screen for small molecule inhibitors targeting protein arginine methyltransferases",
+        "doi": "10.1039/c7mb00391a",
+        "publication_year": 2017,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Lakshmi",
+            "last_name": "Prabhu",
+            "author_order": 0
+          },
+          {
+            "first_name": "Lan",
+            "last_name": "Chen",
+            "author_order": 1
+          },
+          {
+            "first_name": "Han",
+            "last_name": "Wei",
+            "author_order": 2
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 3
+          },
+          {
+            "first_name": "Ahmad",
+            "last_name": "Safa",
+            "author_order": 4
+          },
+          {
+            "first_name": "Lifan",
+            "last_name": "Zeng",
+            "author_order": 5
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 6
+          },
+          {
+            "first_name": "Bert H.",
+            "last_name": "O\u2019Neil",
+            "author_order": 7
+          },
+          {
+            "first_name": "Zhon-Yin",
+            "last_name": "Zhang",
+            "author_order": 8
+          },
+          {
+            "first_name": "Tao",
+            "last_name": "Lu",
+            "author_order": 9
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Molecular BioSystems",
+          "Volume/Issue": "12",
+          "Pages": "2509-2520",
+          "URL": "http://dx.doi.org/10.1039/c7mb00391a"
+        }
+      },
+      {
+        "title": "Conformational Switch Regulates the DNA Cytosine Deaminase Activity of Human APOBEC3B",
+        "doi": "10.1038/s41598-017-17694-3",
+        "publication_year": 2017,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Ke",
+            "last_name": "Shi",
+            "author_order": 0
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 1
+          },
+          {
+            "first_name": "Michael A.",
+            "last_name": "Carpenter",
+            "author_order": 2
+          },
+          {
+            "first_name": "Jeff",
+            "last_name": "Wagner",
+            "author_order": 3
+          },
+          {
+            "first_name": "Kayo",
+            "last_name": "Kurahashi",
+            "author_order": 4
+          },
+          {
+            "first_name": "Reuben S.",
+            "last_name": "Harris",
+            "author_order": 5
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 6
+          },
+          {
+            "first_name": "Hideki",
+            "last_name": "Aihara",
+            "author_order": 7
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Scientific Reports",
+          "Volume/Issue": "1",
+          "Pages": "",
+          "URL": "http://dx.doi.org/10.1038/s41598-017-17694-3"
+        }
+      },
+      {
+        "title": "Reliability assessment for large-scale molecular dynamics approximations",
+        "doi": "10.1063/1.5009431",
+        "publication_year": 2017,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Francesca",
+            "last_name": "Grogan",
+            "author_order": 0
+          },
+          {
+            "first_name": "Michael",
+            "last_name": "Holst",
+            "author_order": 1
+          },
+          {
+            "first_name": "Lee",
+            "last_name": "Lindblom",
+            "author_order": 2
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 3
+          }
+        ],
+        "journal": {
+          "title": [
+            "The Journal of Chemical Physics",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "The Journal of Chemical Physics",
+          "Volume/Issue": "23",
+          "Pages": "234106",
+          "URL": "http://dx.doi.org/10.1063/1.5009431"
+        }
+      },
+      {
+        "title": "POVME 3.0: Software for Mapping Binding Pocket Flexibility",
+        "doi": "10.1021/acs.jctc.7b00500",
+        "publication_year": 2017,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Jeffrey R.",
+            "last_name": "Wagner",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jesper",
+            "last_name": "S\u00f8rensen",
+            "author_order": 1
+          },
+          {
+            "first_name": "Nathan",
+            "last_name": "Hensley",
+            "author_order": 2
+          },
+          {
+            "first_name": "Celia",
+            "last_name": "Wong",
+            "author_order": 3
+          },
+          {
+            "first_name": "Clare",
+            "last_name": "Zhu",
+            "author_order": 4
+          },
+          {
+            "first_name": "Taylor",
+            "last_name": "Perison",
+            "author_order": 5
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 6
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Chemical Theory and Computation",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Chemical Theory and Computation",
+          "Volume/Issue": "9",
+          "Pages": "4584-4592",
+          "URL": "http://dx.doi.org/10.1021/acs.jctc.7b00500"
+        }
+      },
+      {
+        "title": "Molecular Simulations Reveal an Unresolved Conformation of the Type IA Protein Kinase A Regulatory Subunit and Suggest Its Role in the cAMP Regulatory Mechanism",
+        "doi": "10.1021/acs.biochem.7b00461",
+        "publication_year": 2017,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Sophia P.",
+            "last_name": "Hirakis",
+            "author_order": 0
+          },
+          {
+            "first_name": "Robert D.",
+            "last_name": "Malmstrom",
+            "author_order": 1
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 2
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biochemistry",
+          "Volume/Issue": "30",
+          "Pages": "3885-3888",
+          "URL": "http://dx.doi.org/10.1021/acs.biochem.7b00461"
+        }
+      },
+      {
+        "title": "A Comparative Study of the Structural Dynamics of Four Terminal Uridylyl Transferases",
+        "doi": "10.3390/genes8060166",
+        "publication_year": 2017,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Kevin",
+            "last_name": "Cheng",
+            "author_order": 0
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 1
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 2
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Genes",
+          "Volume/Issue": "6",
+          "Pages": "166",
+          "URL": "http://dx.doi.org/10.3390/genes8060166"
+        }
+      },
+      {
+        "title": "A Kepler Workflow Tool for Reproducible AMBER GPU Molecular Dynamics",
+        "doi": "10.1016/j.bpj.2017.04.055",
+        "publication_year": 2017,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Shweta",
+            "last_name": "Purawat",
+            "author_order": 0
+          },
+          {
+            "first_name": "Pek U",
+            "last_name": "Ieong",
+            "author_order": 1
+          },
+          {
+            "first_name": "Robert D.",
+            "last_name": "Malmstrom",
+            "author_order": 2
+          },
+          {
+            "first_name": "Garrett J.",
+            "last_name": "Chan",
+            "author_order": 3
+          },
+          {
+            "first_name": "Alan K.",
+            "last_name": "Yeung",
+            "author_order": 4
+          },
+          {
+            "first_name": "Ross C.",
+            "last_name": "Walker",
+            "author_order": 5
+          },
+          {
+            "first_name": "Ilkay",
+            "last_name": "Altintas",
+            "author_order": 6
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 7
+          }
+        ],
+        "journal": {
+          "title": [
+            "Biophysical Journal",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biophysical Journal",
+          "Volume/Issue": "12",
+          "Pages": "2469-2474",
+          "URL": "http://dx.doi.org/10.1016/j.bpj.2017.04.055"
+        }
+      },
+      {
+        "title": "SEEKR: Simulation Enabled Estimation of Kinetic Rates, A Computational Tool to Estimate Molecular Kinetics and Its Application to Trypsin\u2013Benzamidine Binding",
+        "doi": "10.1021/acs.jpcb.6b09388",
+        "publication_year": 2017,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Lane W.",
+            "last_name": "Votapka",
+            "author_order": 0
+          },
+          {
+            "first_name": "Benjamin R.",
+            "last_name": "Jagger",
+            "author_order": 1
+          },
+          {
+            "first_name": "Alexandra L.",
+            "last_name": "Heyneman",
+            "author_order": 2
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 3
+          }
+        ],
+        "journal": {
+          "title": [
+            "The Journal of Physical Chemistry B",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "The Journal of Physical Chemistry B",
+          "Volume/Issue": "15",
+          "Pages": "3597-3606",
+          "URL": "http://dx.doi.org/10.1021/acs.jpcb.6b09388"
+        }
+      },
+      {
+        "title": "Adapting AlphaLISA high throughput screen to discover a novel small-molecule inhibitor targeting protein arginine methyltransferase 5 in pancreatic and colorectal cancers",
+        "doi": "10.18632/oncotarget.18102",
+        "publication_year": 2017,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Lakshmi",
+            "last_name": "Prabhu",
+            "author_order": 0
+          },
+          {
+            "first_name": "Han",
+            "last_name": "Wei",
+            "author_order": 1
+          },
+          {
+            "first_name": "Lan",
+            "last_name": "Chen",
+            "author_order": 2
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 3
+          },
+          {
+            "first_name": "George",
+            "last_name": "Sandusky",
+            "author_order": 4
+          },
+          {
+            "first_name": "Emily",
+            "last_name": "Sun",
+            "author_order": 5
+          },
+          {
+            "first_name": "John",
+            "last_name": "Wang",
+            "author_order": 6
+          },
+          {
+            "first_name": "Jessica",
+            "last_name": "Mo",
+            "author_order": 7
+          },
+          {
+            "first_name": "Lifan",
+            "last_name": "Zeng",
+            "author_order": 8
+          },
+          {
+            "first_name": "Melissa",
+            "last_name": "Fishel",
+            "author_order": 9
+          },
+          {
+            "first_name": "Ahmad",
+            "last_name": "Safa",
+            "author_order": 10
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 11
+          },
+          {
+            "first_name": "Murray",
+            "last_name": "Korc",
+            "author_order": 12
+          },
+          {
+            "first_name": "Zhong-Yin",
+            "last_name": "Zhang",
+            "author_order": 13
+          },
+          {
+            "first_name": "Tao",
+            "last_name": "Lu",
+            "author_order": 14
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Oncotarget",
+          "Volume/Issue": "25",
+          "Pages": "",
+          "URL": "http://dx.doi.org/10.18632/oncotarget.18102"
+        }
+      },
+      {
+        "title": "Electrostatic Interactions as Mediators in the Allosteric Activation of Protein Kinase A RI\u03b1",
+        "doi": "10.1021/acs.biochem.6b01152",
+        "publication_year": 2017,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Em\u00edlia",
+            "last_name": "P. Barros",
+            "author_order": 0
+          },
+          {
+            "first_name": "Robert D.",
+            "last_name": "Malmstrom",
+            "author_order": 1
+          },
+          {
+            "first_name": "Kimya",
+            "last_name": "Nourbakhsh",
+            "author_order": 2
+          },
+          {
+            "first_name": "Jason C.",
+            "last_name": "Del Rio",
+            "author_order": 3
+          },
+          {
+            "first_name": "Alexandr P.",
+            "last_name": "Kornev",
+            "author_order": 4
+          },
+          {
+            "first_name": "Susan S.",
+            "last_name": "Taylor",
+            "author_order": 5
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 6
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biochemistry",
+          "Volume/Issue": "10",
+          "Pages": "1536-1545",
+          "URL": "http://dx.doi.org/10.1021/acs.biochem.6b01152"
+        }
+      },
+      {
+        "title": "Full-length p53 tetramer bound to DNA and its quaternary dynamics",
+        "doi": "10.1038/onc.2016.321",
+        "publication_year": 2016,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "\u00d6",
+            "last_name": "Demir",
+            "author_order": 0
+          },
+          {
+            "first_name": "P U",
+            "last_name": "Ieong",
+            "author_order": 1
+          },
+          {
+            "first_name": "R E",
+            "last_name": "Amaro",
+            "author_order": 2
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Oncogene",
+          "Volume/Issue": "10",
+          "Pages": "1451-1460",
+          "URL": "http://dx.doi.org/10.1038/onc.2016.321"
+        }
+      },
+      {
+        "title": "Molecular Docking to Flexible Targets",
+        "doi": "",
+        "publication_year": 2015,
+        "publication_type": "Book",
+        "authors": [
+          {
+            "first_name": "Jesper",
+            "last_name": "S\u00f8rensen",
+            "author_order": 0
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 1
+          },
+          {
+            "first_name": "Robert V",
+            "last_name": "Swift",
+            "author_order": 2
+          },
+          {
+            "first_name": "Victoria A",
+            "last_name": "Feher",
+            "author_order": 3
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 4
+          }
+        ],
+        "journal": {
+          "title": [
+            null
+          ]
+        },
+        "publication_datas": {
+          "Publisher": "Springer New York"
+        }
+      },
+      {
+        "title": "A Comprehensive Exploration of Physical and Numerical Parameters in the Poisson--Boltzmann Equation for Applications to Receptor--Ligand Binding",
+        "doi": "",
+        "publication_year": 2015,
+        "publication_type": "Book",
+        "authors": [
+          {
+            "first_name": "Jesper",
+            "last_name": "S\u00f8rensen",
+            "author_order": 0
+          },
+          {
+            "first_name": "Marcia O",
+            "last_name": "Fenley",
+            "author_order": 1
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 2
+          }
+        ],
+        "journal": {
+          "title": [
+            null
+          ]
+        },
+        "publication_datas": {
+          "Publisher": "Springer International Publishing"
+        }
+      },
+      {
+        "title": "Machine-Learning Techniques Applied to Antibacterial Drug Discovery",
+        "doi": "",
+        "publication_year": 2015,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Jacob D",
+            "last_name": "Durrant",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 1
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Chemical biology & drug design",
+          "Volume/Issue": "85",
+          "Pages": "14--21"
+        }
+      },
+      {
+        "title": "A Virtual Screening Approach For Identifying Plants with Anti H5N1 Neuraminidase Activity",
+        "doi": "",
+        "publication_year": 2015,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Nur Kusaira Khairul",
+            "last_name": "Ikram",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jacob D",
+            "last_name": "Durrant",
+            "author_order": 1
+          },
+          {
+            "first_name": "Muchtaridi",
+            "last_name": "Muchtaridi",
+            "author_order": 2
+          },
+          {
+            "first_name": "Ayunni Salihah",
+            "last_name": "Zalaludin",
+            "author_order": 3
+          },
+          {
+            "first_name": "Neny",
+            "last_name": "Purwitasari",
+            "author_order": 4
+          },
+          {
+            "first_name": "Nornisah",
+            "last_name": "Mohamed",
+            "author_order": 5
+          },
+          {
+            "first_name": "Aisyah Saad Abdul",
+            "last_name": "Rahim",
+            "author_order": 6
+          },
+          {
+            "first_name": "Chan Kit",
+            "last_name": "Lam",
+            "author_order": 7
+          },
+          {
+            "first_name": "Yahaya M",
+            "last_name": "Normi",
+            "author_order": 8
+          },
+          {
+            "first_name": "Noorsaadah Abd",
+            "last_name": "Rahman",
+            "author_order": 9
+          },
+          {
+            "first_name": "",
+            "last_name": "others",
+            "author_order": 10
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of chemical information and modeling",
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of chemical information and modeling",
+          "Volume/Issue": "55",
+          "Pages": "308--316"
+        }
+      },
+      {
+        "title": "The Do's and Do Not's of a 100 Million Atom Molecular Dynamics Simulation",
+        "doi": "",
+        "publication_year": 2015,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Abhishek",
+            "last_name": "Singharoy",
+            "author_order": 0
+          },
+          {
+            "first_name": "Danielle",
+            "last_name": "Chandler",
+            "author_order": 1
+          },
+          {
+            "first_name": "Jacob",
+            "last_name": "Durrant",
+            "author_order": 2
+          },
+          {
+            "first_name": "Melih",
+            "last_name": "Sener",
+            "author_order": 3
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 4
+          },
+          {
+            "first_name": "Klaus",
+            "last_name": "Schulten",
+            "author_order": 5
+          }
+        ],
+        "journal": {
+          "title": [
+            "Biophysical Journal",
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biophysical Journal",
+          "Volume/Issue": "108",
+          "Pages": "158a"
+        }
+      },
+      {
+        "title": "How the ankyrin and SOCS box protein, ASB9, binds to creatine kinase",
+        "doi": "",
+        "publication_year": 2015,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Deepa",
+            "last_name": "Balasubramaniam",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jamie",
+            "last_name": "Schiffer",
+            "author_order": 1
+          },
+          {
+            "first_name": "Jonathan",
+            "last_name": "Parnell",
+            "author_order": 2
+          },
+          {
+            "first_name": "Stephan P",
+            "last_name": "Mir",
+            "author_order": 3
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 4
+          },
+          {
+            "first_name": "Elizabeth A",
+            "last_name": "Komives",
+            "author_order": 5
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biochemistry",
+          "Volume/Issue": "54",
+          "Pages": "1673--1680"
+        }
+      },
+      {
+        "title": "Molecular Dynamics Analysis of Antibody Recognition and Escape by Human H1N1 Influenza Hemagglutinin",
+        "doi": "",
+        "publication_year": 2015,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Pek",
+            "last_name": "Ieong",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 1
+          },
+          {
+            "first_name": "Wilfred W",
+            "last_name": "Li",
+            "author_order": 2
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biophysical journal",
+          "Volume/Issue": "108",
+          "Pages": "2704--2712"
+        }
+      },
+      {
+        "title": "Allostery through the computational microscope: cAMP activation of a canonical signalling domain",
+        "doi": "",
+        "publication_year": 2015,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Robert D",
+            "last_name": "Malmstrom",
+            "author_order": 0
+          },
+          {
+            "first_name": "Alexandr P",
+            "last_name": "Kornev",
+            "author_order": 1
+          },
+          {
+            "first_name": "Susan S",
+            "last_name": "Taylor",
+            "author_order": 2
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 3
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Nature communications",
+          "Volume/Issue": "6"
+        }
+      },
+      {
+        "title": "Neural-Network Scoring Functions Identify Structurally Novel Estrogen-Receptor Ligands",
+        "doi": "",
+        "publication_year": 2015,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Jacob D",
+            "last_name": "Durrant",
+            "author_order": 0
+          },
+          {
+            "first_name": "Kathryn E",
+            "last_name": "Carlson",
+            "author_order": 1
+          },
+          {
+            "first_name": "Teresa A",
+            "last_name": "Martin",
+            "author_order": 2
+          },
+          {
+            "first_name": "Tavina L",
+            "last_name": "Offutt",
+            "author_order": 3
+          },
+          {
+            "first_name": "Christopher G",
+            "last_name": "Mayne",
+            "author_order": 4
+          },
+          {
+            "first_name": "John A",
+            "last_name": "Katzenellenbogen",
+            "author_order": 5
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 6
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of chemical information and modeling"
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of chemical information and modeling"
+        }
+      },
+      {
+        "title": "Bridging scales through multiscale modeling: a case study on protein kinase A",
+        "doi": "",
+        "publication_year": 2015,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Britton W",
+            "last_name": "Boras",
+            "author_order": 0
+          },
+          {
+            "first_name": "Sophia P",
+            "last_name": "Hirakis",
+            "author_order": 1
+          },
+          {
+            "first_name": "Lane W",
+            "last_name": "Votapka",
+            "author_order": 2
+          },
+          {
+            "first_name": "Robert D",
+            "last_name": "Malmstrom",
+            "author_order": 3
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 4
+          },
+          {
+            "first_name": "Andrew D",
+            "last_name": "McCulloch",
+            "author_order": 5
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Frontiers in physiology",
+          "Volume/Issue": "6"
+        }
+      },
+      {
+        "title": "A novel high-throughput activity assay for the Trypanosoma brucei editosome enzyme REL1 and other RNA ligases",
+        "doi": "",
+        "publication_year": 2015,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Stephan",
+            "last_name": "Zimmermann",
+            "author_order": 0
+          },
+          {
+            "first_name": "Laurence",
+            "last_name": "Hall",
+            "author_order": 1
+          },
+          {
+            "first_name": "Sean",
+            "last_name": "Riley",
+            "author_order": 2
+          },
+          {
+            "first_name": "Jesper",
+            "last_name": "S\u00f8rensen",
+            "author_order": 3
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 4
+          },
+          {
+            "first_name": "Achim",
+            "last_name": "Schnaufer",
+            "author_order": 5
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Nucleic Acids Research",
+          "Pages": "gkv938"
+        }
+      },
+      {
+        "title": "Application of Molecular-Dynamics Based Markov State Models to Functional Proteins",
+        "doi": "10.1021/ct5002363",
+        "publication_year": 2014,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Robert D.",
+            "last_name": "Malmstrom",
+            "author_order": 0
+          },
+          {
+            "first_name": "Christopher T.",
+            "last_name": "Lee",
+            "author_order": 1
+          },
+          {
+            "first_name": "Adam T.",
+            "last_name": "Van Wart",
+            "author_order": 2
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 3
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Chemical Theory and Computation",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Chemical Theory and Computation",
+          "Volume/Issue": "10 / 7",
+          "Pages": "2648-2657",
+          "URL": "http://dx.doi.org/10.1021/ct5002363"
+        }
+      },
+      {
+        "title": "Editorial overview: Theory and simulation: Tools for solving the insolvable",
+        "doi": "10.1016/j.sbi.2014.04.004",
+        "publication_year": 2014,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 0
+          },
+          {
+            "first_name": "Manju",
+            "last_name": "Bansal",
+            "author_order": 1
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Current Opinion in Structural Biology",
+          "Volume/Issue": "25 / undefined",
+          "Pages": "iv-v",
+          "URL": "http://dx.doi.org/10.1016/j.sbi.2014.04.004"
+        }
+      },
+      {
+        "title": "Computation-Guided Discovery of Influenza Endonuclease Inhibitors",
+        "doi": "10.1021/ml4003474",
+        "publication_year": 2014,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Eric",
+            "last_name": "Chen",
+            "author_order": 0
+          },
+          {
+            "first_name": "Robert V.",
+            "last_name": "Swift",
+            "author_order": 1
+          },
+          {
+            "first_name": "Nazilla",
+            "last_name": "Alderson",
+            "author_order": 2
+          },
+          {
+            "first_name": "Victoria A.",
+            "last_name": "Feher",
+            "author_order": 3
+          },
+          {
+            "first_name": "Gen-Sheng",
+            "last_name": "Feng",
+            "author_order": 4
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 5
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "ACS Medicinal Chemistry Letters",
+          "Volume/Issue": "5 / 1",
+          "Pages": "61-64",
+          "URL": "http://dx.doi.org/10.1021/ml4003474"
+        }
+      },
+      {
+        "title": "Computer-Aided Discovery ofTrypanosoma bruceiRNA-Editing Terminal Uridylyl Transferase 2 Inhibitors",
+        "doi": "10.1111/cbdd.12302",
+        "publication_year": 2014,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 0
+          },
+          {
+            "first_name": "Mehdi",
+            "last_name": "Labaied",
+            "author_order": 1
+          },
+          {
+            "first_name": "Chris",
+            "last_name": "Merritt",
+            "author_order": 2
+          },
+          {
+            "first_name": "Ken",
+            "last_name": "Stuart",
+            "author_order": 3
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 4
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Chemical Biology & Drug Design",
+          "Volume/Issue": "84 / 2",
+          "Pages": "131-139",
+          "URL": "http://dx.doi.org/10.1111/cbdd.12302"
+        }
+      },
+      {
+        "title": "LipidWrapper: An Algorithm for Generating Large-Scale Membrane Models of Arbitrary Geometry",
+        "doi": "10.1371/journal.pcbi.1003720",
+        "publication_year": 2014,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Jacob D.",
+            "last_name": "Durrant",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 1
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "PLoS Computational Biology",
+          "Volume/Issue": "10 / 7",
+          "Pages": "e1003720",
+          "URL": "http://dx.doi.org/10.1371/journal.pcbi.1003720"
+        }
+      },
+      {
+        "title": "WebChem Viewer: a tool for the easy dissemination of chemical and structural data sets",
+        "doi": "10.1186/1471-2105-15-159",
+        "publication_year": 2014,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Jacob D",
+            "last_name": "Durrant",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 1
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "BMC Bioinformatics",
+          "Volume/Issue": "15 / 1",
+          "Pages": "159",
+          "URL": "http://dx.doi.org/10.1186/1471-2105-15-159"
+        }
+      },
+      {
+        "title": "POVME 2.0: An Enhanced Tool for Determining Pocket Shape and Volume Characteristics",
+        "doi": "10.1021/ct500381c",
+        "publication_year": 2014,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Jacob D.",
+            "last_name": "Durrant",
+            "author_order": 0
+          },
+          {
+            "first_name": "Lane",
+            "last_name": "Votapka",
+            "author_order": 1
+          },
+          {
+            "first_name": "Jesper",
+            "last_name": "S\u00f8rensen",
+            "author_order": 2
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 3
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Chemical Theory and Computation",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Chemical Theory and Computation",
+          "Volume/Issue": "undefined / undefined",
+          "Pages": "141015120104006",
+          "URL": "http://dx.doi.org/10.1021/ct500381c"
+        }
+      },
+      {
+        "title": "Computational approaches to mapping allosteric pathways",
+        "doi": "10.1016/j.sbi.2014.02.004",
+        "publication_year": 2014,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Victoria A",
+            "last_name": "Feher",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jacob D",
+            "last_name": "Durrant",
+            "author_order": 1
+          },
+          {
+            "first_name": "Adam T",
+            "last_name": "Van Wart",
+            "author_order": 2
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 3
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Current Opinion in Structural Biology",
+          "Volume/Issue": "25 / undefined",
+          "Pages": "98-103",
+          "URL": "http://dx.doi.org/10.1016/j.sbi.2014.02.004"
+        }
+      },
+      {
+        "title": "Progress towards Automated Kepler Scientific Workflows for Computer-aided Drug Discovery and Molecular Simulations",
+        "doi": "10.1016/j.procs.2014.05.159",
+        "publication_year": 2014,
+        "publication_type": "Conference Paper",
+        "authors": [
+          {
+            "first_name": "Pek U.",
+            "last_name": "Ieong",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jesper",
+            "last_name": "S\u00f8rensen",
+            "author_order": 1
+          },
+          {
+            "first_name": "Prasantha L.",
+            "last_name": "Vemu",
+            "author_order": 2
+          },
+          {
+            "first_name": "Celia W.",
+            "last_name": "Wong",
+            "author_order": 3
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 4
+          },
+          {
+            "first_name": "Nadya P.",
+            "last_name": "Williams",
+            "author_order": 5
+          },
+          {
+            "first_name": "Jianwu",
+            "last_name": "Wang",
+            "author_order": 6
+          },
+          {
+            "first_name": "Daniel",
+            "last_name": "Crawl",
+            "author_order": 7
+          },
+          {
+            "first_name": "Robert V.",
+            "last_name": "Swift",
+            "author_order": 8
+          },
+          {
+            "first_name": "Robert D.",
+            "last_name": "Malmstrom",
+            "author_order": 9
+          },
+          {
+            "first_name": "Ilkay",
+            "last_name": "Altintas",
+            "author_order": 10
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 11
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Conference name": "Procedia Computer Science",
+          "Location": "Australlia",
+          "Volume/Issue": "",
+          "Pages": "",
+          "URL": ""
+        }
+      },
+      {
+        "title": "Weighted Implementation of Suboptimal Paths (WISP): An Optimized Algorithm and Tool for Dynamical Network Analysis",
+        "doi": "10.1021/ct4008603",
+        "publication_year": 2014,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Adam T.",
+            "last_name": "Van Wart",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jacob",
+            "last_name": "Durrant",
+            "author_order": 1
+          },
+          {
+            "first_name": "Lane",
+            "last_name": "Votapka",
+            "author_order": 2
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 3
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Chemical Theory and Computation",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Chemical Theory and Computation",
+          "Volume/Issue": "",
+          "Pages": "",
+          "URL": ""
+        }
+      },
+      {
+        "title": "A Comprehensive Exploration of Physical and Numerical Parameters in the Poisson-Boltzmann Equation for Applications to Receptor-Ligand Binding",
+        "doi": "",
+        "publication_year": 2014,
+        "publication_type": "Book Chapter",
+        "authors": [
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jesper",
+            "last_name": "Sorensen",
+            "author_order": 1
+          },
+          {
+            "first_name": "Marcia",
+            "last_name": "Fenley",
+            "author_order": 2
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Publisher": "Springer-Verlag",
+          "Publisher location": "Germany",
+          "Editor(s)": "Rocchia W, Spagnuolo M",
+          "ISBN": "",
+          "Pages": "",
+          "URL": ""
+        }
+      },
+      {
+        "title": "Computer-Aided Discovery of Trypanosoma brucei RNA-Editing Terminal Uridylyl Transferase 2 Inhibitors",
+        "doi": "",
+        "publication_year": 2014,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 0
+          },
+          {
+            "first_name": "Mehdi",
+            "last_name": "Labaied",
+            "author_order": 1
+          },
+          {
+            "first_name": "Chris",
+            "last_name": "Merritt",
+            "author_order": 2
+          },
+          {
+            "first_name": "Ken",
+            "last_name": "Stuart",
+            "author_order": 3
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 4
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Chemical biology & drug design",
+          "Volume/Issue": "84",
+          "Pages": "131--139"
+        }
+      },
+      {
+        "title": "Progress towards automated kepler scientific workflows for computer-aided drug discovery and molecular simulations",
+        "doi": "",
+        "publication_year": 2014,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Pek U",
+            "last_name": "Ieong",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jesper",
+            "last_name": "S\u00f8rensen",
+            "author_order": 1
+          },
+          {
+            "first_name": "Prasantha L",
+            "last_name": "Vemu",
+            "author_order": 2
+          },
+          {
+            "first_name": "Celia W",
+            "last_name": "Wong",
+            "author_order": 3
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 4
+          },
+          {
+            "first_name": "Nadya P",
+            "last_name": "Williams",
+            "author_order": 5
+          },
+          {
+            "first_name": "Jianwu",
+            "last_name": "Wang",
+            "author_order": 6
+          },
+          {
+            "first_name": "Daniel",
+            "last_name": "Crawl",
+            "author_order": 7
+          },
+          {
+            "first_name": "Robert V",
+            "last_name": "Swift",
+            "author_order": 8
+          },
+          {
+            "first_name": "Robert D",
+            "last_name": "Malmstrom",
+            "author_order": 9
+          },
+          {
+            "first_name": "",
+            "last_name": "others",
+            "author_order": 10
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Procedia Computer Science",
+          "Volume/Issue": "29",
+          "Pages": "1745--1755"
+        }
+      },
+      {
+        "title": "Lipidwrapper: an algorithm for generating large-scale membrane models of arbitrary geometry",
+        "doi": "",
+        "publication_year": 2014,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Jacob D",
+            "last_name": "Durrant",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 1
+          }
+        ],
+        "journal": {
+          "title": []
+        },
+        "publication_datas": {}
+      },
+      {
+        "title": "Computational studies of the effect of the S23D/S24D troponin I mutation on cardiac troponin structural dynamics",
+        "doi": "",
+        "publication_year": 2014,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Yuanhua",
+            "last_name": "Cheng",
+            "author_order": 0
+          },
+          {
+            "first_name": "Steffen",
+            "last_name": "Lindert",
+            "author_order": 1
+          },
+          {
+            "first_name": "Peter",
+            "last_name": "Kekenes-Huskey",
+            "author_order": 2
+          },
+          {
+            "first_name": "Vijay S",
+            "last_name": "Rao",
+            "author_order": 3
+          },
+          {
+            "first_name": "R John",
+            "last_name": "Solaro",
+            "author_order": 4
+          },
+          {
+            "first_name": "Paul R",
+            "last_name": "Rosevear",
+            "author_order": 5
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 6
+          },
+          {
+            "first_name": "Andrew D",
+            "last_name": "McCulloch",
+            "author_order": 7
+          },
+          {
+            "first_name": "J Andrew",
+            "last_name": "McCammon",
+            "author_order": 8
+          },
+          {
+            "first_name": "Michael",
+            "last_name": "Regnier",
+            "author_order": 9
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Biophysical journal",
+          "Volume/Issue": "107",
+          "Pages": "1675--1685"
+        }
+      },
+      {
+        "title": "ACS Teach-Discover-Treat (TDT) initiative, an effort to establish a sustainable, collaborative drug discovery community: COMP perspective",
+        "doi": "",
+        "publication_year": 2014,
+        "publication_type": "Conference Paper",
+        "authors": [
+          {
+            "first_name": "W Patrick",
+            "last_name": "Walters",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 1
+          },
+          {
+            "first_name": "Wendy",
+            "last_name": "Cornell",
+            "author_order": 2
+          },
+          {
+            "first_name": "Emilio X",
+            "last_name": "Esposito",
+            "author_order": 3
+          },
+          {
+            "first_name": "Johanna",
+            "last_name": "Jansen",
+            "author_order": 4
+          },
+          {
+            "first_name": "Y Jane",
+            "last_name": "Tseng",
+            "author_order": 5
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Conference name": "ABSTRACTS OF PAPERS OF THE AMERICAN CHEMICAL SOCIETY",
+          "Volume/Issue": "248"
+        }
+      },
+      {
+        "title": "Teach-Discover-Treat: From neglected to awareness to attention to action to cures",
+        "doi": "",
+        "publication_year": 2014,
+        "publication_type": "Conference Paper",
+        "authors": [
+          {
+            "first_name": "Johanna Hanneke",
+            "last_name": "Jansen",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie E",
+            "last_name": "Amaro",
+            "author_order": 1
+          },
+          {
+            "first_name": "Yufeng Jane",
+            "last_name": "Tseng",
+            "author_order": 2
+          },
+          {
+            "first_name": "Wendy",
+            "last_name": "Cornell",
+            "author_order": 3
+          },
+          {
+            "first_name": "Patrick",
+            "last_name": "Walters",
+            "author_order": 4
+          },
+          {
+            "first_name": "Emilio Xavier",
+            "last_name": "Esposito",
+            "author_order": 5
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Conference name": "ABSTRACTS OF PAPERS OF THE AMERICAN CHEMICAL SOCIETY",
+          "Volume/Issue": "248"
+        }
+      },
+      {
+        "title": "In Silico Models for Drug Discovery",
+        "doi": "10.1007/978-1-62703-342-8_15",
+        "publication_year": 2013,
+        "publication_type": "Book Chapter",
+        "authors": [
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 1
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Publisher": "Springer",
+          "Publisher location": "New York",
+          "Editor(s)": "",
+          "ISBN": "",
+          "Pages": "",
+          "URL": "http://dx.doi.org/10.1007/978-1-62703-342-8_15"
+        }
+      },
+      {
+        "title": "The Local Dinucleotide Preference of APOBEC3G Can Be Altered from 5\u2032-CC to 5\u2032-TC by a Single Amino Acid Substitution",
+        "doi": "10.1016/j.jmb.2013.07.040",
+        "publication_year": 2013,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Anurag",
+            "last_name": "Rathore",
+            "author_order": 0
+          },
+          {
+            "first_name": "Michael A.",
+            "last_name": "Carpenter",
+            "author_order": 1
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 2
+          },
+          {
+            "first_name": "Terumasa",
+            "last_name": "Ikeda",
+            "author_order": 3
+          },
+          {
+            "first_name": "Ming",
+            "last_name": "Li",
+            "author_order": 4
+          },
+          {
+            "first_name": "Nadine M.",
+            "last_name": "Shaban",
+            "author_order": 5
+          },
+          {
+            "first_name": "Emily K.",
+            "last_name": "Law",
+            "author_order": 6
+          },
+          {
+            "first_name": "Dmitry",
+            "last_name": "Anokhin",
+            "author_order": 7
+          },
+          {
+            "first_name": "William L.",
+            "last_name": "Brown",
+            "author_order": 8
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 9
+          },
+          {
+            "first_name": "Reuben S.",
+            "last_name": "Harris",
+            "author_order": 10
+          }
+        ],
+        "journal": {
+          "title": [
+            "Journal of Molecular Biology",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Journal of Molecular Biology",
+          "Volume/Issue": "425 / 22",
+          "Pages": "4442-4454",
+          "URL": "http://dx.doi.org/10.1016/j.jmb.2013.07.040"
+        }
+      },
+      {
+        "title": "Computational identification of a transiently open L1/S3 pocket for reactivation of mutant p53",
+        "doi": "10.1038/ncomms2361",
+        "publication_year": 2013,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Christopher D.",
+            "last_name": "Wassman",
+            "author_order": 0
+          },
+          {
+            "first_name": "Roberta",
+            "last_name": "Baronio",
+            "author_order": 1
+          },
+          {
+            "first_name": "\u00d6zlem",
+            "last_name": "Demir",
+            "author_order": 2
+          },
+          {
+            "first_name": "Brad D.",
+            "last_name": "Wallentine",
+            "author_order": 3
+          },
+          {
+            "first_name": "Chiung-Kuang",
+            "last_name": "Chen",
+            "author_order": 4
+          },
+          {
+            "first_name": "Linda V.",
+            "last_name": "Hall",
+            "author_order": 5
+          },
+          {
+            "first_name": "Faezeh",
+            "last_name": "Salehi",
+            "author_order": 6
+          },
+          {
+            "first_name": "Da-Wei",
+            "last_name": "Lin",
+            "author_order": 7
+          },
+          {
+            "first_name": "Benjamin P.",
+            "last_name": "Chung",
+            "author_order": 8
+          },
+          {
+            "first_name": "G.",
+            "last_name": "Wesley Hatfield",
+            "author_order": 9
+          },
+          {
+            "first_name": "A.",
+            "last_name": "Richard Chamberlin",
+            "author_order": 10
+          },
+          {
+            "first_name": "Hartmut",
+            "last_name": "Luecke",
+            "author_order": 11
+          },
+          {
+            "first_name": "Richard H.",
+            "last_name": "Lathrop",
+            "author_order": 12
+          },
+          {
+            "first_name": "Peter",
+            "last_name": "Kaiser",
+            "author_order": 13
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 14
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Nature Communications",
+          "Volume/Issue": "4 / undefined",
+          "Pages": "1407",
+          "URL": "http://dx.doi.org/10.1038/ncomms2361"
+        }
+      },
+      {
+        "title": "De Novo Design by Fragment Growing and Docking",
+        "doi": "",
+        "publication_year": 2013,
+        "publication_type": "Book Chapter",
+        "authors": [
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jacob",
+            "last_name": "Durrant",
+            "author_order": 1
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Publisher": "Wiley\u2010VCH Verlag GmbH & Co. KGaA",
+          "Publisher location": "New Jersey",
+          "Editor(s)": "",
+          "ISBN": "",
+          "Pages": "",
+          "URL": ""
+        }
+      },
+      {
+        "title": "Multistructural hot spot characterization with FTProd",
+        "doi": "10.1093/bioinformatics/bts689",
+        "publication_year": 2012,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "L.",
+            "last_name": "Votapka",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie",
+            "last_name": "Amaro",
+            "author_order": 1
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Bioinformatics",
+          "Volume/Issue": "29 / 3",
+          "Pages": "393-394",
+          "URL": "http://dx.doi.org/10.1093/bioinformatics/bts689"
+        }
+      },
+      {
+        "title": "QMrebind: incorporating quantum mechanical force field reparameterization at the ligand binding site for improved drug-target kinetics through milestoning simulations",
+        "doi": "10.1039/d3sc04195f",
+        "publication_year": 2023,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Anupam Anand",
+            "last_name": "Ojha",
+            "author_order": 0
+          },
+          {
+            "first_name": "Lane William",
+            "last_name": "Votapka",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie Elizabeth",
+            "last_name": "Amaro",
+            "author_order": 0
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Chemical Science",
+          "Volume/Issue": "45",
+          "Pages": "13159-13175",
+          "URL": "http://dx.doi.org/10.1039/d3sc04195f"
+        }
+      },
+      {
+        "title": "Revealing the Impacts of Chemical Complexity on Submicrometer Sea Spray Aerosol Morphology",
+        "doi": "10.1021/acscentsci.3c00184",
+        "publication_year": 2023,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Abigail C.",
+            "last_name": "Dommer",
+            "author_order": 0
+          },
+          {
+            "first_name": "Nicholas A.",
+            "last_name": "Wauer",
+            "author_order": 0
+          },
+          {
+            "first_name": "Kyle J.",
+            "last_name": "Angle",
+            "author_order": 0
+          },
+          {
+            "first_name": "Aakash",
+            "last_name": "Davasam",
+            "author_order": 0
+          },
+          {
+            "first_name": "Patiemma",
+            "last_name": "Rubio",
+            "author_order": 0
+          },
+          {
+            "first_name": "Man",
+            "last_name": "Luo",
+            "author_order": 0
+          },
+          {
+            "first_name": "Clare K.",
+            "last_name": "Morris",
+            "author_order": 0
+          },
+          {
+            "first_name": "Kimberly A.",
+            "last_name": "Prather",
+            "author_order": 0
+          },
+          {
+            "first_name": "Vicki H.",
+            "last_name": "Grassian",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 0
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "ACS Central Science",
+          "Volume/Issue": "6",
+          "Pages": "1088-1103",
+          "URL": "http://dx.doi.org/10.1021/acscentsci.3c00184"
+        }
+      },
+      {
+        "title": "Simulation-Driven Design of Stabilized SARS-CoV-2 Spike S2 Immunogens",
+        "doi": "10.1101/2023.10.24.563841",
+        "publication_year": 2024,
+        "publication_type": "Other",
+        "authors": [
+          {
+            "first_name": "Xandra",
+            "last_name": "Nuqui",
+            "author_order": 0
+          },
+          {
+            "first_name": "Lorenzo",
+            "last_name": "Casalino",
+            "author_order": 0
+          },
+          {
+            "first_name": "Ling",
+            "last_name": "Zhou",
+            "author_order": 0
+          },
+          {
+            "first_name": "Mohamed",
+            "last_name": "Shehata",
+            "author_order": 0
+          },
+          {
+            "first_name": "Albert",
+            "last_name": "Wang",
+            "author_order": 0
+          },
+          {
+            "first_name": "Alexandra L.",
+            "last_name": "Tse",
+            "author_order": 0
+          },
+          {
+            "first_name": "Anupam A.",
+            "last_name": "Ojha",
+            "author_order": 0
+          },
+          {
+            "first_name": "Fiona L.",
+            "last_name": "Kearns",
+            "author_order": 0
+          },
+          {
+            "first_name": "Mia A.",
+            "last_name": "Rosenfeld",
+            "author_order": 0
+          },
+          {
+            "first_name": "Emily Happy",
+            "last_name": "Miller",
+            "author_order": 0
+          },
+          {
+            "first_name": "Cory M.",
+            "last_name": "Acreman",
+            "author_order": 0
+          },
+          {
+            "first_name": "Surl-Hee",
+            "last_name": "Ahn",
+            "author_order": 0
+          },
+          {
+            "first_name": "Kartik",
+            "last_name": "Chandran",
+            "author_order": 0
+          },
+          {
+            "first_name": "Jason S.",
+            "last_name": "McLellan",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 0
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Description": null,
+          "URL": "http://dx.doi.org/10.1101/2023.10.24.563841",
+          "Publisher": "Cold Spring Harbor Laboratory"
+        }
+      },
+      {
+        "title": "Glycoproteomic landscape and structural dynamics of TIM family immune checkpoints enabled by mucinase SmE",
+        "doi": "10.1038/s41467-023-41756-y",
+        "publication_year": 2023,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Joann",
+            "last_name": "Chongsaritsinsuk",
+            "author_order": 0
+          },
+          {
+            "first_name": "Alexandra D.",
+            "last_name": "Steigmeyer",
+            "author_order": 0
+          },
+          {
+            "first_name": "Keira E.",
+            "last_name": "Mahoney",
+            "author_order": 0
+          },
+          {
+            "first_name": "Mia A.",
+            "last_name": "Rosenfeld",
+            "author_order": 0
+          },
+          {
+            "first_name": "Taryn M.",
+            "last_name": "Lucas",
+            "author_order": 0
+          },
+          {
+            "first_name": "Courtney M.",
+            "last_name": "Smith",
+            "author_order": 0
+          },
+          {
+            "first_name": "Alice",
+            "last_name": "Li",
+            "author_order": 0
+          },
+          {
+            "first_name": "Deniz",
+            "last_name": "Ince",
+            "author_order": 0
+          },
+          {
+            "first_name": "Fiona L.",
+            "last_name": "Kearns",
+            "author_order": 0
+          },
+          {
+            "first_name": "Alexandria S.",
+            "last_name": "Battison",
+            "author_order": 0
+          },
+          {
+            "first_name": "Marie A.",
+            "last_name": "Hollenhorst",
+            "author_order": 0
+          },
+          {
+            "first_name": "D.",
+            "last_name": "Judy Shon",
+            "author_order": 0
+          },
+          {
+            "first_name": "Katherine H.",
+            "last_name": "Tiemeyer",
+            "author_order": 0
+          },
+          {
+            "first_name": "Victor",
+            "last_name": "Attah",
+            "author_order": 0
+          },
+          {
+            "first_name": "Catherine",
+            "last_name": "Kwon",
+            "author_order": 0
+          },
+          {
+            "first_name": "Carolyn R.",
+            "last_name": "Bertozzi",
+            "author_order": 0
+          },
+          {
+            "first_name": "Michael J.",
+            "last_name": "Ferracane",
+            "author_order": 0
+          },
+          {
+            "first_name": "Mark A.",
+            "last_name": "Lemmon",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie E.",
+            "last_name": "Amaro",
+            "author_order": 0
+          },
+          {
+            "first_name": "Stacy A.",
+            "last_name": "Malaker",
+            "author_order": 0
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Nature Communications",
+          "Volume/Issue": "1",
+          "Pages": null,
+          "URL": "http://dx.doi.org/10.1038/s41467-023-41756-y"
+        }
+      },
+      {
+        "title": "An Introductory Tutorial to the SEEKR2 (Simulation Enabled Estimation of Kinetic Rates V. 2) Multiscale Milestoning Software [Article v1.0]",
+        "doi": "10.33011/livecoms.5.1.2359",
+        "publication_year": 2024,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Anupam Anand",
+            "last_name": "Ojha",
+            "author_order": 0
+          },
+          {
+            "first_name": "Lane William",
+            "last_name": "Votapka",
+            "author_order": 0
+          },
+          {
+            "first_name": "Gary Alexander",
+            "last_name": "Huber",
+            "author_order": 0
+          },
+          {
+            "first_name": "Shang",
+            "last_name": "Gao",
+            "author_order": 0
+          },
+          {
+            "first_name": "Rommie Elizabeth",
+            "last_name": "Amaro",
+            "author_order": 0
+          }
+        ],
+        "journal": {
+          "title": [
+            "Living Journal of Computational Molecular Science",
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Journal name": "Living Journal of Computational Molecular Science",
+          "Volume/Issue": "1",
+          "Pages": null,
+          "URL": "http://dx.doi.org/10.33011/livecoms.5.1.2359"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "projectId": 73700,
+    "requestTitle": "Collaborative Research: Facility: Next Generation Interoperable Data Infrastructure for Geoscience Sample Data (EarthChem, LEPR/traceDs, SESAR): IEDA Re-invented",
+    "requestNumber": "CIS260937",
+    "fos": "Other Computer and Information Sciences",
+    "abstract": "IEDA2, is a unique collaborative data infrastructure that will provide access to high-quality, interoperable data generated from samples in geochemistry, petrology, mineralogy, and other Geoscience communities. We build on the achievements of 15+ years of NSF supported development and operation of EarthChem, LEPR/ traceDs and SESAR that today represent essential data infrastructure for researchers in the US and world-wide, who rely on access to their large-scale data collections.",
+    "pi": "Lehnert, Kerstin",
+    "piInstitution": "Columbia University in the City of New York",
+    "allocationType": "Accelerate",
+    "beginDate": "2026-05-28",
+    "endDate": "2027-07-31",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 0
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 37500
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 73392,
+    "requestTitle": "Sustaining the Smart Corridor+ Data Infrastructure Through CloudBank for Research",
+    "requestNumber": "CIS260730",
+    "fos": "Applied Computer Science",
+    "abstract": "We seek ACCESS Accelerate resources to sustain and extend the Smart Corridor+ Testbed-as-a-Service (TaaS) established under NSF Award #2120358, a continuously operating city-scale cyber-physical research infrastructure that streams multimodal transportation data into cloud-hosted pipelines for real-time experimentation and longitudinal analysis. Our immediate objectives are to preserve and query rapidly growing corridor datasets through cloud storage and serverless analytics, and to enable GPU-backed experimentation for two active research thrusts: (1) ML training and analysis for connected-vehicle misbehavior detection and validation (OpenCAV-MBD Phase 4), and (2) multimodal AI methods that couple LLM-based transportation reasoning with grounded open-vocabulary perception over Smart Corridor sensing outputs. These resources will maintain uninterrupted operation of the Smart Corridor+ data infrastructure while accelerating new AI-enabled safety, perception, and trustworthiness research that directly builds on the testbed's real-world data streams.",
+    "pi": "Harris, Austin",
+    "piInstitution": "University of Tennessee, Chattanooga",
+    "allocationType": "Accelerate",
+    "beginDate": "2026-05-05",
+    "endDate": "2027-05-04",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 0
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 37500
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 71914,
+    "requestTitle": "Innovative AI-Human Interactive Knowledge Curation Platforms: Case Studies in World History and Biomedicine",
+    "requestNumber": "CIS260030",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "Knowledge curation is critical for research advancement, laying the groundwork for new insights and innovations. Supported by a previous NAIRR grant, we have developed effective data curation technologies in world history and biomedicine. Building on this success, we now propose the research and development of two open-source, publicly accessible AI-driven research platforms: History Genie and MedSearch Pro. These platforms have the potential to significantly enhance education, research, and discovery.\r\n\r\nHistory Genie will offer access to a vast collection of historical documents and manuscripts, using advanced AI tools for data transcription, interaction, and enhancement. MedSearch Pro will transform medical literature research with an evolving citation-linked knowledge graph, enabling rapid sourcing of accurate information. These platforms will foster a dynamic partnership between human expertise and AI, accelerating breakthroughs across various fields.\r\n\r\nOur interdisciplinary team, composed of experts in AI, history, and biomedicine, is uniquely prepared to implement this transformative project. By advancing human-AI collaboration in knowledge curation and making these platforms publicly accessible, we aim to revolutionize research processes, democratize access to crucial resources, and foster innovation across academic disciplines.",
+    "pi": "Lam, Monica",
+    "piInstitution": "Stanford University",
+    "allocationType": "Accelerate",
+    "beginDate": "2026-02-04",
+    "endDate": "2027-02-03",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 899986
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 10000
+      },
+      {
+        "resourceId": 3031,
+        "resourceName": "NCSA Delta CPU (Delta CPU)",
+        "units": "Core-hours",
+        "allocation": 0
+      },
+      {
+        "resourceId": 3626,
+        "resourceName": "NCSA DeltaAI",
+        "units": "GPU Hours",
+        "allocation": 1500
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 70780,
+    "requestTitle": "OneSciencePlace: A Modular Platform for Cross-Site Integration and Gateway Operations",
+    "requestNumber": "CIS251118",
+    "fos": "Applied Computer Science",
+    "abstract": "OneSciencePlace (OSP) is a composable, multi-tenant science-gateway framework that enables researchers and educators to deploy secure web portals that integrate applications, data, and compute resources across HPC and cloud environments. OSP supports interactive and batch workloads, elastic scaling, and reproducible environments while reducing the operational burden of gateway development. It is designed to support research workflows, training, and classroom use, and to integrate with national cyberinfrastructure such as ACCESS.\r\nThis project will operate development, staging, and production instances of OSP on AWS to support gateway development, platform testing, operations, and instructional use.",
+    "pi": "Chourasia, Amit",
+    "piInstitution": "University of California, Los Angeles",
+    "allocationType": "Accelerate",
+    "beginDate": "2025-10-22",
+    "endDate": "2027-03-13",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 1284186
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 10000
+      },
+      {
+        "resourceId": 3031,
+        "resourceName": "NCSA Delta CPU (Delta CPU)",
+        "units": "Core-hours",
+        "allocation": 20000
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 200
+      },
+      {
+        "resourceId": 2899,
+        "resourceName": "SDSC Dell Cluster with AMD Rome HDR IB (Expanse)",
+        "units": "Core-hours",
+        "allocation": 35000
+      },
+      {
+        "resourceId": 2901,
+        "resourceName": "SDSC Dell Cluster with NVIDIA V100 GPUs NVLINK and HDR IB (Expanse GPU)",
+        "units": "GPU Hours",
+        "allocation": 400
+      },
+      {
+        "resourceId": 2934,
+        "resourceName": "SDSC Expanse Projects Storage",
+        "units": "GB",
+        "allocation": 550
+      },
+      {
+        "resourceId": 3396,
+        "resourceName": "TACC Dell/Intel Sapphire Rapids, Ice Lake, Skylake (Stampede3)",
+        "units": "Node Hours",
+        "allocation": 1965
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 50110,
+    "requestTitle": "Accelerating Microscope Data Analytics via Best-in-Class Generative AI",
+    "requestNumber": "CHE240191",
+    "fos": "Analytical and Materials Chemistry",
+    "abstract": "Our project leverages four complementary ACCESS resources. Jetstream2 (CPU/GPU) serves as our cloud-based prototyping platform for developing and testing the iterative prompt-infer-validate workflow, in-memory stage chaining across containerized pipeline components, and interactive collaboration with PNNL's microscopy team. NCSA Delta GPU and DeltaAI provide high-throughput GPU capacity for SAM/Semantic SAM inference at scale over large electron micrograph batches, systematic evaluation of pre/post-engine prompt strategies and validation metrics, and scaling studies of pipelined compression and dataflow-aware scheduling under realistic data volumes. DeltaAI's latest-generation GPUs are critical for accommodating foundation-model memory footprints when co-processing full-resolution tiles and multimodal embeddings. TAMU ACES supplies additional GPU/CPU capacity for comparative benchmarking, ablation studies, and cross-platform reproducibility experiments.",
+    "pi": "Guo, Luanzheng",
+    "piInstitution": "Pacific Northwest National Laboratory",
+    "allocationType": "Accelerate",
+    "beginDate": "2024-10-28",
+    "endDate": "2027-05-03",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 873864
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 2475
+      },
+      {
+        "resourceId": 3196,
+        "resourceName": "Indiana Jetstream2",
+        "units": "SUs",
+        "allocation": 1522821
+      },
+      {
+        "resourceId": 3197,
+        "resourceName": "Indiana Jetstream2 GPU",
+        "units": "SUs",
+        "allocation": 373389
+      },
+      {
+        "resourceId": 2965,
+        "resourceName": "Kentucky Research Informatics Cloud (KyRIC) Large Memory Nodes",
+        "units": "Core-hours",
+        "allocation": 0
+      },
+      {
+        "resourceId": 3031,
+        "resourceName": "NCSA Delta CPU (Delta CPU)",
+        "units": "Core-hours",
+        "allocation": 3000
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 3500
+      },
+      {
+        "resourceId": 3626,
+        "resourceName": "NCSA DeltaAI",
+        "units": "GPU Hours",
+        "allocation": 9
+      },
+      {
+        "resourceId": 3362,
+        "resourceName": "TAMU ACES",
+        "units": "SU",
+        "allocation": 211667
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 47008,
+    "requestTitle": "Towards End-to-End Knowledge Discovery in Complex Brain Imaging Data",
+    "requestNumber": "CIS240554",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "The goal of our project is to create UniBrain, an AI model that simplifies and speeds up the entire brain imaging process\u2014from initial image processing to clinical diagnosis. UniBrain integrates important tasks like brain extraction, image alignment, and disease prediction into one streamlined system, making the process more accurate and efficient.\r\n\r\nWe plan to utilize advanced deep learning techniques, leveraging high-performance GPUs like NVIDIA A100 and H100, to train and validate our models on large brain imaging datasets such as ADHD and ABIDE. Our work will require approximately 20,000 to 50,000 GPU hours and 100 TB of storage to train, validate, and test models, as well as to manage raw imaging data, processed data, and model checkpoints.\r\n\r\nOur models are implemented using PyTorch. We have tested our initial models on WPI\u2019s HPC system and will scale up to large-scale experiments on NSF ACCESS\u2019s HPC systems. Specialized resources, including long-duration jobs and large-memory GPUs, are critical to meeting the high computational demands of our deep learning models.\r\n\r\nThe principal investigator (PI) has a strong background in developing and optimizing deep learning models for medical imaging, with multiple publications in leading AI venues. Additionally, the PI brings extensive experience in managing large-scale computational resources, having handled complex computing tasks during his roles at top technology companies such as Google and Amazon.",
+    "pi": "Su, Yao",
+    "piInstitution": "Worcester Polytechnic Institute",
+    "allocationType": "Accelerate",
+    "beginDate": "2024-09-16",
+    "endDate": "2026-09-15",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 463665
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 4000
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 300
+      },
+      {
+        "resourceId": 2903,
+        "resourceName": "PSC Bridges-2 Extreme Memory (Bridges-2)",
+        "units": "Core-hours",
+        "allocation": 10
+      },
+      {
+        "resourceId": 2902,
+        "resourceName": "PSC Bridges-2 GPU (Bridges-2 GPU)",
+        "units": "GPU Hours",
+        "allocation": 3003
+      },
+      {
+        "resourceId": 2900,
+        "resourceName": "PSC Bridges-2 Regular Memory (Bridges-2)",
+        "units": "Core-hours",
+        "allocation": 491382
+      },
+      {
+        "resourceId": 2932,
+        "resourceName": "PSC Bridges-2 Storage (Ocean)",
+        "units": "GB",
+        "allocation": 20316
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 23951,
+    "requestTitle": "Zero-shot protein fitness prediction with deep neural networks",
+    "requestNumber": "CIS230097",
+    "fos": "Computer Science",
+    "abstract": "Using our first ACCESS allocation, we have developed a method with ~35% higher accuracy than the state-of-the-art method for biological network alignment, and we now have 1 publication and 3 manuscripts under review. Building on the foundation of our previous work, this project aims to develop deep learning-based algorithms for zero-shot protein fitness prediction, which is an essential and even more challenging problem in the field of computational biology and has critical applications in real-world scenarios such as protein engineering and drug discovery. We have obtained promising preliminary results and plan to utilize Accelerate ACCESS resources (both CPUs and GPUs) for large-scale experiments on different datasets to further enhance our deep learning-based algorithms for robust and accurate zero-shot protein function predictions.",
+    "pi": "Luo, Yunan",
+    "piInstitution": "Georgia Institute of Technology",
+    "allocationType": "Accelerate",
+    "beginDate": "2023-04-18",
+    "endDate": "2027-05-04",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 910365
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 1000
+      },
+      {
+        "resourceId": 3197,
+        "resourceName": "Indiana Jetstream2 GPU",
+        "units": "SUs",
+        "allocation": 196
+      },
+      {
+        "resourceId": 3031,
+        "resourceName": "NCSA Delta CPU (Delta CPU)",
+        "units": "Core-hours",
+        "allocation": 307790
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 39556
+      },
+      {
+        "resourceId": 3033,
+        "resourceName": "NCSA Delta Storage (Delta Storage)",
+        "units": "GB",
+        "allocation": 4000
+      },
+      {
+        "resourceId": 3626,
+        "resourceName": "NCSA DeltaAI",
+        "units": "GPU Hours",
+        "allocation": 4493
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 12461,
+    "requestTitle": "Large Scale Simulations for Mechanics at the Interfaces of fluids and Solids",
+    "requestNumber": "MSS170004",
+    "fos": "Mechanical Engineering",
+    "abstract": "Interactions between fluids and solids are ubiquitous in nature, ranging from ciliary flows in reef corals to the aerodynamics of samara seed falling. The fundamental mechanics at these fluid-solid interfaces are critical to understanding biological structures, providing a new design paradigm for engineering. One promising example is wind-dispersed, self-burying seeds. Inspiring novel engineered mimics of these natural seeds has the potential to revolutionize reforestation efforts and enhance sustainability. Despite their importance and intensive recent study, our understanding of these mechanisms remains limited due to the highly nonlinear nature of physics involved. This includes complex fluid-structure interactions during the dispersal stage, and the interaction of the seed tip with discrete granular media during the burying stage. This project seeks to address these challenges through large-scale multiphysics simulations, leveraging open-source platforms such as LAMMPS, Palabos, and Taichi. Inspired by nature, this proposal aims to establish a fundamental understanding of these two stages by: (1) simulating and optimizing the aerial descent of engineered seeds, and (2) uncovering the relationship between seed penetration forces, tip geometry, and penetration velocity, accounting for both translational and angular contributions.",
+    "pi": "Zhang, Teng",
+    "piInstitution": "Syracuse University",
+    "allocationType": "Accelerate",
+    "beginDate": "2017-04-01",
+    "endDate": "2027-03-14",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": -1458288
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 2800
+      },
+      {
+        "resourceId": 2818,
+        "resourceName": "IU/TACC (Jetstream)",
+        "units": "SUs",
+        "allocation": 50000
+      },
+      {
+        "resourceId": 3196,
+        "resourceName": "Indiana Jetstream2",
+        "units": "SUs",
+        "allocation": 299253
+      },
+      {
+        "resourceId": 3197,
+        "resourceName": "Indiana Jetstream2 GPU",
+        "units": "SUs",
+        "allocation": 417312
+      },
+      {
+        "resourceId": 3229,
+        "resourceName": "Indiana Jetstream2 Storage",
+        "units": "GB",
+        "allocation": 4000
+      },
+      {
+        "resourceId": 3827,
+        "resourceName": "Purdue Anvil AI",
+        "units": "GPU Hours",
+        "allocation": 1000
+      },
+      {
+        "resourceId": 2899,
+        "resourceName": "SDSC Dell Cluster with AMD Rome HDR IB (Expanse)",
+        "units": "Core-hours",
+        "allocation": 5049772
+      },
+      {
+        "resourceId": 2814,
+        "resourceName": "SDSC Dell Cluster with Intel Haswell Processors (Comet)",
+        "units": "SUs",
+        "allocation": 2357829
+      },
+      {
+        "resourceId": 2901,
+        "resourceName": "SDSC Dell Cluster with NVIDIA V100 GPUs NVLINK and HDR IB (Expanse GPU)",
+        "units": "GPU Hours",
+        "allocation": 3095
+      },
+      {
+        "resourceId": 2934,
+        "resourceName": "SDSC Expanse Projects Storage",
+        "units": "GB",
+        "allocation": 4500
+      },
+      {
+        "resourceId": 2803,
+        "resourceName": "SDSC Medium-term disk storage (Data Oasis)",
+        "units": "GB",
+        "allocation": 40000
+      },
+      {
+        "resourceId": 3396,
+        "resourceName": "TACC Dell/Intel Sapphire Rapids, Ice Lake, Skylake (Stampede3)",
+        "units": "Node Hours",
+        "allocation": 16278
+      }
+    ],
+    "publications": []
+  }
+]
