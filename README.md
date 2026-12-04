@@ -8,7 +8,21 @@ Download public JSON metadata per cloudbank project category and funding tier in
 pixi run get-metadata
 ```
 
-A few visualizations in explore-projects.ipynb
+Re-execute all notebooks in place so figures reflect the current data:
+
+```
+pixi run run-notebooks
+```
+
+## Notebooks
+
+- `cloudbank-research-metadata.ipynb`: CloudBank Research awards by tier and field of study
+- `cloudbank-classroom-metadata.ipynb`: CloudBank Classroom awards
+- `cloudbank-earth-science.ipynb`: Earth-science awards identified from **abstract text** (keyword
+  theme taxonomy) as well as the `fos` label, plus cloud providers/services named in abstracts.
+  Writes `data/earth-science-awards.csv`.
+
+`earth-science-awards.md` summarizes those awards (motivation, hypothesis, cloud resources per award).
 
 ## ACCESS Search
 

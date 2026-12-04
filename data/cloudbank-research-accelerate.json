@@ -1,5 +1,125 @@
 [
   {
+    "projectId": 77749,
+    "requestTitle": "On Scaling Constrained Agentic AI for Wildfire Evacuation: Agent Training, Scenario-Scale Evaluation, and Closed-Loop Integration",
+    "requestNumber": "CIS262351",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "This project supplies the computation for Thrust 4 and system integration of NSF award 2623936 (FIRE-WUI: Agentic Artificial Intelligence for Wildfire Evacuation under Mixed Autonomy). Thrust 4 builds an LLM-based multi-agent layer for the Los Angeles wildland-urban interface. It turns fire-accessibility forecasts, mixed-autonomy evacuation plans, and targeted messaging policies into guidance for emergency coordinators and residents. Every recommendation is restricted to actions that the award's optimizer has verified as feasible, and each one is logged in an access audit trail.\r\n\r\nThe 12-month plan has four parts. First, we fine-tune open-weight LLMs (8B to 70B) for constrained decoding over the optimizer's feasible action set. Second, we evaluate coordinator agents on 1,500 retrospective scenarios of the January 2025 Palisades and Eaton fires, measuring constraint violations, latency, and calibration. Third, we test a multilingual resident-facing agent at 5,000 concurrent simulated sessions. Fourth, we run closed-loop integration in which resident reports update the evacuation demand model.\r\n\r\nGPU work runs on NCSA Delta GPU and DeltaAI. Optimizer re-solves and network evaluation run on Delta CPU. A persistent Jetstream2 GPU instance hosts demonstration endpoints for participatory design with Los Angeles emergency agencies, and a small CloudBank exchange covers closed-model baselines. All resident data in this request is synthetic.",
+    "pi": "Zhao, Yue",
+    "piInstitution": "University of Southern California",
+    "allocationType": "Accelerate",
+    "beginDate": "2026-11-30",
+    "endDate": "2027-11-29",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 1228329
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 5000
+      },
+      {
+        "resourceId": 3031,
+        "resourceName": "NCSA Delta CPU (Delta CPU)",
+        "units": "Core-hours",
+        "allocation": 5000
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 1000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76040,
+    "requestTitle": "Accelerating Protein Engineering with Evolution-Guided Generative AI",
+    "requestNumber": "CIS261398",
+    "fos": "Computer Science",
+    "abstract": "Proteins play essential roles in biology and are widely used in medicine, biotechnology, agriculture, and manufacturing. This project aims to develop artificial intelligence (AI) methods that can help scientists design proteins with improved properties, such as greater stability and better performance for a desired application. More broadly, the project seeks to make protein engineering faster and more efficient by combining computational prediction with experimental testing and using experimental results to continually improve future designs. ACCESS resources will provide the large-scale computing capacity needed to develop and evaluate these AI models. We plan to use GPU resources for model training, fine-tuning, and large-scale prediction across many proteins and possible sequence variants, as well as CPU and storage resources for data processing, evaluation, and management of model outputs. The resulting computational tools will support both large-scale scientific analyses and iterative protein design. The project will primarily use open-source software, including Python, PyTorch, CUDA, standard scientific Python packages, and protein sequence and structure modeling tools. No proprietary software is required.",
+    "pi": "Luo, Yunan",
+    "piInstitution": "Georgia Institute of Technology",
+    "allocationType": "Accelerate",
+    "beginDate": "2026-09-24",
+    "endDate": "2027-09-23",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 1398760
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 2531
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 75826,
+    "requestTitle": "Cloudbank 1 Transition: Proto-OKN Theme 2 Fabric: FabRic Integrating Networked Knowledge (FRINK)",
+    "requestNumber": "ENG260015",
+    "fos": "Other Engineering and Technologies",
+    "abstract": "Knowledge graphs have emerged in many domains of science and technology as a powerful means of integrating, structuring, and mining information to extract new knowledge. To fully realize the promise of these knowledge graphs, a concerted effort is needed to synthesize many independently modeled and developed graphs that overlap partially with each other, in terms of their content. The Fabric Integrating Networked Knowledge, FRINK, is a project that meets this challenge by creating capabilities that allow for the uniform deployment, integration, and harmonization of knowledge graphs created under the Proto-OKN program into a unified Open Knowledge Network for query and analysis. Using FRINK to create the Proto-OKN will itself foster in the creation of an Open Knowledge Network (OKN) Community\u2014a social fabric comprising intentional structures that support interpersonal interactions and collective decision making. With FRINK serving as a sociotechnical infrastructure, the OKN community would be able to develop a shared vision for the Proto-OKN and create the social sustainer of the NSF Open Knowledge Network. The Proto-OKN deployed using FRINK is designed to be an open, queryable system. All of the associated software is open source and will be freely available in GitHub, including demonstration workflows that provide key examples and functionality for downstream users.\r\n\r\nFRINK connects discipline-specific individual knowledge graphs into a transdisciplinary knowledge network. Not only does this enable individual graphs created by Proto-OKN Theme 1 projects to be available to the research and tool-building communities through a common interface, it also conceptually integrates all of that information allowing the formation of unanticipated connections and creative knowledge mining. The FRIK platform will be an open research tool to enable sophisticated queries across an ever-increasing set of domains in support of convergent research. FRINK utilizes Wikidata as a common and diverse knowledge base to help federate knowledge graphs, in the process helping to enrich Wikidata and enhance its utility for scholars worldwide. FRINK combines best-practices in cyberinfrastructure engineering, deep understanding of data modeling and knowledge integration, purposeful user engagement, capable project management and proven team science experience to work with other Proto-OKN components. FRINK will be organized around three objectives, detailing three types of fabric that will bind together the initially disparate graphs developed by Theme 1 teams: (1) Knowledge Fabric: Tools for knowledge graph integration and interoperability. In order to connect together two graphs that may not overlap on their respective content, an innovative strategy is employed using Wikidata as a \u201cknowledge backbone\u201d through which diverse graphs could be linked, cross-queried and analyzed. (2) Technical Fabric: Common knowledge graph deployment strategies and technology based on robust, scalable, cloud-based technical infrastructure and best-practice cloud engineering, A set of query and analytic tools will be deployed for efficiently tapping into a federated knowledge system. (3) Social Fabric: Engagement with Themes 1 and 3 projects to create a common vision, standard semantics, and shared protocol for OKN, along with the enthusiasm to work together to create a unified product with shared values addressing highly diverse use cases.",
+    "pi": "Bizon, Christopher",
+    "piInstitution": "University of North Carolina, Chapel Hill",
+    "allocationType": "Accelerate",
+    "beginDate": "2026-09-16",
+    "endDate": "2027-09-15",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 329320
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 29267
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 73973,
+    "requestTitle": "Cloudbank 1 - SCC-IRG Track 1: Inclusive Public Transit Toolkit to Assess Quality of Service Across Socioeconomic Status in Baltimore City",
+    "requestNumber": "CIS261105",
+    "fos": "Other Computer and Information Sciences",
+    "abstract": "Most American cities with substantial public transit ridership share a stark statistic: commuters on public transportation have disproportionately lower incomes than commuters who use automobiles. Previous research has also shown that higher income residents who use public transit typically rely on single-boarding trips, while lower-income individuals endure complex, lengthy trips, requiring several modes or transfers. Traditionally, transit agencies use quality of service (QoS) surveys to gauge passenger perceptions of performance. However, these surveys suffer important limitations that more often mask challenges faced by low-income residents with complex mobility experiences. In an attempt to address these gaps, several smartphone applications that allow residents to collect GPS-tagged, QoS data have been developed. While promising, these apps not only fail to collect critical information to characterize complex trips, but also lack privacy, transparency and decision support systems. This project will create novel methods, answer open empirical questions and provide research-based guidelines for the design, development, deployment and evaluation of a privacy-respectful toolkit to identify and characterize the multi-factorial challenges typical of complex trips often times endured by low-income residents; and to drive bottom-up, crowdsourced-informed actionable solutions via community conversations and a decision support system.\r\n\r\nThis interdisciplinary research effort will advance the state of the art in privacy, survey design, data analytics, transit equity, data-driven civic engagement, and transit simulations; and will create a unique opportunity to understand the interdependencies between these research areas generating new knowledge necessary to ultimately drive QoS transit improvements. By involving all relevant stakeholders in the project, and putting residents and transit equity at the center, this project propounds a more equitable and human-centered approach to smart cities, one in which technologies are not presented to residents, but rather designed with them to address articulated needs. To achieve this goal, this project will need to answer research questions organized along four research thrusts: (1) Understanding Participation: analysis of the privacy barriers that might prevent low-income residents from participating in mobility experience data collection efforts, how to lower them to sustain participation, and the QoS survey strategies that might provide a good balance between resident participation and quality data; (2) Mobility Experience Data Analysis: creation of novel, interpretable machine learning and statistical methods to identify and characterize transit challenges and equity from large-scale, high-dimensional, door-to-door mobility experiential data, and to do so in a way that is interpretable to all stakeholders; (3) Transparency for Civic Engagement and Solution Ideation: identification of the conditions, processes, tools and data needed to create democratic spaces where solutions to public transit challenges can be identified via transparent, data-driven, neighborhood conversations among all stakeholders involved: residents, advocacy groups and decision makers; and (4) Simulation-based Decision Support Systems based on transit QoS: creation of novel, interpretable simulations to identify the impact on city-scale transportation by incorporating local solutions to address specific community-identified-needs.",
+    "pi": "Frias-Martinez, Vanessa",
+    "piInstitution": "University of Maryland, College Park",
+    "allocationType": "Accelerate",
+    "beginDate": "2026-06-15",
+    "endDate": "2027-06-14",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 14040
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 74649
+      }
+    ],
+    "publications": []
+  },
+  {
     "projectId": 73700,
     "requestTitle": "Collaborative Research: Facility: Next Generation Interoperable Data Infrastructure for Geoscience Sample Data (EarthChem, LEPR/traceDs, SESAR): IEDA Re-invented",
     "requestNumber": "CIS260937",
@@ -54,6 +174,33 @@
     "publications": []
   },
   {
+    "projectId": 73307,
+    "requestTitle": "Detection and Analysis of Infrastructure Bottlenecks in a Cloud-Centric Internet",
+    "requestNumber": "CIS260891",
+    "fos": "Computer Science",
+    "abstract": "The COVID-19 pandemic has accelerated the Internet\u2019s shift from a peer-to-peer to a cloud-centric model, making cloud services critical to modern online life. As public clouds evolve to meet increasing demands for low latency and high throughput applications, their infrastructure reaches its limits at network borders. This creates a pressing need to understand how well existing Internet backbone networks support the applications and content served by the cloud. While cloud providers can upgrade their own infrastructures, the economics of operating transit backbone networks result in performance bottlenecks, particularly as traffic to cloud services surges.\r\n\r\nThe Cloud Bottlenecks project aims to design measurement and analysis tools that will transform our understanding of cloud connectivity performance and reachability, both in the U.S. and globally. Researchers currently lack the ability to measure these bottlenecks at scale or assess their impact on Internet users. The project addresses this gap by developing tools that can identify performance bottlenecks between cloud data centers and the broader Internet infrastructure.",
+    "pi": "Mok, Ka Pui",
+    "piInstitution": "University of California, San Diego",
+    "allocationType": "Accelerate",
+    "beginDate": "2026-05-01",
+    "endDate": "2027-04-30",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 400000
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 37500
+      }
+    ],
+    "publications": []
+  },
+  {
     "projectId": 71914,
     "requestTitle": "Innovative AI-Human Interactive Knowledge Curation Platforms: Case Studies in World History and Biomedicine",
     "requestNumber": "CIS260030",
@@ -69,13 +216,13 @@
         "resourceId": 3328,
         "resourceName": "ACCESS Credits",
         "units": "ACCESS Credits",
-        "allocation": 899986
+        "allocation": 245026
       },
       {
         "resourceId": 3989,
         "resourceName": "CloudBank Research",
         "units": "Dollars",
-        "allocation": 10000
+        "allocation": 26374
       },
       {
         "resourceId": 3031,
@@ -88,6 +235,78 @@
         "resourceName": "NCSA DeltaAI",
         "units": "GPU Hours",
         "allocation": 1500
+      }
+    ],
+    "publications": [
+      {
+        "title": "SLIDERS: Systematic Reviews via Automated Evidence Synthesis and Reconciliation ",
+        "doi": "https://doi.org/10.48550/arXiv.2604.22294",
+        "publication_year": 2026,
+        "publication_type": "Conference Paper",
+        "authors": [
+          {
+            "first_name": "Harshit",
+            "last_name": "Joshi",
+            "author_order": 0
+          },
+          {
+            "first_name": "Priyank",
+            "last_name": "Shethia",
+            "author_order": 1
+          },
+          {
+            "first_name": "Jadelynn",
+            "last_name": "Dao",
+            "author_order": 2
+          },
+          {
+            "first_name": "Monica",
+            "last_name": "Lam",
+            "author_order": 3
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Conference name": "The Fortieth Annual Conference on Neural Information Processing Systems",
+          "Location": "Sydney, Australia",
+          "Volume/Issue": "",
+          "Pages": "",
+          "URL": ""
+        }
+      }
+    ]
+  },
+  {
+    "projectId": 70796,
+    "requestTitle": "Cloudbank Classroom",
+    "requestNumber": "TRA250035",
+    "fos": "Training",
+    "abstract": "The Cloudbank Classroom program addresses a fundamental barrier to data science and AI education: the infrastructure gap. Faculty at community colleges, HBCUs, and under-resourced universities often lack access to reliable, scalable computing environments for teaching. Without a consistent platform, students spend course time on software installation and troubleshooting rather than learning. Cloudbank Classroom solves this by providing managed, cloud-based JupyterHub environments \u2014 provisioned through NSF ACCESS allocations \u2014 that any enrolled institution can use immediately, with no local infrastructure required.",
+    "pi": "Van Dusen, Eric",
+    "piInstitution": "University of California, Berkeley",
+    "allocationType": "Accelerate",
+    "beginDate": "2025-10-22",
+    "endDate": "2027-08-07",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 700760
+      },
+      {
+        "resourceId": 3989,
+        "resourceName": "CloudBank Research",
+        "units": "Dollars",
+        "allocation": 62500
       }
     ],
     "publications": []
@@ -108,7 +327,7 @@
         "resourceId": 3328,
         "resourceName": "ACCESS Credits",
         "units": "ACCESS Credits",
-        "allocation": 1284186
+        "allocation": 1162935
       },
       {
         "resourceId": 3989,
@@ -117,16 +336,58 @@
         "allocation": 10000
       },
       {
+        "resourceId": 3196,
+        "resourceName": "Indiana Jetstream2",
+        "units": "SUs",
+        "allocation": 20000
+      },
+      {
+        "resourceId": 3197,
+        "resourceName": "Indiana Jetstream2 GPU",
+        "units": "SUs",
+        "allocation": 20000
+      },
+      {
         "resourceId": 3031,
         "resourceName": "NCSA Delta CPU (Delta CPU)",
         "units": "Core-hours",
-        "allocation": 20000
+        "allocation": 21000
       },
       {
         "resourceId": 3032,
         "resourceName": "NCSA Delta GPU (Delta GPU)",
         "units": "GPU Hours",
-        "allocation": 200
+        "allocation": 250
+      },
+      {
+        "resourceId": 2900,
+        "resourceName": "PSC Bridges-2 Regular Memory (Bridges-2)",
+        "units": "Core-hours",
+        "allocation": 1000
+      },
+      {
+        "resourceId": 2932,
+        "resourceName": "PSC Bridges-2 Storage (Ocean)",
+        "units": "GB",
+        "allocation": 100
+      },
+      {
+        "resourceId": 3827,
+        "resourceName": "Purdue Anvil AI",
+        "units": "GPU Hours",
+        "allocation": 50
+      },
+      {
+        "resourceId": 3097,
+        "resourceName": "Purdue Anvil CPU",
+        "units": "SUs",
+        "allocation": 1000
+      },
+      {
+        "resourceId": 3132,
+        "resourceName": "Purdue Anvil GPU",
+        "units": "SUs",
+        "allocation": 50
       },
       {
         "resourceId": 2899,
@@ -150,7 +411,7 @@
         "resourceId": 3396,
         "resourceName": "TACC Dell/Intel Sapphire Rapids, Ice Lake, Skylake (Stampede3)",
         "units": "Node Hours",
-        "allocation": 1965
+        "allocation": 2965
       }
     ],
     "publications": []
@@ -171,7 +432,7 @@
         "resourceId": 3328,
         "resourceName": "ACCESS Credits",
         "units": "ACCESS Credits",
-        "allocation": 873864
+        "allocation": 368664
       },
       {
         "resourceId": 3989,
@@ -183,13 +444,13 @@
         "resourceId": 3196,
         "resourceName": "Indiana Jetstream2",
         "units": "SUs",
-        "allocation": 1522821
+        "allocation": 1491667
       },
       {
         "resourceId": 3197,
         "resourceName": "Indiana Jetstream2 GPU",
         "units": "SUs",
-        "allocation": 373389
+        "allocation": 546493
       },
       {
         "resourceId": 2965,
@@ -201,13 +462,13 @@
         "resourceId": 3031,
         "resourceName": "NCSA Delta CPU (Delta CPU)",
         "units": "Core-hours",
-        "allocation": 3000
+        "allocation": 13000
       },
       {
         "resourceId": 3032,
         "resourceName": "NCSA Delta GPU (Delta GPU)",
         "units": "GPU Hours",
-        "allocation": 3500
+        "allocation": 9164
       },
       {
         "resourceId": 3626,
@@ -219,7 +480,7 @@
         "resourceId": 3362,
         "resourceName": "TAMU ACES",
         "units": "SU",
-        "allocation": 211667
+        "allocation": 16667
       }
     ],
     "publications": []
@@ -234,13 +495,13 @@
     "piInstitution": "Worcester Polytechnic Institute",
     "allocationType": "Accelerate",
     "beginDate": "2024-09-16",
-    "endDate": "2026-09-15",
+    "endDate": "2027-03-14",
     "resources": [
       {
         "resourceId": 3328,
         "resourceName": "ACCESS Credits",
         "units": "ACCESS Credits",
-        "allocation": 463665
+        "allocation": 443663
       },
       {
         "resourceId": 3989,
@@ -252,7 +513,7 @@
         "resourceId": 3032,
         "resourceName": "NCSA Delta GPU (Delta GPU)",
         "units": "GPU Hours",
-        "allocation": 300
+        "allocation": 600
       },
       {
         "resourceId": 2903,
@@ -279,7 +540,35 @@
         "allocation": 20316
       }
     ],
-    "publications": []
+    "publications": [
+      {
+        "title": "Towards a Virtual Neuroscientist: Autonomous Neuroimaging Analysis via Multi-Agent Collaboration",
+        "doi": "",
+        "publication_year": 2026,
+        "publication_type": "Journal Paper",
+        "authors": [
+          {
+            "first_name": "Keqi",
+            "last_name": "Han",
+            "author_order": 0
+          }
+        ],
+        "journal": {
+          "title": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "publication_datas": {
+          "Pages": "",
+          "Volume/Issue": "",
+          "Journal name": "Under review - (NeurIPS 2027)",
+          "URL": "https://arxiv.org/abs/2605.09366"
+        }
+      }
+    ]
   },
   {
     "projectId": 23951,
@@ -297,13 +586,13 @@
         "resourceId": 3328,
         "resourceName": "ACCESS Credits",
         "units": "ACCESS Credits",
-        "allocation": 910365
+        "allocation": 227050
       },
       {
         "resourceId": 3989,
         "resourceName": "CloudBank Research",
         "units": "Dollars",
-        "allocation": 1000
+        "allocation": 4142
       },
       {
         "resourceId": 3197,
@@ -333,7 +622,7 @@
         "resourceId": 3626,
         "resourceName": "NCSA DeltaAI",
         "units": "GPU Hours",
-        "allocation": 4493
+        "allocation": 8675
       }
     ],
     "publications": []
@@ -354,13 +643,13 @@
         "resourceId": 3328,
         "resourceName": "ACCESS Credits",
         "units": "ACCESS Credits",
-        "allocation": -1458288
+        "allocation": -1415422
       },
       {
         "resourceId": 3989,
         "resourceName": "CloudBank Research",
         "units": "Dollars",
-        "allocation": 2800
+        "allocation": 11650
       },
       {
         "resourceId": 2818,
@@ -372,31 +661,31 @@
         "resourceId": 3196,
         "resourceName": "Indiana Jetstream2",
         "units": "SUs",
-        "allocation": 299253
+        "allocation": 585853
       },
       {
         "resourceId": 3197,
         "resourceName": "Indiana Jetstream2 GPU",
         "units": "SUs",
-        "allocation": 417312
+        "allocation": 842620
       },
       {
         "resourceId": 3229,
         "resourceName": "Indiana Jetstream2 Storage",
         "units": "GB",
-        "allocation": 4000
+        "allocation": 5000
       },
       {
         "resourceId": 3827,
         "resourceName": "Purdue Anvil AI",
         "units": "GPU Hours",
-        "allocation": 1000
+        "allocation": 700
       },
       {
         "resourceId": 2899,
         "resourceName": "SDSC Dell Cluster with AMD Rome HDR IB (Expanse)",
         "units": "Core-hours",
-        "allocation": 5049772
+        "allocation": 5139772
       },
       {
         "resourceId": 2814,
@@ -408,7 +697,7 @@
         "resourceId": 2901,
         "resourceName": "SDSC Dell Cluster with NVIDIA V100 GPUs NVLINK and HDR IB (Expanse GPU)",
         "units": "GPU Hours",
-        "allocation": 3095
+        "allocation": 2295
       },
       {
         "resourceId": 2934,
@@ -426,7 +715,7 @@
         "resourceId": 3396,
         "resourceName": "TACC Dell/Intel Sapphire Rapids, Ice Lake, Skylake (Stampede3)",
         "units": "Node Hours",
-        "allocation": 16278
+        "allocation": 22278
       }
     ],
     "publications": []

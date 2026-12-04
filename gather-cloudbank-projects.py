@@ -24,6 +24,7 @@ Usage:
 """
 
 import json
+import re
 import time
 import urllib.request
 import urllib.error
@@ -62,6 +63,23 @@ def fetch_page(page):
             time.sleep(RETRY_WAIT)
 
 
+EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+# Shared cloud cost-calculator links (e.g. cloud.google.com/products/calculator/...)
+# are view-by-link URLs; some IDs also trip GitHub secret scanning. Keep the host
+# so the cloud provider is still identifiable.
+CALC_URL_RE = re.compile(r"https?://([^/\s\"]+)/[^\s\"]*(?:calculator|pricing|estimate)[^\s\"]*", re.I)
+
+
+def redact_emails(project):
+    """Strip emails and shared calculator links that PIs paste into titles/abstracts."""
+    for key in ("requestTitle", "abstract"):
+        if isinstance(project.get(key), str):
+            text = EMAIL_RE.sub("[email redacted]", project[key])
+            text = CALC_URL_RE.sub(r"[cloud calculator link: \1]", text)
+            project[key] = text
+    return project
+
+
 def resource_names(project):
     """Set of resourceName strings attached to a project."""
     return {r.get("resourceName") for r in project.get("resources", [])}
@@ -85,7 +103,7 @@ def main():
             alloc = project.get("allocationType")
             for res_key, res_name in RESOURCES.items():
                 if res_name in names and alloc in ALLOCATION_TYPES[res_key]:
-                    buckets[(res_key, alloc)].append(project)
+                    buckets[(res_key, alloc)].append(redact_emails(project))
 
     ingest(first)
     for page in range(2, total_pages + 1):
