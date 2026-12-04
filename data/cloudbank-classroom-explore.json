@@ -1,5 +1,1358 @@
 [
   {
+    "projectId": 77835,
+    "requestTitle": "CS 159 Foundation of Data Science",
+    "requestNumber": "CIS262758",
+    "fos": "Computer Science",
+    "abstract": "Foundations of Data Science combines an introductory look into the fundamental skills and concepts of data analysis and inferential statistics with hands-on experience in analyzing datasets by using Python code snippets that will be provided within the browser. Students will learn how powerful these simple looking snippets of Python code can be. Students will get a handle on how data can be presented and analyzed on a smaller scale using some Excel formulas and Access queries. Students will be provided with data from various sources and learn how to analyze, arrive at a conclusion, report, and make predictions as needed. Aside from using Excel and Access, students will use ACCESS resources to learn these concepts in a Python-based Data Science environment.",
+    "pi": "Gorfu, Kaleab",
+    "piInstitution": "West Los Angeles College",
+    "allocationType": "Explore",
+    "beginDate": "2026-12-02",
+    "endDate": "2027-12-01",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 20
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 77833,
+    "requestTitle": "CSE 3340: Introduction to Human-Computer Interaction",
+    "requestNumber": "CIS262754",
+    "fos": "Computer Science",
+    "abstract": "Our university, The University of Texas at Arlington, requests access to the CloudBank Classroom resource to support CSE 3340: Introduction to Human-Computer Interaction - Spring 2027. This course is designed to bridge computer science, cognitive science, ethnography, and anthropology to provide a profound understanding of user experience, while concurrently fostering frontend development skills in software, hardware, and wireless communication for the crafting of state-of-the-art user interfaces. We expect approximately 60 undergraduate students. Students will utilize this environment for interactive assignments that involve user-facing systems, significantly enhancing their practical skills.",
+    "pi": "Stephenson, Sophie",
+    "piInstitution": "University of Texas at Arlington",
+    "allocationType": "Explore",
+    "beginDate": "2026-12-02",
+    "endDate": "2027-12-01",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 200000
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 60
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 77661,
+    "requestTitle": "CSCI 190: Introduction to Data Science",
+    "requestNumber": "SEE260029",
+    "fos": "Science and Engineering Education",
+    "abstract": "CSCI 190: Introduction to Data Science is a four-unit undergraduate course offered by the Mathematics and Computer Science Division at Fullerton College, beginning in Fall 2027. The course introduces students to the foundations of data science, including data collection, data wrangling, exploratory data analysis, data visualization, statistical inference, regression, prediction, classification, and interpretation of statistical models. Students work with real-world datasets from various disciplines to develop practical programming, statistical reasoning, and problem-solving skills using R/RStudio and Python.\r\n\r\nThroughout the semester, students learn to import, clean, organize, analyze, and visualize data using statistical programming tools. They apply statistical methods, including sampling, bootstrapping, confidence intervals, hypothesis testing, linear regression, and logistic regression, to investigate research questions and interpret results. The course emphasizes reproducible computational workflows, ethical data practices, and effective communication of findings through programming assignments, reports, and a final data science project.\r\n\r\nWe will be leveraging CloudBank Classroom JupyterHubs to provide students with a centralized, browser-based computational environment for hands-on data science instruction. These resources will support interactive programming exercises, data analysis, statistical modeling, visualization, and reproducible reporting using R and Python. Access to this shared computational environment will help students complete coursework without relying exclusively on locally installed software or personal computing resources.",
+    "pi": "Rodriguez, Luciano",
+    "piInstitution": "Fullerton College",
+    "allocationType": "Explore",
+    "beginDate": "2026-11-23",
+    "endDate": "2027-11-22",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 25
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 77587,
+    "requestTitle": "COMSC 028:   Foundations of Data Science",
+    "requestNumber": "CIS262656",
+    "fos": "Computer Science",
+    "abstract": "This course introduces students to the field of Data Science through computational and inferential thinking. Given data arising from some real-world problem, students will learn the fundamental skills in computer programming and statistical inference needed to analyze that data so as to understand and solve that problem. The course also addresses social issues surrounding data analysis, such as privacy, security, and design. CloudBank Classroom Jupyterhubs are used by students to learn these concepts.",
+    "pi": "Jensen, Kathy",
+    "piInstitution": "Evergreen Valley College",
+    "allocationType": "Explore",
+    "beginDate": "2026-11-20",
+    "endDate": "2027-11-19",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 70
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 77586,
+    "requestTitle": "Cloud-hosted computing for FW552, Wildlife Data Analysis",
+    "requestNumber": "MTH260196",
+    "fos": "Statistics and Probability",
+    "abstract": "FW 552 is a three-credit graduate-level course in the Department of Fish, Wildlife, and Conservation Biology at Colorado State University. This course covers survey sampling theory and applications to equip students to design and interpret fish and wildlife research projects. Students learn to identify and implement sampling designs appropriate to particular research questions, evaluate statistical estimators, and estimate population parameters using the R statistical programming language. The online asynchronous section enrolls mainly working professionals in a coursework-based master\u2019s program. These students come from a variety of backgrounds, often with little or no coding experience, and typically use a range of operating system versions and hardware. As a result, configuring software locally takes time away from the course\u2019s main objectives. \r\n\r\nTo address these challenges, this project will combine two NSF ACCESS-supported resources. CloudBank cloud resources will host web-based RStudio instances containing a fixed set of R packages and the course\u2019s pre-constructed R Markdown documents, ensuring consistency of R and packages for all participants regardless of machine age or operating system. ACCESS credits will fund persistent storage for the course data (simulated and empirical datasets under 1 GB), so students do not need to download or manage data. All materials will be under version control, so the environment can be rebuilt each term and adapted for related courses. Expected use is modest and appropriate for the Explore level request, and usage data from the first term will inform the size of any later requests.",
+    "pi": "Pearce, Trent",
+    "piInstitution": "Colorado State University",
+    "allocationType": "Explore",
+    "beginDate": "2026-11-20",
+    "endDate": "2027-11-19",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 200000
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 30
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 77582,
+    "requestTitle": "CSE434/534 Generative AI Final Project Explore",
+    "requestNumber": "CIS262592",
+    "fos": "Computer Science",
+    "abstract": "Generative AI Final Project Explore is an exploring project for Miami University Computer Science Department CSE434/534 course final projects hosting. As an instructor, I would like to test the deployment process first with open-sourced large language model, AI agent, harness components, RAG, memory, vector database as a reference for my students' GenAI projects. This project will be an essential project that make sure every components are working expected.",
+    "pi": "Zheng, Weibing",
+    "piInstitution": "Miami University",
+    "allocationType": "Explore",
+    "beginDate": "2026-11-20",
+    "endDate": "2027-11-19",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 200000
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 35
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 77462,
+    "requestTitle": "Math 239",
+    "requestNumber": "MTH260189",
+    "fos": "Statistics and Probability",
+    "abstract": "College Catalog Course Description: MATH239 explores key areas of data science including question formulation, data collection and \r\ncleaning, exploratory analysis and visualization, statistical inference, predictive modeling, regression, classification and clustering, and applications of decision analytics to prepare students to understand real world problems and make optimal decisions. We are using Cloudbank Classroom JupyterHubs to enable students to learn.",
+    "pi": "Shvetsov, Vitaly",
+    "piInstitution": "Los Angeles Valley College",
+    "allocationType": "Explore",
+    "beginDate": "2026-11-17",
+    "endDate": "2027-11-16",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 80
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 77083,
+    "requestTitle": "AI Infrastructure and Security Operations Pilot",
+    "requestNumber": "CIS262417",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "This project will evaluate the use of ACCESS computing resources for cybersecurity and network administration education at Green River College. A small group of instructors will deploy and manage open-source large language models (LLMs), experiment with Model Context Protocol (MCP) integrations, evaluate AI security controls, and perform limited model fine-tuning. The results will be used to determine the feasibility of creating future classroom activities and courses focused on AI infrastructure administration and security operations.",
+    "pi": "Goad, Edrick",
+    "piInstitution": "Green River College",
+    "allocationType": "Explore",
+    "beginDate": "2026-11-03",
+    "endDate": "2027-11-02",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 200000
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 5
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76912,
+    "requestTitle": "Spring 2027 Computational Chemistry Class at NMSU",
+    "requestNumber": "CHE260228",
+    "fos": "Physical Chemistry",
+    "abstract": "This project will support a Spring 2027 computational chemistry course at New Mexico State University for 10\u201315 advanced undergraduate and graduate students. Three modules will connect practical computing skills, quantum chemistry concepts, and calculations of molecular structures and properties. Students will learn Linux and Python, analyze chemical data, visualize results, and document calculations so others can reproduce their work.\r\n\r\nACCESS resources will provide a shared teaching environment and experience with remote and high-performance computing. Students will learn how their laptops connect to remote systems, where programs execute, and how files move between computers. Guided exercises will progress from Python notebooks to scheduled quantum chemistry calculations, including geometry optimization, conformer comparisons, and vibrational analysis.\r\n\r\nThe course will emphasize scientific judgment alongside technical skills: checking convergence, interpreting results, identifying limitations, and communicating conclusions. A final project will bring together computational methods, data analysis, and a reproducible workflow.",
+    "pi": "Talipov, Marat",
+    "piInstitution": "New Mexico State University",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-26",
+    "endDate": "2027-10-25",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 200000
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 15
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76867,
+    "requestTitle": "iVirus Workshop",
+    "requestNumber": "BIO260602",
+    "fos": "Other Biological Sciences",
+    "abstract": "This project will be used to train virology students how to use HPC resources on ACCESS as part of a Cybertraining grant from NSF. The iVirus Cyberinfrastructure (CI) Training Initiative will develop six modular, self-paced, online training resources to enable effective use and development of scalable pipelines in NSF-supported CI ecosystems. The training modules will be designed around the principles of Findable, Accessible, Interoperable, and Reusable (FAIR) software, emphasizing interactive learning, reproducibility, evolvability, and sustainable design. The modules will be open-source, portable across CI platforms, and designed to meet the diverse needs of researchers and developers working in viral ecology. Training content will be developed through a unified pipeline that includes (1) interactive instructional design, (2) modular training components, (3) expert input and curated test datasets, and (4) community engagement and dissemination. A key feature of this project is the integration of hands-on viral genomics (viromics) CI training into the annual Ohio State University Viromics Workshop, where materials will be piloted and refined through participant feedback. Together, these resources will help close the skills and knowledge gaps in viral ecology CI training, enabling a broad range of researchers and developers to accelerate discovery and innovation using NSF-supported computational resources.",
+    "pi": "Hurwitz, Bonnie",
+    "piInstitution": "North Carolina State University",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-23",
+    "endDate": "2027-10-22",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 0
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 35
+      },
+      {
+        "resourceId": 3097,
+        "resourceName": "Purdue Anvil CPU",
+        "units": "SUs",
+        "allocation": 200000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76744,
+    "requestTitle": "Math 118 - Foundations in Data Science",
+    "requestNumber": "SEE260025",
+    "fos": "Science and Engineering Education",
+    "abstract": "**Project Abstract: Math 118 \u2013 Foundations in Data Science**\r\n\r\nThis project will support instruction in Math 118, Foundations in Data Science, at Laney College, a public community college in Oakland, California. Adapted from UC Berkeley\u2019s Data 8 curriculum, the course teaches students to use Python to investigate real-world questions through data analysis, visualization, statistical simulation, and inference. Students complete Jupyter notebook assignments that include exploring datasets, constructing bootstrap confidence intervals, conducting hypothesis tests, and analyzing relationships through regression.\r\n\r\nThe requested allocation will provide cloud computing resources for the course\u2019s shared JupyterHub environment through CloudBank and the associated hosting service. Required resources include CPU-based computing capacity and memory for concurrent student notebook sessions, persistent storage for student work and course materials, and network access for distributing assignments and retrieving datasets. These introductory workloads do not require GPUs or specialized high-performance computing hardware.\r\n\r\nA centrally managed environment will allow students to participate through a web browser without installing and configuring scientific Python software on their own computers. The project\u2019s purpose is educational: to provide reliable, equitable access to the computational tools students need to learn introductory data science and complete course assignments.",
+    "pi": "Smith, Derrick",
+    "piInstitution": "Laney College",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-19",
+    "endDate": "2027-10-18",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 20
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76645,
+    "requestTitle": "STAT 8: Data Science for Everyone",
+    "requestNumber": "MTH260161",
+    "fos": "Applied Mathematics",
+    "abstract": "This course is an introduction to the key principles and techniques used in data science with an emphasis on descriptive and inferential statistical thinking using a computer programming language. Topics include preparing, cleaning, and analyzing existing real-world datasets visually, numerically, and algorithmically from multiple fields of study to make data-driven decisions. Additional topics include ethical considerations in data use, predictive modeling, and an introduction to machine learning.",
+    "pi": "Gonzalez, Diana",
+    "piInstitution": "Long Beach City College",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-15",
+    "endDate": "2027-10-14",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 80
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76644,
+    "requestTitle": "IECC FA26 CIS 11300 Introduction to Computer Science",
+    "requestNumber": "CIS262235",
+    "fos": "Computer Science",
+    "abstract": "Project Overview\r\nThis project supports an asynchronous online Introduction to Computer Science course (CIS 1130) at Wabash Valley College, part of Illinois Eastern Community Colleges, a rural community college district in southeastern Illinois. The course teaches introductory programming in Java to approximately [25] students over a 10-week term (October 15 to December 17, 2026), with the goal of offering it in future terms as well.\r\n\r\nGoals\r\nMany of our students are first-generation or working adults who use personal laptops, Chromebooks, or shared computers that cannot reliably run a full Java development environment. Installing and configuring the JDK and an IDE is a common early barrier that causes students to fall behind or withdraw before they write their first program. The goal of this project is to provide every student with a consistent, browser-based Java programming environment so they can focus on learning core concepts (variables, control structures, methods, arrays, objects, inheritance, exceptions, and file I/O) rather than troubleshooting local installations. A shared environment also lets the instructor publish interactive notebooks that pair explanations with runnable code, distribute starter code, and see the same environment students use when helping them debug.\r\n\r\nPlanned Use of ACCESS Resources\r\nI plan to use a Jetstream2 CPU instance to host a JupyterHub server for the class. Each student will log in through a web browser to a personal JupyterLab environment with a Java kernel, where they will complete weekly demos, homework, and projects. Workloads are small, interactive, single-threaded programs typical of a CS1 course, so per-user resource needs are modest (about 1 to 2 GB of RAM and a fraction of a CPU core per active user). Usage will be heaviest on evenings and weekends ahead of Sunday deadlines. I expect a single [m3.medium] instance with an attached storage volume for student home directories to be sufficient, running for the length of the term, which is roughly [8 cores \u00d7 24 hours \u00d7 70 days \u2248 13,500 SUs]. I may shelve the instance between terms to conserve allocation. No student grades or other protected records will be stored on the server; grading remains in the college\u2019s Canvas LMS.\r\n\r\nSoftware Packages\r\nJupyterHub (The Littlest JupyterHub or a Docker-based deployment) and JupyterLab\r\nOpenJDK 21 (LTS)\r\nA Java Jupyter kernel (IJava or its maintained fork, JJava)\r\nGit for distributing course materials (with nbgitpuller)\r\nOptional: code-server via jupyter-server-proxy for a VS Code style editor, and nbgrader for assignment distribution and collection\r\nAn authenticator such as OAuth (GitHub or Google) or the JupyterHub Native Authenticator for student accounts\r\n\r\nI would welcome guidance on recommended instance sizing, authentication options that work well for classroom use, and any existing Jetstream2 JupyterHub images or deployment templates.",
+    "pi": "Wilson, Zachary",
+    "piInstitution": "Ivy Tech",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-15",
+    "endDate": "2027-10-14",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 200000
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 20
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76518,
+    "requestTitle": "DS1027762: Introduction to Data Science",
+    "requestNumber": "OTH260014",
+    "fos": "Other",
+    "abstract": "This course is an Introduction to the foundations of data science from three perspectives: inferential thinking, computational thinking, and real-world relevance. The course teaches critical concepts and skills in computer programming and statistical inference in conjunction with hands-on analysis of real-world datasets, as well as social issues surrounding data analysis such as privacy and design. (A, CSU, UC)\r\n\r\nProgramming Language: Python",
+    "pi": "Green, JoEllen ",
+    "piInstitution": "Fresno City College",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-09",
+    "endDate": "2027-10-08",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 20
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76517,
+    "requestTitle": "Developing Multi-Modal Quantum Computing Infrastructure for CloudBank Classroom",
+    "requestNumber": "CIS262176",
+    "fos": "Computer Science",
+    "abstract": "This project aims to develop and test a low-barrier environment for teaching quantum computing using multiple types of real quantum computers through the CloudBank Classroom platform. In collaboration with the CloudBank team at UC Berkeley, we plan to extend the existing CloudBank Classroom environment to provide students and educators with simple, consistent access to quantum computing resources through JupyterHub.\r\n\r\nThe project will leverage AWS Braket, an existing CloudBank cloud provider, to develop and test the infrastructure required to access quantum computers with different underlying technologies through a common educational environment. Our initial focus will include trapped-ion systems from IonQ, superconducting systems from IQM, and neutral-atom systems from QuEra. Providing access to multiple modalities will allow students to experiment with quantum computing technologies that have different architectures and characteristics without requiring them to learn the infrastructure and account-management details associated with each provider independently.\r\n\r\nACCESS resources will primarily be used for development, integration, testing, and benchmarking of the JupyterHub-based environment. A key goal is to develop appropriate cost-control mechanisms, resource limits, and workflows that will allow quantum computing exercises to be used safely and predictably in instructional settings. We will also develop mechanisms that make it straightforward for instructors and students to switch between quantum computing modalities while maintaining a consistent user experience.\r\n\r\nThe software environment will likely incorporate the AWS Braket SDK, Qiskit, and Bloqade, along with JupyterHub and associated Python-based scientific computing tools. The resulting infrastructure is intended to support the broader CloudBank Classroom effort to make hands-on quantum computing education accessible to students and instructors nationally, including institutions that may not otherwise have direct access to quantum computing hardware or the expertise required to manage multiple commercial quantum computing platforms.",
+    "pi": "Marcais, Thomas",
+    "piInstitution": "Washington and Lee University",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-09",
+    "endDate": "2027-10-08",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 200000
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 20
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76494,
+    "requestTitle": "Pasadena City College Computing and Data Science",
+    "requestNumber": "CIS262175",
+    "fos": "Computer Science",
+    "abstract": "This project supports undergraduate and dual enrollment students enrolled in computer science, data science, artificial intelligence and machine learning courses at Pasadena City College.",
+    "pi": "Shaw, Erin",
+    "piInstitution": "Pasadena City College",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-08",
+    "endDate": "2027-10-07",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 200
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76491,
+    "requestTitle": "Data 111",
+    "requestNumber": "SEE260027",
+    "fos": "Science and Engineering Education",
+    "abstract": "DATA 111 - Introduction to Programming and Computational Thinking for Data Science:\r\n\r\nIntertwines three perspectives: inferential thinking, computational thinking, and real-world relevance. Explore real data to understand relationships and patterns while learning critical skills in computer programming and basic statistical inference.",
+    "pi": "Chang, Emily",
+    "piInstitution": "California State Polytechnic University, Humboldt",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-08",
+    "endDate": "2027-10-07",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 12
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76459,
+    "requestTitle": "Data Science For All",
+    "requestNumber": "MTH260151",
+    "fos": "Other Mathematics",
+    "abstract": "This course is designed for students from any major, provides high-level understanding of how data, statistics, and inference are inter-related. Introduces the core concepts of data science, including statistical inference and computational thinking. Teaches critical concepts and skills in computer programming and statistical inference while working with real data, such as economic data, geographic data, and social networks. Prepares students to make more data-driven decisions, gaining experience with machine learning and with the practical application of statistical concepts like hypothesis testing, confidence intervals via bootstrapping, regression, inference for regression, and predictive modeling while considering the social issues surrounding data privacy and data ownership.  This course is transferable to both UC and CSU.",
+    "pi": "Kolathu Parambil, Sudha",
+    "piInstitution": "Sierra College",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-07",
+    "endDate": "2027-10-06",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 30
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76458,
+    "requestTitle": "MATH 137 - Statistics for Data Science",
+    "requestNumber": "MTH260149",
+    "fos": "Applied Mathematics",
+    "abstract": "This course adopted from UC Berkeley's Data 8 project is part of our Data Science program and uses Cloudbank.",
+    "pi": "Mirzayan, Simon",
+    "piInstitution": "Glendale Community College",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-07",
+    "endDate": "2027-10-06",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 40
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76360,
+    "requestTitle": "Math 15: Foundations of Data Science",
+    "requestNumber": "SEE260024",
+    "fos": "Science and Engineering Education",
+    "abstract": "This project supports students enrolled in Math 15: Foundations of Data Science. Math 15 is an introductory data science course intended for students who are interested in pursuing a career or further studies in data science. The curriculum covers foundational computer science and programming concepts and incorporates hands-on data science through Jupyter Notebooks. There are no prerequisites to clear, so students can take the course even if they have never taken statistics or Python programming before. This course is based largely on UC Berkeley's Data 8 program. Math 15 relies on Jupyter Notebooks and Python for homework assignments, labs, and projects, and the JupyterHub to keep it all together. The JupyterHub access makes the Notebooks more accessible to the non-programmers; they can simply click the link for the Notebook and it launches from Canvas without the need for downloading applications like Anaconda. The Jupyter environment will give students the opportunity to learn about data science and practice techniques for analyzing data directly in the Notebooks. \r\n\r\nA couple of instructors from Math 20: Discrete Structures and Math 3B: Calculus II would also like to utilize the JupyterHub and Jupyter Notebooks in their courses. These instructors would create Jupyter Notebooks for in-class exploration of algorithms and calculus concepts like convergence. Students often understand challenging concepts like convergence better if they can see and experience them; the Notebooks will give them the opportunity to study, create, and modify algorithms for many discrete math and calculus concepts.",
+    "pi": "Purdum, Kristen",
+    "piInstitution": "Mission College",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-05",
+    "endDate": "2027-10-04",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 70
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76309,
+    "requestTitle": "CS 8 Foundations of Data Science",
+    "requestNumber": "CIS262092",
+    "fos": "Computer Science",
+    "abstract": "CS 8 is based on an undergraduate course at UC Berkeley called Foundations of Data Science (Data 8). At SRJC, CS8 is part of the core curriculum of the SRJC Data Science program. The course is designed as an introduction to programming and statistics for students from many different majors. It teaches practical techniques that apply across many disciplines, and also serves as the technical foundation for more advanced courses in data science, statistics, and computer science.\r\n\r\nIn this course, students will study the Foundations of Data Science from three perspectives: inferential thinking, computational thinking, and real-world relevance. Given data arising from some real-world phenomenon, how does one analyze that data so as to understand that phenomenon? The course teaches critical concepts and skills in computer programming and statistical inference, in conjunction with hands-on analysis of real-world datasets, including economic data, document collections, geographical data, and social networks. It delves into social issues surrounding data analysis such as privacy and design.\r\n\r\nNo prior programming experience is necessary, but many of the programming techniques covered in this course do not appear in a typical introduction to programming. The programming content of this course focuses on manipulating data tables, rather than building software applications. Therefore, students who take the course after taking other programming courses often learn a new approach to programming that they haven't encountered before.\r\n\r\nNo prior statistics experience is necessary, but many of the statistical inference techniques covered in this course do not appear in an undergraduate statistics curriculum. The techniques in this course rely heavily on sampling and simulation, and they require computers to carry them out. Therefore, students who have taken statistics courses before often learn new methods to complement what they already know.\r\n\r\nData science is more than just a combination of programming and statistics. Effective data science requires understanding problem domains and correctly interpreting domain-specific approaches. The examples in this course are largely drawn from real-world data sets, and one of the main goals of this course is to develop the ability to apply analysis and prediction techniques to real-world scenarios.",
+    "pi": "Wong, Pamela",
+    "piInstitution": "Santa Rosa Junior College",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-02",
+    "endDate": "2027-10-01",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 35
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76307,
+    "requestTitle": "Math 229: Introduction to Data Science",
+    "requestNumber": "MTH260146",
+    "fos": "Applied Mathematics",
+    "abstract": "A data science course to empower students by developing their understanding of mathematics, statistics, and computing.",
+    "pi": "Smith, Regis",
+    "piInstitution": "East Los Angeles College",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-02",
+    "endDate": "2027-10-01",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 40
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76305,
+    "requestTitle": "COMPSCI-10 Intro to Data Science",
+    "requestNumber": "SEE260023",
+    "fos": "Science and Engineering Education",
+    "abstract": "Introduction to data science for students with little to no experience in the subject. Topics include foundational programming concepts, problem-solving strategies and code design, and data science concepts such as table operations, exploratory data analysis, and basic probability.\r\n\r\n\r\nStudents explore the data science lifecycle, including question formulation, data collection and cleaning, exploratory data analysis and visualization, statistical inference and prediction, and decision-making. The course focus is on transforming and analyzing data; machine learning methods, including regression, classification, and clustering; principles behind data visualizations; concepts of measurement error and prediction; and techniques for scalable data processing.",
+    "pi": "Solis, Sharon",
+    "piInstitution": "Chaffey College",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-02",
+    "endDate": "2027-10-01",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 11
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76304,
+    "requestTitle": "Research Resources for BIO440 at Marian University",
+    "requestNumber": "MED260086",
+    "fos": "Health Sciences",
+    "abstract": "This proposal will provide high-performance access to a small bioinformatics class (BIO-440) at Marian University during the Spring 2027 semester. The intended use-case for these resources include i) training students throughout the semester on the download, installation, and running of various publicly available bioinformatic tools during the first half of the semester; ii) development of custom scripts for data analysis (e.g. SLURM scripts, bash and Python coding as needed for post-processing of output files) during the mid semester; and iii) use as a project space to design and implement pipelines to analyze data of their choosing during the latter part of the semester. Part iii will comprise a series of independent research projects, which (at minimum) will be presented at the university research symposium at the end of the semester, with any projects that show particular promise being selected for further workshopping and consideration for dissemination to a wider audience. To achieve this, we will use many of the pre-installed modules available on ACCESS resources (e.g. BLAST, BUSCO, and others), as well as commonly used tools from the literature.",
+    "pi": "Foley, Saoirse",
+    "piInstitution": "Marian University",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-02",
+    "endDate": "2027-10-01",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 200000
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 18
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76303,
+    "requestTitle": "CSIT 128",
+    "requestNumber": "CIS262045",
+    "fos": "Computer Science",
+    "abstract": "CSIT128 is based on Data8. Data 8 is based on an undergraduate course at UC Berkeley called Foundations of Data Science. Over 1,000 students take this course each semester. The course is designed as an introduction to programming and statistics for students from many different majors. It teaches practical techniques that apply across many disciplines, and also serves as the technical foundation for more advanced courses in data science, statistics, and computer science.\r\n\r\nNo prior programming experience is necessary, but many of the programming techniques covered in this course do not appear in a typical introduction to programming. The programming content of this course focuses on manipulating data tables, rather than building software applications. Therefore, students who take the course after taking other programming courses often learn a new approach to programming that they haven't encountered before.\r\n\r\nNo prior statistics experience is necessary, but many of the statistical inference techniques covered in this course do not appear in an undergraduate statistics curriculum. The techniques in this course rely heavily on sampling and simulation, and they require computers to carry them out. Therefore, students who have taken statistics courses before often learn new methods to complement what they already know.\r\n\r\nData science is more than just a combination of programming and statistics. Effective data science requires understanding problem domains and correctly interpreting domain-specific approaches. The examples in this course are largely drawn from real-world data sets, and one of the main goals of this course is to develop the ability to apply analysis and prediction techniques to real-world scenarios.",
+    "pi": "Chen, Peter",
+    "piInstitution": "Palomar College",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-02",
+    "endDate": "2027-10-01",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 26
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76279,
+    "requestTitle": "MTH 228 - Introduction to Data Science",
+    "requestNumber": "MTH260142",
+    "fos": "Statistics and Probability",
+    "abstract": "This course will introduce students to the foundations of data science from three perspectives: inferential thinking, computational thinking, and real-world relevance. The course will teach critical concepts and skills in computer programming and statistical inference in conjunction with hands-on analysis of real-world datasets, including socially meaningful issues, as well as issues surrounding data analysis such as privacy and design. Topics include measurement, histograms, box plots, scatter plots, contingency tables, descriptive statistics, ANOVA, regression, model predictions, sum of squares, t-test, p-value, F, R-Squared, randomization, permutation test, bootstrapping.",
+    "pi": "Edington, Jason",
+    "piInstitution": "Mendocino College",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-02",
+    "endDate": "2027-10-01",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 15
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 76216,
+    "requestTitle": "DATA1200-Data Science with Python",
+    "requestNumber": "CIS262082",
+    "fos": "Computer Science",
+    "abstract": "This course introduces data science topics, including inferential and computational thinking using Python. Topics include table operations, functions, control structures, visualization, sampling, and inference.",
+    "pi": "Alkhamaiseh, koloud",
+    "piInstitution": "Michigan Technological University",
+    "allocationType": "Explore",
+    "beginDate": "2026-10-01",
+    "endDate": "2027-09-30",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 40
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 75891,
+    "requestTitle": "Cloudbank Classroom for Chaminade University of Honolulu",
+    "requestNumber": "BIO260533",
+    "fos": "Environmental Biology",
+    "abstract": "Project Goal: This project aims to lower the barrier to entry for computational and statistical training among undergraduate students at Chaminade University of Honolulu (CUH). As the research computing facilitator supporting CUH's cyberinfrastructure initiatives, I will work with faculty across our colleges to integrate Jupyter Notebooks and RStudio directly into coursework, replacing ad hoc local-install workflows with a consistent, cloud-based environment that works identically for every student regardless of their personal hardware.\r\n\r\nCourses and Use Cases:\r\nThe allocation will support classroom instruction in the College of Natural Sciences and Mathematics (specifically for biostatistics, systems biology, advanced marine environmental science, and ecology) and the College of Business, Innovation, and Technology (data science, machine learning, and computer science courses). There is potential to expand support to sociology and behavioral science classes as well. \r\n\r\nResource Use:\r\nWe plan to use CloudBank-supported classroom environments (JupyterHub and RStudio Server) to provision consistent, pre-configured computing environments for each course section, sized to typical classroom workloads (interactive notebooks, small-to-medium datasets, standard ML training jobs).",
+    "pi": "Dela Cruz, Victoria",
+    "piInstitution": "Chaminade University",
+    "allocationType": "Explore",
+    "beginDate": "2026-09-18",
+    "endDate": "2027-09-17",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 25
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 75890,
+    "requestTitle": "CS5 Undergraduate machine learning class with JupyterHub",
+    "requestNumber": "CIS261913",
+    "fos": "Applied Computer Science",
+    "abstract": "This is not for a research project.\r\nThe purpose is for using JupyterHub where students can submit their machine learning homework assignments.\r\nThe course will be taught in Python covering introductory machine learning concepts.\r\nWe will need scikit-learn, pytorch, opencv, huggingface available on the environment.\r\nMy goal is to establish a stable, no-costs environment for my students and for my college.",
+    "pi": "Kwok, Jack",
+    "piInstitution": "Las Positas College",
+    "allocationType": "Explore",
+    "beginDate": "2026-09-18",
+    "endDate": "2027-09-17",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 30
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 75653,
+    "requestTitle": "Intro to data science Jupyter Hub for community college",
+    "requestNumber": "MTH260115",
+    "fos": "Statistics and Probability",
+    "abstract": "We will introduce community college students, educators and classified professionals to data science and computing through modules hosted on the Jupyter Hub. We will use both Python and R code.",
+    "pi": "Bauman, Lara",
+    "piInstitution": "Chabot College",
+    "allocationType": "Explore",
+    "beginDate": "2026-09-10",
+    "endDate": "2027-09-09",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 40
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 75613,
+    "requestTitle": "CS575: Machine Learning Systems",
+    "requestNumber": "CIS261765",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "CS 575: Machine Learning Systems is a project-based course that prepares senior udner graduate and masters students to design, deploy, evaluate, and reason about real-world machine learning systems. Students work with end-to-end ML workflows spanning data preparation, ML pipeline design, model selection and evaluation, deep learning, embeddings, transformers, retrieval-augmented generation (RAG), and deployment considerations.\r\n\r\nThe Instructional Cluster will provide students with a shared, managed computing environment for hands-on coursework, laboratory exercises, and the semester-long team project. Students will use JupyterHub to develop and execute Python-based ML workflows, deploy and integrate existing open-source ML models, and gain practical experience with the computational resources required for modern machine learning systems.\r\n\r\nACCESS resources will be used primarily for:\r\n\r\n* Running Jupyter notebooks for homework, laboratory exercises, and project milestones.\r\n* Developing, testing, and evaluating end-to-end ML pipelines.\r\n* Deploying and integrating existing machine learning and deep learning models into ML systems.\r\n* Experimenting with Hugging Face models and transformer-based NLP and multimodal systems.\r\n* Working with embeddings, semantic retrieval, and retrieval-augmented generation (RAG).\r\n* Using CPU- and GPU-accelerated computing for ML system workloads and model inference (usually 1-2 GB will be good enough).\r\n* Evaluating system performance, scalability, resource requirements, and cost as part of ML system design.\r\n* Providing students with equitable access to shared computational resources without requiring each student to have a high-performance local computer.\r\n\r\nThe primary software environment will include  Python, Jupyter Notebook/JupyterLab, PyTorch, Hugging Face Transformers and related Hugging Face libraries, along with commonly used Python packages for machine learning, data processing, visualization, and model evaluation. Specific packages and model requirements may vary by laboratory and project.\r\n\r\nThe course emphasizes responsible and efficient use of shared computing resources. Students will be encouraged to request only the CPU, memory, storage, and GPU resources necessary for each workload and to optimize computational workloads when possible.\r\n\r\nThe cluster will therefore serve as the primary instructional environment for computational ML systems experimentation, pipeline development, model deployment and inference, and evaluation. It will allow students to develop practical skills in modern machine learning systems using infrastructure representative of larger-scale AI/ML environments.\r\n\r\nThank you so much for considering our application.",
+    "pi": "Pourebadi, Mary",
+    "piInstitution": "California State University-San Marcos",
+    "allocationType": "Explore",
+    "beginDate": "2026-09-09",
+    "endDate": "2027-09-08",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 32
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 75604,
+    "requestTitle": "CS 8A Introduction to Data Science",
+    "requestNumber": "CIS261796",
+    "fos": "Computer Science",
+    "abstract": "Our courses provide students with a solid foundation in data literacy and statistics, to enrich them as citizens and/or prepare them for additional study in Data Science and Machine Learning. We will use ACCESS resources to take advantage of the Introduction to Data Science curriculum and infrastructure provided by UC Berkeley's College of Computing, Data Science and Society. Specifically, we will need access to the Otter Grader system to process student Jupyter notebook submissions.",
+    "pi": "Reed, Eric",
+    "piInstitution": "Foothill College",
+    "allocationType": "Explore",
+    "beginDate": "2026-09-09",
+    "endDate": "2027-09-08",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 300
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 75419,
+    "requestTitle": "Rhode Island College CS Computer Vision/ Analysis of Algorithms",
+    "requestNumber": "CIS261609",
+    "fos": "Computer Science",
+    "abstract": "My project will use NSF ACCESS computational resources to support hands-on learning in two upper-level computer science courses: Computer Vision and Analysis of Algorithms. The primary goal is to give students experience working with computational problems at a scale that is difficult to support using personal laptops or standard campus computing resources.\r\n\r\nFor the Computer Vision course, students will use ACCESS resources to train, evaluate, and compare machine learning and deep learning models for image classification, object detection, image segmentation, feature extraction, and related computer vision tasks. Access to GPU-enabled systems will allow students to work with realistic image datasets and explore how model architecture, hyperparameters, data size, and hardware affect training time and performance. Students will also gain experience with computational workflows similar to those used in modern AI and scientific computing environments.\r\n\r\nFor the Analysis of Algorithms course, ACCESS resources will be used for empirical analysis of algorithm performance and scalability. Students will implement and benchmark algorithms involving sorting, searching, graphs, shortest paths, spanning trees, dynamic programming, and other computationally intensive problems. Larger compute resources will allow students to evaluate theoretical complexity against observed runtime and memory behavior using substantially larger input sizes. Where appropriate, students will also explore parallel execution and the effects of increasing computational resources on algorithm performance.\r\n\r\nThe resources will primarily be accessed through Python-based environments, Jupyter notebooks, and batch computing workflows. Expected software packages include Python, NumPy, SciPy, Pandas, Matplotlib, scikit-learn, OpenCV, NetworkX, PyTorch and/or TensorFlow, along with standard compilers and development tools such as GCC/G++, Git, CUDA, and common Python package-management tools. GPU resources are particularly important for the computer vision component, while CPU and memory resources will support large-scale algorithm experiments.\r\n\r\nOverall, ACCESS will allow students to move beyond small classroom demonstrations and gain practical experience with high-performance computing, GPU acceleration, scalable experimentation, and computational research workflows. An additional educational objective is to introduce students to NSF-supported cyberinfrastructure and help prepare them to use national computing resources in future research, graduate study, and computationally intensive careers.",
+    "pi": "Kekulandara, Madhukara",
+    "piInstitution": "Rhode Island College",
+    "allocationType": "Explore",
+    "beginDate": "2026-09-01",
+    "endDate": "2027-08-31",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 60
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 75396,
+    "requestTitle": "Basic AI skills development for brain and machine intersection simulation",
+    "requestNumber": "SOC260083",
+    "fos": "Psychology",
+    "abstract": "Teach basics AI strategies for a Carnegie Mellon University class to approximately 15 students.\r\n\r\nThe class is: 85-426/726, Reverse Engineering Brains and Machines. \r\n\r\nTaught by Professor Michael Tarr, Ph.D.\r\nhttps://www.cmu.edu/dietrich/psychology/directory/core-training-faculty/tarr-michael.html\r\n\r\nPartial Course description:\r\nBiological and artificial intelligence emerge from relatively simple computational principles, yet the representations these systems encode are not directly accessible without careful scientific inquiry. This course explores how brains and machines can be reverse engineered to reveal what they represent, how they compute, and why they behave as they do. Using tools such as representational similarity analysis (RSA), we will study the structural and functional alignment between biological and artificial systems and how sensory information becomes neural code. The course treats brains and modern neural networks as complementary objects of study, emphasizing shared principles, key differences, and the limits of interpretability. \r\n\r\nBy examining where these models align with, or fail to match, biological behavior and neural activity, students will gain insight into what it takes to build more brain-like AI. This course prepares students to develop their own studies of internal representations and to critically evaluate claims about brain and machine intelligence.",
+    "pi": "Scott, J. Ray",
+    "piInstitution": "Carnegie Mellon University",
+    "allocationType": "Explore",
+    "beginDate": "2026-09-01",
+    "endDate": "2027-08-31",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 15
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 75268,
+    "requestTitle": "Python-Based Data Science and Computational Mathematics for Undergraduate Teaching",
+    "requestNumber": "MTH260104",
+    "fos": "Applied Mathematics",
+    "abstract": "This project will provide undergraduate students with hands-on experience in Python programming, JupyterLab, data analysis, visualization, numerical methods, and computational mathematical modeling. ACCESS resources will be used to support classroom activities and assignments in applied data science and mathematics courses. Students will work with real-world datasets, perform computational experiments, and develop reproducible Python workflows. The project will use software packages including Python, JupyterLab, NumPy, pandas, Matplotlib, SciPy, and scikit-learn. The goal is to introduce students to modern computational tools and help them develop practical skills in data science, mathematical modeling, and machine learning.",
+    "pi": "Abebe, Almaz",
+    "piInstitution": "Howard University",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-26",
+    "endDate": "2027-08-25",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 25
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 75159,
+    "requestTitle": "Programming and Introductory AI Laboratories for COSC 1315 at El Paso Community College",
+    "requestNumber": "CIS261569",
+    "fos": "Computer Science",
+    "abstract": "This classroom project will integrate ACCESS computational resources into COSC 1315, Introduction to Computer Programming, at El Paso Community College. The project will provide students with a consistent, remotely accessible computing environment for hands-on programming exercises and introductory artificial intelligence activities, including machine learning, computer vision, and large language models.\r\n\r\nStudents will use ACCESS resources to develop, execute, test, and debug programs while studying fundamental programming concepts such as algorithms, control structures, functions, data processing, and problem solving. As the course progresses, selected laboratory activities will introduce students to contemporary AI concepts through small-scale machine learning models, image classification and computer vision exercises, and experimentation with pre-trained language models.\r\n\r\nCPU and GPU computing resources will be used to demonstrate differences between conventional programming workloads and computationally accelerated AI workloads. Students may use browser-accessible environments such as Jupyter notebooks and Open OnDemand so that they can participate without requiring specialized hardware or complex software installation on their personal computers.\r\n\r\nSoftware requirements are expected to include Python, Jupyter, NumPy, pandas, scikit-learn, computer vision libraries such as OpenCV, and selected deep-learning and language-model libraries such as PyTorch and Hugging Face Transformers. The project will emphasize introductory educational workloads rather than large-scale model training. GPU resources will primarily support small neural-network experiments, computer vision exercises, and inference with pre-trained models.\r\n\r\nThe project is intended to provide equitable access to modern computational resources, strengthen students' programming and computational-thinking skills, and introduce community-college students to artificial intelligence and national research cyberinfrastructure early in their academic careers.",
+    "pi": "Pownuk, Andrew",
+    "piInstitution": "El Paso Community College",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-21",
+    "endDate": "2027-08-20",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 200000
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 30
+      },
+      {
+        "resourceId": 2829,
+        "resourceName": "The Science Gateways Community Institute (SGCI)",
+        "units": "[Yes = 1, No = 0]",
+        "allocation": 1
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 75143,
+    "requestTitle": "Spatial Analysis of Biodiversity",
+    "requestNumber": "SEE260018",
+    "fos": "Science and Engineering Education",
+    "abstract": "This graduate-level course at the University of Maine emphasizes reproducible analysis, spatial ecological reasoning, and practical use of environmental predictors such as remote sensing products, climate surfaces, and microclimate data. Students will work with occurrence records, rasters, vector data, biodiversity metrics, species distribution models, landscape connectivity, and spatially explicit uncertainty. All course work will be based on a python-stack and delivered through a JupyterHub/Jupyter Notebook environment.",
+    "pi": "Overcast, Isaac",
+    "piInstitution": "University of Maine",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-21",
+    "endDate": "2027-08-20",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 20
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 75142,
+    "requestTitle": "GPU Resources for a Graduate UIUC Class",
+    "requestNumber": "CIS261589",
+    "fos": "Computer Science",
+    "abstract": "I am requesting GPU access for my class that I will teach at UIUC in the fall 2026 semester. The class number is CS 598: Hardware and Software for AI. The goal of this class is to teach students on advanced optimization techniques (both hardware and software) for AI workloads including LLM, diffusion models, agentic AI, etc.",
+    "pi": "Talati, Nishil",
+    "piInstitution": "University of Illinois Urbana-Champaign",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-21",
+    "endDate": "2027-08-20",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 104126
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 55
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 1000
+      },
+      {
+        "resourceId": 3626,
+        "resourceName": "NCSA DeltaAI",
+        "units": "GPU Hours",
+        "allocation": 219
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 75006,
+    "requestTitle": "AI-Enabled Applied Computing Education Using NAIRR/ACCESS Resources",
+    "requestNumber": "CIS261544",
+    "fos": "Artificial Intelligence and Intelligent Systems",
+    "abstract": "This project will integrate AI, cloud computing, GPU computing, and cybersecurity infrastructure into undergraduate education in the Applied Computing department at Oregon Institute of Technology. The project will support courses including Introduction to Artificial Intelligence, Applied Artificial Intelligence, Secure Software Design, Systems Analysis and Design and Student Projects. The goal is to provide students with hands-on experience using advanced computing resources to move from learning foundational concepts to developing, deploying, and securing AI-enabled applications.\r\n\r\nThe project plans to use complementary NAIRR/ACCESS educational resources, including CloudBank Classroom, Purdue Anvil Notebook, and Jetstream2 GPU. CloudBank Classroom will provide accessible browser-based Jupyter environments for introductory programming, data analysis, and AI activities. Anvil Notebook will support AI/ML and generative-AI coursework through scalable Jupyter environments with GPU capabilities. Most Importantly, Jetstream2 will provide customizable virtual machines and GPU resources for advanced AI, secure software, cybersecurity laboratories, and student projects. These uses align with the capabilities described for the three classroom resources in the NAIRR materials.",
+    "pi": "Nalluri, Manish",
+    "piInstitution": "Oregon Institute of Technology",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-17",
+    "endDate": "2027-08-16",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 56840
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 25
+      },
+      {
+        "resourceId": 3197,
+        "resourceName": "Indiana Jetstream2 GPU",
+        "units": "SUs",
+        "allocation": 140160
+      },
+      {
+        "resourceId": 3229,
+        "resourceName": "Indiana Jetstream2 Storage",
+        "units": "GB",
+        "allocation": 3000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 75003,
+    "requestTitle": "Foundations of Data Science",
+    "requestNumber": "CIS261543",
+    "fos": "Applied Computer Science",
+    "abstract": "This project supports students to learn basic programming and statistical concepts. Includes programming for data cleansing, manipulation, visualization, and statistical computation for intelligence gathering. Students will apply common built-in language functions for analysis of real-world datasets, including global and local economic data, commercial business, document collections, and social networks. Also delves into machine learning and data driven decision-making using statistical concepts like hypothesis testing, confidence intervals via bootstrapping, regression and inference for regression, and predictive modeling. Students will also learn about social issues surrounding data privacy and ownership.",
+    "pi": "Florido, Gabriela",
+    "piInstitution": "Moreno Valley College",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-17",
+    "endDate": "2027-08-16",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 45
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74999,
+    "requestTitle": "Training a new generation of bioinformaticians 2026",
+    "requestNumber": "CIS261513",
+    "fos": "Computer Science",
+    "abstract": "This introductory, hands-on course provides students with the foundational Python programming skills needed to analyze, visualize, and interpret biological and biomedical data. Designed for students with little or no prior programming experience, the course emphasizes core Python principles and their application to real-world data analysis and bioinformatics problems.\r\nStudents will learn to read, understand, write, and troubleshoot Python code while using widely adopted libraries such as pandas, NumPy, Matplotlib, Seaborn, and scikit-learn for data manipulation, visualization, and introductory machine learning. They will also develop scripts that automate common bioinformatics tasks, including reading and writing standard bioinformatics file formats and interacting with external tools such as BLAST.\r\nAdditional topics include version control and collaborative development with GitHub, the execution of computational pipelines, and the use of remote high-performance computing resources through ACCESS-CI and network file systems. Instruction will combine lectures, demonstrations, and practical, hands-on exercises.\r\nThrough weekly programming assignments, students will build a portfolio of scripts and analytical workflows. The course culminates in a final project using real-world raw sequencing data from the ENCODE project, through which students will demonstrate their ability to design and implement a substantial bioinformatics analysis and communicate meaningful findings through effective data visualization.",
+    "pi": "Hoffmann, Markus",
+    "piInstitution": "Georgetown University",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-17",
+    "endDate": "2027-08-16",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 99000
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 25
+      },
+      {
+        "resourceId": 2899,
+        "resourceName": "SDSC Dell Cluster with AMD Rome HDR IB (Expanse)",
+        "units": "Core-hours",
+        "allocation": 100000
+      },
+      {
+        "resourceId": 2934,
+        "resourceName": "SDSC Expanse Projects Storage",
+        "units": "GB",
+        "allocation": 1000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74998,
+    "requestTitle": "Fall 2026 ENGR 140 - Engineering Software Tools I",
+    "requestNumber": "ENG260021",
+    "fos": "Other Engineering and Technologies",
+    "abstract": "This project supports ENGR 140 (Engineering Tools I) at Ivy Tech Community College, an introductory engineering course that develops computational problem-solving skills through C++ programming. The goal is to give each term's cohort of 20 to 40 students a consistent, professionally configured development environment so they can focus on programming fundamentals, algorithmic thinking, and engineering computation instead of troubleshooting software installs on personal machines. A secondary goal is to introduce students early to shared research computing infrastructure, building familiarity with Linux, remote development workflows, and interactive and batch computing that will carry into later coursework and their engineering careers.\r\n\r\nUse of ACCESS resources. Students will use a shared allocation to write, compile, debug, and run C++ programs and assignments across the semester. We plan to rely on interactive access through Open OnDemand where available, providing a browser-based shell and editor with no local installation required, alongside modest CPU compute for compiling and running coursework. Usage is small in scale and bursty, concentrated around assignment deadlines, which fits an Explore ACCESS classroom allocation. Cloud resources such as Jetstream2 and general-purpose systems such as Anvil are well suited to this interactive, low-intensity instructional workload.\r\n\r\nSoftware needed. A standard open-source C++ toolchain: the GCC/g++ compiler suite and Clang/LLVM, GNU Make and CMake for builds, GDB and Valgrind for debugging and memory analysis, and Git for version control. For units that introduce parallel and high-performance concepts, OpenMP and an MPI implementation (OpenMPI or MPICH) would be used. A browser-based editor (VS Code through code-server via Open OnDemand) would support students who do not have a local development setup.",
+    "pi": "Wilson, Zachary",
+    "piInstitution": "Ivy Tech",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-17",
+    "endDate": "2027-08-16",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 200000
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 25
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74997,
+    "requestTitle": "Integrating Electronic Structure Theory into Undergraduate Physical Chemistry Education and Research - Berea College",
+    "requestNumber": "CHE260154",
+    "fos": "Physical Chemistry",
+    "abstract": "As an Assistant Professor of Chemistry at Berea College, I joined the faculty in 2024 with the goal of modernizing the undergraduate chemistry curriculum by integrating computational chemistry throughout our ACS-certified Physical Chemistry sequence. The requested ACCESS allocation will provide undergraduate students with hands-on experience using the same high-performance electronic structure methods employed in contemporary academic, industrial, and national laboratory research.\r\n\r\nStudents will utilize Gaussian and GaussView to investigate chemical phenomena using density functional theory (DFT) and correlated molecular orbital methods. Computational laboratory exercises will include molecular geometry optimization, vibrational frequency analysis, transition-state optimization, intrinsic reaction coordinate (IRC) calculations, and thermochemical analysis. These calculations will reinforce core concepts in quantum chemistry, spectroscopy, kinetics, and thermodynamics while introducing students to modern computational workflows.  One or two undergraduate researchers will also work 3 to 5 hours per week on some H2Sx reaction pathways with Group IV metal oxide clusters or with CS2.\r\n\r\nPlanned computational laboratory exercises and tasks include but are not limited to:\r\n\r\nGas-phase ammonia synthesis kinetics\r\nRCN \u2194 RNC isomerization mechanisms of hydrocyanic acid and acetonitrile: Transition-state characterization and reaction pathway calculations\r\nElectronic structure investigations of chemical hydrogen storage reactions: Prediction of heats of formation and reaction energetics\r\n\r\n\r\nUnlike traditional laboratory experiences that rely solely on experimental observation, these computational investigations allow students to visualize molecular orbitals, reaction coordinates, and electronic energy surfaces while quantitatively predicting experimentally measurable properties.\r\n\r\nBecause each laboratory requires numerous geometry optimizations, frequency calculations, and reaction path calculations performed simultaneously for an entire class, local desktop resources are insufficient. ACCESS computing resources will provide the computational capacity necessary to integrate modern electronic structure theory into undergraduate education while preparing Berea College students for graduate study and careers in computationally intensive scientific disciplines.",
+    "pi": "Lee, Zachary",
+    "piInstitution": "Berea College",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-17",
+    "endDate": "2027-08-16",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 99500
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 15
+      },
+      {
+        "resourceId": 2899,
+        "resourceName": "SDSC Dell Cluster with AMD Rome HDR IB (Expanse)",
+        "units": "Core-hours",
+        "allocation": 100000
+      },
+      {
+        "resourceId": 2934,
+        "resourceName": "SDSC Expanse Projects Storage",
+        "units": "GB",
+        "allocation": 500
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74945,
+    "requestTitle": "Teaching Linux by Utilizing High Performance Computing Environments",
+    "requestNumber": "CIS261508",
+    "fos": "Computer Science",
+    "abstract": "The NSF ACCESS allocation will be used for compute resources (e.g., high performance computing (HPC), virtual machines, GPUs, etc.) to support instruction (e.g., assignments, student projects, etc.) in an undergraduate Linux Workstation course. Linux is a popular operating system for commercial software development, research, modern AI, cloud infrastructure and digital commerce. \r\n\r\nThe course will utilize the ACCESS allocation to allow students to learn about remote computing platforms, to utilize remote compute environments for running computationally intensive code and to gain a general understanding of modern cloud infrastructure. Additionally, the ACCESS allocation can support research projects for first and second year undergraduate students enrolled in independent study who need access to HPC resources.",
+    "pi": "Bishop, Scott",
+    "piInstitution": "Santa Monica College",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-13",
+    "endDate": "2027-08-12",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 200000
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 45
+      },
+      {
+        "resourceId": 3329,
+        "resourceName": "MATCHPlus Pilot",
+        "units": "[Yes = 1, No = 0]",
+        "allocation": 1
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74926,
+    "requestTitle": "Biomedical Informatics Courses",
+    "requestNumber": "MED260072",
+    "fos": "Health Sciences",
+    "abstract": "The goal of computational methods for informatics course is to develop and implement computational solutions to scientific and research problems using Python programming, including data structures, functions, and object-oriented approaches.  We use  Python libraries such as NumPy, SciPy, and Pandas for data management and analysis. \r\nThe goal of the data visualization course is to analyze, transform, and visualize complex datasets to identify patterns, trends, and relationships that support scientific inquiry and data-driven decision-making using R. More specifically, we will use modern visualization tools such as ggplot2 and Plotly.",
+    "pi": "Gomez-Acevedo, Horacio",
+    "piInstitution": "University of Arkansas for Medical Sciences",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-12",
+    "endDate": "2027-08-11",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 10
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74904,
+    "requestTitle": "Teaching Introduction to Data Science",
+    "requestNumber": "SEE260017",
+    "fos": "Science and Engineering Education",
+    "abstract": "I plan to use access to support enhanced classroom teaching through interactive labs and homework assignments that provide fair and equitable access to resources for my students in undergraduate courses in data science.",
+    "pi": "Thomson, Rob",
+    "piInstitution": "Pennsylvania State University",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-11",
+    "endDate": "2027-08-10",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 24
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74902,
+    "requestTitle": "GPUs, Multi-core CPUs, and SLMs/LLMs for Teaching AI and Accelerated Computing to Undergraduates",
+    "requestNumber": "CIS261456",
+    "fos": "Computer Science",
+    "abstract": "The project is to use GPUs and SLMs/LLMs in teaching a Python-based AI course to undergraduates. The goal of the course is to integrate both traditional AI topics with generative AI. Students will use language models and integrate them with other methods. Agent tool software  and also software for fine-tuning for fine-tuning models  should ideally be available. Additionally, GPU and multi-core CPU access is requested for an additional class which covers accelerated computing. The Python multi-processing module as well as GPU tools that would give some understanding (not too high-level and not too low) of how GPUs work.",
+    "pi": "Scherl, Richard",
+    "piInstitution": "Monmouth University",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-11",
+    "endDate": "2027-08-10",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 196892
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 20
+      },
+      {
+        "resourceId": 3196,
+        "resourceName": "Indiana Jetstream2",
+        "units": "SUs",
+        "allocation": 3008
+      },
+      {
+        "resourceId": 3197,
+        "resourceName": "Indiana Jetstream2 GPU",
+        "units": "SUs",
+        "allocation": 100
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74876,
+    "requestTitle": "MATH 475: Machine Learning - Fall 2026 at WCU",
+    "requestNumber": "MTH260089",
+    "fos": "Applied Mathematics",
+    "abstract": "MATH 475 (Machine Learning) at Western Carolina University introduces students to fundamental concepts, methods, and applications of machine learning, with some advanced topics in deep learning.\r\n\r\nA cloud-hosted JupyterHub through ACCESS CloudBank Classroom will provide our students with a consistent, browser-based computing environment for coursework and projects. This will reduce the setup and hardware challenges of running machine learning models locally. Students will use standard Python data science libraries for foundational modeling and data analysis, and TensorFlow and/or PyTorch for deep learning projects. Tools such as nbgrader and nbgitpuller will be used to distribute assignments and provide automated feedback.\r\n\r\nAccess to CloudBank's shared computing resources will allow students to focus on model development and experimentation rather than software and environment setup, supporting deeper engagement with both foundational and advanced course material.",
+    "pi": "Abdi Anbouhi, Soheil",
+    "piInstitution": "Western Carolina University",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-10",
+    "endDate": "2027-08-09",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 25
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74864,
+    "requestTitle": "FacultyHack exploration",
+    "requestNumber": "BIO260430",
+    "fos": "Ecology",
+    "abstract": "Testing creating an ACCESS project and Jetstream resources, to see how it works so we can create a project for an upcoming Ecology+Computation class with students that will be using Jetstream resources. This is part of the FacultyHack for SGX3.",
+    "pi": "Abraham, Subil",
+    "piInstitution": "Oak Ridge National Laboratory",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-10",
+    "endDate": "2027-08-09",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 189980
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 20
+      },
+      {
+        "resourceId": 3196,
+        "resourceName": "Indiana Jetstream2",
+        "units": "SUs",
+        "allocation": 10000
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74862,
+    "requestTitle": "Data 100: Introduction to Data Science",
+    "requestNumber": "MTH260087",
+    "fos": "Statistics and Probability",
+    "abstract": "Using the JuptyerHubspace provided by UC Berkeley to provide access to Rstudio in a cloud format to students to avoid desktop downloads.",
+    "pi": "Kramer, Jessica",
+    "piInstitution": "Santiago Canyon College",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-10",
+    "endDate": "2027-08-09",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 15
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74853,
+    "requestTitle": "CSE1320: Intermediate Programming",
+    "requestNumber": "CIS261487",
+    "fos": "Computer Science",
+    "abstract": "CSE 1320: Intermediate Programming is the second course in a three-part programming sequence that forms the programming foundation for computer science and engineering students. Students move beyond introductory programming to dynamic memory, pointers, linked data structures, trees, and modular software design.\r\n\r\nWe plan to use CloudBank Classroom to provide a consistent, browser-based IDE through VSCode, while also introducing students to JupyterLab/Notebook for working with memory diagrams to reinforce their understanding of memory management. This combination will let students gain exposure with tools used in both research and professional practice. Persistent cloud storage and standardized environments will reduce setup barriers and ensure equitable access across student hardware and operating systems. Required software includes GCC, GNU Make, GDB, Valgrind, Git, JupyterLab, and standard command-line development tools.",
+    "pi": "Torres, Cesar",
+    "piInstitution": "University of Texas at Arlington",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-07",
+    "endDate": "2027-08-06",
+    "resources": [
+      {
+        "resourceId": 3328,
+        "resourceName": "ACCESS Credits",
+        "units": "ACCESS Credits",
+        "allocation": 200000
+      },
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 51
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74731,
+    "requestTitle": "Data1",
+    "requestNumber": "CIS261314",
+    "fos": "Other Computer and Information Sciences",
+    "abstract": "Data1 is College of the Redwoods' version of Data 8.  The course will be offered for the first time in the 2027 Fall semester.  This course is part of a new Data Science AS degree and a new Data Science CA (Certificate of Achievement). I plan on using resources from associated project from this site.",
+    "pi": "Pace, Jonothan",
+    "piInstitution": "College of the Redwoods",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-03",
+    "endDate": "2027-08-02",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 40
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74728,
+    "requestTitle": "Statistics with Applications",
+    "requestNumber": "MTH260079",
+    "fos": "Statistics and Probability",
+    "abstract": "This course is designed to teach students data collection, data analysis, and ways of drawing conclusions from data using R statistical software. All student work, including in-class explorations, homework, and projects, is written in R Markdown, which requires access to RStudio. I use the mosaic and tidyverse packages most often, with emmeans, parwiseCI, and other specialized packages on occasion.",
+    "pi": "Ptukhina, Marina",
+    "piInstitution": "Whitman College",
+    "allocationType": "Explore",
+    "beginDate": "2026-08-03",
+    "endDate": "2027-08-02",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 30
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74660,
+    "requestTitle": "CMP114",
+    "requestNumber": "CIS261401",
+    "fos": "Applied Computer Science",
+    "abstract": "This project aims to enhance student learning in an introductory statistics course (CMP114) by integrating interactive computing and hands-on data analysis in Python. Using ACCESS CloudBank Classroom resources, we will provide a cloud-hosted JupyterHub environment for approximately 32 students.\r\n\r\nBy utilizing a cloud environment, students can access standardized computing resources directly through their web browsers, eliminating local installation barriers and ensuring an equitable learning experience. This setup will allow students to seamlessly execute instructor code demonstrations, explore statistical concepts interactively, and build foundational programming skills in Python.\r\n\r\nThe environment will primarily utilize standard Python data science packages, including pandas, numpy, matplotlib, seaborn, and scipy, alongside integrated grading tools (nbgrader/nbgitpuller) to distribute and evaluate assignments.",
+    "pi": "Forden, Jack",
+    "piInstitution": "Carroll University",
+    "allocationType": "Explore",
+    "beginDate": "2026-07-28",
+    "endDate": "2027-07-27",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 32
+      }
+    ],
+    "publications": []
+  },
+  {
+    "projectId": 74651,
+    "requestTitle": "Santa Barbara City College Computing & Data Science courses",
+    "requestNumber": "CIS261390",
+    "fos": "Computer Science",
+    "abstract": "This project focuses on bringing computing and data science to community college students. Supported students are enrolled in 1st and 2nd year Computer Science and Data Science courses, including CS/MATH 118 (Data Science for All), CS 114 (Intermediate Python) and Data Science focused curriculum in Geography courses. All of these courses are transferable to 4-year institutions.\r\nStudents work on interactive computing assignments and projects in the Python programming language using jupyter notebooks. The project provides an opportunity to use up-to-date research tools/technology, giving them first hand experience with foundational computing, data science and machine learning skills applicable to today's data-driven industry.",
+    "pi": "Guebels, Nathalie",
+    "piInstitution": "Santa Barbara City College",
+    "allocationType": "Explore",
+    "beginDate": "2026-07-28",
+    "endDate": "2027-07-27",
+    "resources": [
+      {
+        "resourceId": 4055,
+        "resourceName": "CloudBank Classroom",
+        "units": "Dollars",
+        "allocation": 200
+      }
+    ],
+    "publications": []
+  },
+  {
     "projectId": 74596,
     "requestTitle": "Exploring AI-Assisted Spatial Database and GeoAI Workflows Using CloudBank Classroom Resources",
     "requestNumber": "CIS261363",
@@ -471,33 +1824,6 @@
     "publications": []
   },
   {
-    "projectId": 73471,
-    "requestTitle": "Training Students and Educators in Hands-On Data Science",
-    "requestNumber": "MTH260047",
-    "fos": "Applied Mathematics",
-    "abstract": "Our unique cohort of undergraduate students and high school teachers will work together in small teams on data science research problems of the day, exposing them to the challenges and approaches of working with large-scale heterogeneous and complex real-world data, from their acquisition, storage, and pre-processing to their analysis and interpretation. We will have three research projects for the summer, each with their own compute needs:\r\nProject 1: AI & Job Opportunities: This project examines how AI adoption and shifts in the U.S. economy are influencing job opportunities in data-related careers (data science, analytics, ML, AI engineering, etc.). We will use reliable public data sources, including FRED labor-market indicators, Google Trends, BLS Occupational Outlook data, and the Federal Reserve Beige Book. In addition, we will incorporate text-based signals by tracking sentiment and key themes from reputable news sources and industry reports related to automation, AI adoption, and workforce trends.  Since students will be working collaboratively, we\u2019ll be dealing with growing text datasets (from scraped job postings), and running a mix of time series, NLP, and some deep learning models. We estimate this project to require approximately $500\u2013$1,200 in cloud usage, as most of the work will be CPU-based (data processing, time series analysis), with only occasional GPU needs for deep learning, which we will supplement using Google Colab.\r\nProject 2: Disease Predictions: This project will use biological datasets spanning human and viral genetic variation, viral infection dynamics, and cancer progression. We will explore methods that reveal the underlying structure of high-dimensional data and algorithms that use this structure to make predictions. The cloud computing resources will be used to fit multi-parameter statistical models as well as deep learning models on genomic datasets. Each model fit on a single data with p=10,000 predictors requires approximately 2-12 hours of CPU computation. We will explore various models with varying input parameters, resulting in a total of 10,000-50,000 CPU-hours and a memory capacity of 32-64 GB RAM per instance. The project requires cloud storage for genomic datasets, model output files, trained deep learning model checkpoints, processed results, which would total approximately 5 TB of cloud storage. We estimate this project to require $2,000 - $6,000 in cloud usage.\r\nProject 3: Student Engagement Pathways. In this project, researchers will go deeper into the assessment and use the computer log data (response time, actions, navigations) to track back how students solve the digital tasks. Researchers will use this process data source to better understand students' engagement in the tasks and make predictions on their performance and cluster students with homogenous behavioral patterns. We estimate this project to require up to $2800 in cloud usage.",
-    "pi": "Tadesse, Mahlet",
-    "piInstitution": "Georgetown University",
-    "allocationType": "Explore",
-    "beginDate": "2026-05-12",
-    "endDate": "2027-05-11",
-    "resources": [
-      {
-        "resourceId": 3328,
-        "resourceName": "ACCESS Credits",
-        "units": "ACCESS Credits",
-        "allocation": 199987
-      },
-      {
-        "resourceId": 4055,
-        "resourceName": "CloudBank Classroom",
-        "units": "Dollars",
-        "allocation": 13
-      }
-    ],
-    "publications": []
-  },
-  {
     "projectId": 72323,
     "requestTitle": "Exploring Explore ACCESS in an all-access DS/CS/AI class, cs35",
     "requestNumber": "CIS260382",
@@ -513,7 +1839,7 @@
         "resourceId": 3328,
         "resourceName": "ACCESS Credits",
         "units": "ACCESS Credits",
-        "allocation": 199538
+        "allocation": 94538
       },
       {
         "resourceId": 4055,
@@ -532,6 +1858,18 @@
         "resourceName": "PSC Bridges-2 Storage (Ocean)",
         "units": "GB",
         "allocation": 42
+      },
+      {
+        "resourceId": 2899,
+        "resourceName": "SDSC Dell Cluster with AMD Rome HDR IB (Expanse)",
+        "units": "Core-hours",
+        "allocation": 100000
+      },
+      {
+        "resourceId": 2934,
+        "resourceName": "SDSC Expanse Projects Storage",
+        "units": "GB",
+        "allocation": 5000
       }
     ],
     "publications": []
@@ -591,13 +1929,31 @@
         "resourceId": 3328,
         "resourceName": "ACCESS Credits",
         "units": "ACCESS Credits",
-        "allocation": 199975
+        "allocation": 67553
       },
       {
         "resourceId": 4055,
         "resourceName": "CloudBank Classroom",
         "units": "Dollars",
         "allocation": 25
+      },
+      {
+        "resourceId": 3032,
+        "resourceName": "NCSA Delta GPU (Delta GPU)",
+        "units": "GPU Hours",
+        "allocation": 506
+      },
+      {
+        "resourceId": 3827,
+        "resourceName": "Purdue Anvil AI",
+        "units": "GPU Hours",
+        "allocation": 261
+      },
+      {
+        "resourceId": 3396,
+        "resourceName": "TACC Dell/Intel Sapphire Rapids, Ice Lake, Skylake (Stampede3)",
+        "units": "Node Hours",
+        "allocation": 1000
       }
     ],
     "publications": [
@@ -802,54 +2158,6 @@
     "beginDate": "2025-12-08",
     "endDate": "2026-12-07",
     "resources": [
-      {
-        "resourceId": 4055,
-        "resourceName": "CloudBank Classroom",
-        "units": "Dollars",
-        "allocation": 1
-      }
-    ],
-    "publications": []
-  },
-  {
-    "projectId": 71184,
-    "requestTitle": "University of Virginia Teaching Hub",
-    "requestNumber": "MTH250076",
-    "fos": "Statistics and Probability",
-    "abstract": "We are using the Teaching Hub to facilitate\u00a0the teaching and learning of computational aspects needed in courses such as STAT 1602, STAT 3250, STAT 3080, STAT 5430.",
-    "pi": "Brown, Taylor",
-    "piInstitution": "University of Virginia",
-    "allocationType": "Explore",
-    "beginDate": "2025-12-02",
-    "endDate": "2026-12-01",
-    "resources": [
-      {
-        "resourceId": 4055,
-        "resourceName": "CloudBank Classroom",
-        "units": "Dollars",
-        "allocation": 1
-      }
-    ],
-    "publications": []
-  },
-  {
-    "projectId": 71128,
-    "requestTitle": "Spelman College Teaching Hub",
-    "requestNumber": "CIS251283",
-    "fos": "Computer Science",
-    "abstract": "Foundations in Data Science is an introductory course designed to establish a baseline understanding of the data science lifecycle and methodology. With an expected enrollment between 10 and 30 students, the goal is to prepare students for advanced coursework and research endeavors that leverage statistical and computational tools. Students will gain practical experience and develop foundational skills using a technical environment centered around Jupyter Notebooks accessed via a secure JupyterHub instance, utilizing standard libraries including NumPy, the datascience library, and Matplotlib.",
-    "pi": "Ruffin, Margie",
-    "piInstitution": "Spelman College",
-    "allocationType": "Explore",
-    "beginDate": "2025-11-24",
-    "endDate": "2026-11-23",
-    "resources": [
-      {
-        "resourceId": 3328,
-        "resourceName": "ACCESS Credits",
-        "units": "ACCESS Credits",
-        "allocation": 199999
-      },
       {
         "resourceId": 4055,
         "resourceName": "CloudBank Classroom",
